@@ -8,6 +8,14 @@ Images above the line receive a confidence badge and a reversible blur. There is
 
 This is a submission candidate. No organizer-private score, first place, or payment is claimed.
 
+## Demo
+
+[![FORM/65 demo: local detection, blur, and reveal](artifacts/form65-demo-poster.png)](artifacts/form65-demo.mp4)
+
+The 21-second recording uses a clean Chrome profile, the packaged WebGPU extension, and the
+first eight rows of a fixed public [GPT-ImgEval](https://huggingface.co/datasets/Yejy53/GPT-ImgEval)
+slice—no score-based selection. The network is disabled before the visible inference sequence.
+
 ## Frozen evidence
 
 The model and protocol were frozen before opening a final holdout of 300 GPT-4o images and 300 Open Images photographs. All 600 files passed an exact and perceptual duplicate audit against 5,943 development images.
@@ -58,8 +66,14 @@ ONNX Runtime's `.wasm` helper is packaged because its WebGPU execution provider 
 npm run check
 npm test
 npm run build
+npm run test:ordinary
 npm run test:chrome
 ```
+
+`test:ordinary` verifies an ordinary HTTP image first, then turns the browser offline and
+inserts new data-URL and blob-URL images. All three must receive WebGPU scores, badges, blur,
+and reversible reveal behavior without page errors. The full bounty-to-evidence audit is in
+[COMPLIANCE.md](COMPLIANCE.md).
 
 The long parity harness requires an explicit dataset and Python reference; the exact final command is recorded in [BENCHMARK.md](BENCHMARK.md).
 

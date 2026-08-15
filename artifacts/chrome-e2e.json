@@ -1,0 +1,61 @@
+{
+  "extensionId": "mhkkpccehpldkkifceangeflelgcfefn",
+  "offlineBeforeInference": true,
+  "pageServerClosedBeforeInference": true,
+  "threshold": 0.65,
+  "results": [
+    {
+      "expected": "fixture",
+      "name": "fixture-1.bmp",
+      "score": 0.9978149788851614,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "expected": "fixture",
+      "name": "fixture-2.bmp",
+      "score": 0.9963234338881573,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "expected": "fixture",
+      "name": "fixture-3.bmp",
+      "score": 0.9991111226451024,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "expected": "fixture",
+      "name": "fixture-4.bmp",
+      "score": 0.9995599578753408,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    }
+  ],
+  "badges": [
+    {
+      "text": "AI 100%",
+      "flagged": true
+    },
+    {
+      "text": "AI 100%",
+      "flagged": true
+    },
+    {
+      "text": "AI 100%",
+      "flagged": true
+    },
+    {
+      "text": "AI 100%",
+      "flagged": true
+    }
+  ],
+  "reveal": {
+    "changed": 0,
+    "before": "blur(18px) saturate(0.55)",
+    "revealed": "none",
+    "restored": "blur(18px) saturate(0.55)"
+  },
+  "diagnostics": []
+}

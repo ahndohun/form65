@@ -1,0 +1,11 @@
+{
+  "developmentImages": 5943,
+  "candidateImages": 600,
+  "retainedImages": 600,
+  "retainedByLabel": {
+    "ai": 300,
+    "real": 300
+  },
+  "excluded": [],
+  "maxPerceptualHamming": 4
+}

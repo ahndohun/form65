@@ -1,0 +1,61 @@
+{
+  "extensionId": "mhkkpccehpldkkifceangeflelgcfefn",
+  "offlineBeforeInference": true,
+  "pageServerClosedBeforeInference": true,
+  "threshold": 0.65,
+  "results": [
+    {
+      "expected": "real",
+      "name": "018c5f51f662fe49caf64df9abbe7c1833321befa1f6886c47a2d2b1718cfa69.jpg",
+      "score": 0.038075135539758796,
+      "backend": "webgpu",
+      "filter": "none"
+    },
+    {
+      "expected": "real",
+      "name": "0195ff222ac8801f80882e631c85b105c37769fac760b723958fcb81d95c55d8.jpg",
+      "score": 0.1507000213694621,
+      "backend": "webgpu",
+      "filter": "none"
+    },
+    {
+      "expected": "ai",
+      "name": "005b6d02f313c8832bc45abeea1fe5bd6927e01004e4665e1f67e2ea38eaa113.jpg",
+      "score": 0.982408272923694,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "expected": "ai",
+      "name": "00e76c1cebafb20bb8a8b1456b127d3117c1ade32c5479dd8b0895a4b1f3b26f.jpg",
+      "score": 0.11766621117585786,
+      "backend": "webgpu",
+      "filter": "none"
+    }
+  ],
+  "badges": [
+    {
+      "text": "AI 4%",
+      "flagged": false
+    },
+    {
+      "text": "AI 15%",
+      "flagged": false
+    },
+    {
+      "text": "AI 98%",
+      "flagged": true
+    },
+    {
+      "text": "AI 12%",
+      "flagged": false
+    }
+  ],
+  "reveal": {
+    "changed": 2,
+    "before": "blur(18px) saturate(0.55)",
+    "revealed": "none",
+    "restored": "blur(18px) saturate(0.55)"
+  },
+  "diagnostics": []
+}

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "FORM/65",
+  "version": "0.1.0",
+  "description": "Local AI-image detection. One model, one 65% threshold, no cloud.",
+  "minimum_chrome_version": "116",
+  "permissions": ["offscreen"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; worker-src 'self'"
+  }
+}

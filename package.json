@@ -1,0 +1,22 @@
+{
+  "name": "form-65",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-extension.mjs",
+    "check": "node --check extension/src/background.js && node --check extension/src/content.js && node --check extension/src/offscreen.js && node --check extension/src/preprocess.js && node --check scripts/build-extension.mjs && node --check scripts/fetch-base-model.mjs && node --check test/chrome-e2e.mjs && node --check test/chrome-parity.mjs",
+    "model:fetch": "node scripts/fetch-base-model.mjs",
+    "model:build": "python3 tools/build-patch-model.py models/sieve-ft1.fp16.onnx models/form65-promotion-head.json models/form65-promotion.fp16.onnx",
+    "test": "node --test test/static.test.mjs",
+    "test:chrome": "node test/chrome-e2e.mjs",
+    "test:parity": "node test/chrome-parity.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.22.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "25.7.0"
+  }
+}

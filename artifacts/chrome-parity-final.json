@@ -1,0 +1,6030 @@
+{
+  "extensionId": "mhkkpccehpldkkifceangeflelgcfefn",
+  "offlineBeforeInference": true,
+  "images": 600,
+  "backend": [
+    "webgpu"
+  ],
+  "decisionMatches": 597,
+  "decisionParity": 0.995,
+  "minimumDecisionParity": 0.98,
+  "maximumBalancedAccuracyDrop": 0.005,
+  "scoreDelta": {
+    "median": 0.0005721294610709915,
+    "p95": 0.03376793429209035,
+    "max": 0.61562973209772
+  },
+  "metrics": {
+    "fakeRecall": 0.95,
+    "realRecall": 0.9166666666666666,
+    "balancedAccuracy": 0.9333333333333333
+  },
+  "referenceMetrics": {
+    "fakeRecall": 0.9533333333333334,
+    "realRecall": 0.9166666666666666,
+    "balancedAccuracy": 0.935,
+    "balancedAccuracyDelta": -0.0016666666666667052
+  },
+  "rows": [
+    {
+      "file": "real/6d4ecc9eb4140f73b0e796b49b7b66f25bd89d7ba05cf9fe1531e2c371d6ed12.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0008e425fb49a2bf",
+      "referenceIndex": 300,
+      "score": 0.0039709890105093905,
+      "backend": "webgpu",
+      "ms": 514
+    },
+    {
+      "file": "real/b03de79a840074b069078f2bb5198ec52dad53c3914062082bd92795e0b9ba75.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_014d85b26445629d",
+      "referenceIndex": 301,
+      "score": 0.001009446022262977,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "real/d1c688da9683a40d91cb1a9139985e7d8d03586bb9ef513b8674ff7f95312669.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_021c5e0a6f27d521",
+      "referenceIndex": 302,
+      "score": 0.005338194911944131,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "real/9c9aaa9c31b33a51d55879ae74a85d994bd45f2ee81f0bb4db2b8e2952a0d09d.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_02d9a3eb87efe5c0",
+      "referenceIndex": 303,
+      "score": 0.0038893727393622883,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "real/982990ecf53198c9aef3bd038670b5886711764570613ff67650571112f2550d.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_035515479d72da78",
+      "referenceIndex": 304,
+      "score": 0.0635182331699613,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "real/f6cb16887899b4f430120e7d3fb93711d4789744ae4d9acd89e77939252e23a9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_037f0cc01f784a17",
+      "referenceIndex": 305,
+      "score": 0.3814213507821409,
+      "backend": "webgpu",
+      "ms": 95
+    },
+    {
+      "file": "real/497e47466fb173de5f06d6f4676050c7739f0284d12b27e22d392b188e9f2f2a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_04f67235325bfca9",
+      "referenceIndex": 306,
+      "score": 0.00015923027572014423,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "real/fb92d7e947005ecdcb57ca89d59597c5bee97184f1e2ac11cbcbf0b85f64eeaa.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0527f2b804e3f3f7",
+      "referenceIndex": 307,
+      "score": 0.04271134643728904,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "real/909a205582c33ef90a5b297fbd155ac2e85cdf7ab95d365050de703221cbc710.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_05b1a9db8b1416b3",
+      "referenceIndex": 308,
+      "score": 0.05989719523249511,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "real/6c90db0cbebe3d6a610b2032a1b22b77b34b310fd011743989709f95c48da406.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_07bb1574590ad7fd",
+      "referenceIndex": 309,
+      "score": 0.0022817195370699924,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "real/b3472b3be70b287ffd45071589984d055737adc3818840906af7c204e759976e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_084a9d12a2a486dc",
+      "referenceIndex": 310,
+      "score": 0.7386450262666473,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "real/f3fdda0a5ae4e69755d7ab717ba2cac8a7ee6f88bf71acc54893b860850b0b23.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_092d60e0e87ee582",
+      "referenceIndex": 311,
+      "score": 0.0736946747057674,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "real/f5c1428703b130e8387df1d774f040a3335de49e5ac08c435937fd61893e2cde.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0a3f577a327ca7cc",
+      "referenceIndex": 312,
+      "score": 0.0009302903794484865,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "real/f7aa606a0e8da8eb7e7483cdfbf7922b4882f4532866c87b5eed89722874c23a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0aa206fa7ea80036",
+      "referenceIndex": 313,
+      "score": 0.0622749866585825,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/358eb2adbf1219066d9dda92ee5ef17113c7a12a934bd8f02241e4927e7467e9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0b45ddc2b9b8eb9a",
+      "referenceIndex": 314,
+      "score": 0.25610117442587044,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "real/d820ec3554ce17d07ce7cd042963824941a4b33c1d392d6a98e00c4a21d10a42.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0b8ba050b1d83bb7",
+      "referenceIndex": 315,
+      "score": 0.00263152128684693,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "real/7c51968172b1f16cd60d1a67f6ce379ed982a1f71e7d8591a89c1447cce32b95.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0b9aec984321bf53",
+      "referenceIndex": 316,
+      "score": 0.4364259048046344,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/85bc3706199cae9477df453723705af40043df4eb93eb67395d411f13e10b085.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0c970313bdc2eccd",
+      "referenceIndex": 317,
+      "score": 0.02362451271730507,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/af8aaafaac37fc1a34b986b712dcdf100cb1511e465411bfaeb866f55905490e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0f40f3137be5f727",
+      "referenceIndex": 318,
+      "score": 0.024172194376917342,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/83a11fe2ccb672667240666af458d0694969ae4624b21c725c624183cee27f6d.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0f4923efb4974705",
+      "referenceIndex": 319,
+      "score": 0.3349546869109019,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/6b2e7ddbc42bee04b3a74e281b8b16f7a9f1588fd38e968b39a42289d08014e2.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_0ff8dd7e1d0f6010",
+      "referenceIndex": 320,
+      "score": 0.004940387457164452,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/9769ecdb25fceec3badb75558a8d83ab3fb638fb37ee0a03dfd2e686a9ef62ac.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_10486b260c3178c7",
+      "referenceIndex": 321,
+      "score": 0.6668212238777825,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "real/6bd624bcc24634d60fd4a48158ba23f9da704d226959f5c6f9596569b2197b12.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_105433f9d808d18e",
+      "referenceIndex": 322,
+      "score": 0.20005419267067687,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "real/bda910c70b28dfe946c4cc5fc639f25f3bb0d33c16e677b64a9c687a9f8a895e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_114f877cf86b3458",
+      "referenceIndex": 323,
+      "score": 0.20017192596368338,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/67fc3b3da8923e41855e49e870d8e76c4cc85d47f1b06e93db4e5b9e8a312c20.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_11e24002ee7c3ac6",
+      "referenceIndex": 324,
+      "score": 0.08350081802227734,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/546c2f683c424503063d3e8ef62b8890e4e880b60cbdb46632bb465576f4995a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1230e655b9eb7c91",
+      "referenceIndex": 325,
+      "score": 0.005530921996092352,
+      "backend": "webgpu",
+      "ms": 42
+    },
+    {
+      "file": "real/735366813372d6a107270f460defb3a4fb0f899c780bc8d65461287d9bf78797.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_128bbc3d96aced53",
+      "referenceIndex": 326,
+      "score": 0.01484594566653156,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/372d363892e31aefa33d1f00edef410c4649a88767ab83affc0a20be569f4316.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_131bda93f0c34679",
+      "referenceIndex": 327,
+      "score": 0.0006803763316854195,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/e26fcb6684f36a66b701738ce4769b50ae48e603586eca7bbb3dfc4b81af0790.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1376619f910d0264",
+      "referenceIndex": 328,
+      "score": 0.025835789702461965,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/156b0000a4d091c7084a85d904fe746a1c30192b05657061da17657dd1d6624a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_13bdc517adfdff2b",
+      "referenceIndex": 329,
+      "score": 0.4049671153195743,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/49ca48ef0f0445042f0492a6c9c15d737d49d880779fd370ed188acd0ccfa023.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_162e02fa54870391",
+      "referenceIndex": 330,
+      "score": 0.2552849118362185,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/569396900a0b3ca646d81387745f76745f91bb1f8e9db8323e8d54417ee54e7f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_16407cf2533cf584",
+      "referenceIndex": 331,
+      "score": 0.0003644069359357608,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/ea5aa123bfb0d3ec4ba9ce5588c33caf603cf48d18a161d8467ad81273208ab9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_167891b5726e0119",
+      "referenceIndex": 332,
+      "score": 0.006772576207686752,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/9c7f70d15cd0829ff0bf1a2e695b91a78cdd23f9ec1bd1d1230bf357f0aa3783.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_167e4af2583275b4",
+      "referenceIndex": 333,
+      "score": 0.14546232508068618,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/39c730794c2678583a1eae549e3709e9a49ab2eff66fbabd9537da268fc2fee8.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1698438dc6a78a05",
+      "referenceIndex": 334,
+      "score": 0.006918473670700733,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/aa5748c918b8c63443778bcc4e9667d9699e6bdab1cbff12e11ba4d1f9c35e90.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1a9f0c2b68773f66",
+      "referenceIndex": 335,
+      "score": 0.0015854185991682013,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/887ac6b5c53c6bcdd71c2b027492bee78c5dbe521e504519bc8fa2c59e2a78d2.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1af9bb3441fe496e",
+      "referenceIndex": 336,
+      "score": 0.011927906970522118,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/7a3617b3130d889db923561a2dd6040c7e73e3da3dcdcb22ee1c19e3b980b2ca.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1b6a3a83cb871eca",
+      "referenceIndex": 337,
+      "score": 0.011218353673066006,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/3f806be3d380c90288631678ea20f190b1bf10b02dc5a20e0e1f6c46cf2c9429.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1b9589e5f920f10f",
+      "referenceIndex": 338,
+      "score": 0.003000597543249208,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/a3fbe0cb4bc616a1c102233fca7f3d328fc123a809459858359e7ac89456b1d4.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1baeec3bc005d8de",
+      "referenceIndex": 339,
+      "score": 0.017318165914123034,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/0400179ff552670dcbe532811c87043c54c25054895c602478b38998c15230ac.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1cc64f607cfa8b9e",
+      "referenceIndex": 340,
+      "score": 0.01283741088854482,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/78c2296dbc02d259d6698c11fc99499d9be52dbfcba5f2aac291d031e7ec1a33.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1d5490a87543831e",
+      "referenceIndex": 341,
+      "score": 0.331887336263498,
+      "backend": "webgpu",
+      "ms": 47
+    },
+    {
+      "file": "real/f9e0ef6a2d62d403eb579ecd67cb0949897901ed6c9770446af5ac26ac30edee.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1e0374023b28f12b",
+      "referenceIndex": 342,
+      "score": 0.0001279491238640111,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/a6a5858e474b7e649fd116a18fec00ab6e12fecd15eeb04e64e911725a728760.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1e433d1488b492e3",
+      "referenceIndex": 343,
+      "score": 0.008165102451217867,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/018c5f51f662fe49caf64df9abbe7c1833321befa1f6886c47a2d2b1718cfa69.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1f5ed9fd9659e7bb",
+      "referenceIndex": 344,
+      "score": 0.005759503713354557,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/f4046ddb38dd6c87e50da5aac9f57a341f747af34b9c84b2552f77bfd2f8e3e2.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_1f91848f55196f79",
+      "referenceIndex": 345,
+      "score": 0.0024453959993825177,
+      "backend": "webgpu",
+      "ms": 47
+    },
+    {
+      "file": "real/fb28647a6d41af7f978eb7eccdf388a19052d2b0e5d0f5a83677f1c7b0175059.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_235df0c6b46af380",
+      "referenceIndex": 346,
+      "score": 0.0020370394959705594,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/c845af712d72e3b4b967995a2e1e30ac9013025ccbd46ee5ce337484d6cceb54.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_23698d4b7ec48819",
+      "referenceIndex": 347,
+      "score": 0.0019392421106062888,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/01f4749116eb9a287dc692752e2db9a55482ecdc350760cfd09e7007c0da82c6.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_2372334720d26b08",
+      "referenceIndex": 348,
+      "score": 0.02731502747349641,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/079257987a611e00133a668c40a2fe9d9a31e62fd6bd664f055830ac5c83868b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_25510a59970c4b75",
+      "referenceIndex": 349,
+      "score": 0.9857172202254881,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/d444e85cb31f59ff6824c055a9a1d4f5cfb87fa1a20c81c3793f763139116136.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_27a74ce21875baaf",
+      "referenceIndex": 350,
+      "score": 0.7306568264551832,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/1fb93229d1f4eab341d88cf907f97069dea1471d3c1e11f29eed4434b4828d7e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_283dafebe225590d",
+      "referenceIndex": 351,
+      "score": 0.36234806214275994,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/575778358aafeb7d3eef705718eba9fcfff6decc9ee4343b9d7e30d15a512553.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_284279846a791a0d",
+      "referenceIndex": 352,
+      "score": 0.0007628065818499766,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/025b37ce895adec25e62874af4e657e848d7cfd2ca0d0c8389f0c04ff628fd8c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_284df9471db81b2a",
+      "referenceIndex": 353,
+      "score": 0.5919234675012385,
+      "backend": "webgpu",
+      "ms": 44
+    },
+    {
+      "file": "real/4b90c6c222cb550b47289ee8a04d9d80c27913f400b89661df74de6a06e6fd35.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_294885a08c11dfa4",
+      "referenceIndex": 354,
+      "score": 0.45187052677960465,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/4224103d0e3d998d4f246170c2fced6177bb39fa1d46ba104544bd449eb527f6.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_2ab61064982a1aa6",
+      "referenceIndex": 355,
+      "score": 0.00009508684016355647,
+      "backend": "webgpu",
+      "ms": 43
+    },
+    {
+      "file": "real/6036a7147c0dc4931191bd93a4e6814d01c9f3aca2b956ecaacdc6aed506ab60.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_2b35d6176615a923",
+      "referenceIndex": 356,
+      "score": 0.28979761220192096,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "real/c892bcc06a305691207f8b98f745683f7bb1a421e060f5d137de6835cdcb4b30.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_2b93545f64452911",
+      "referenceIndex": 357,
+      "score": 0.005723328424043624,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/2edf4ce77795ca3b130761f70d27d118477294ed216739eaf1097e90e207d37b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_2ddf0daf6b0c5b54",
+      "referenceIndex": 358,
+      "score": 0.00012209062225140228,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/63f9e84519649f6462f60c529c04e06f8543715d5c334164015473aecba2a298.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_2e4d54fa7eae3a2d",
+      "referenceIndex": 359,
+      "score": 0.000503453134439439,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/c956ecf322b88a7902375e1245d9c0cf810e94b2f197aaf66aeda6f30fe6966c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_308c7f5492db6000",
+      "referenceIndex": 360,
+      "score": 0.14161384662334844,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/7d063aca28fe47be740a9f9c4762c333d434a7c8d54187eaf4e0dc4aea1b09bd.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_30eb70aede18d431",
+      "referenceIndex": 361,
+      "score": 0.3411603308486827,
+      "backend": "webgpu",
+      "ms": 47
+    },
+    {
+      "file": "real/79a9db2d88313bf326fd14e3f2314d0950e1005facdaf8cadd05afe5c91ba2d8.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3281d2ca06f27c92",
+      "referenceIndex": 362,
+      "score": 0.050876781811996875,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/15609828f0343786b515546ad0506b91e03e4554debdb1b655676c5064d78953.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3321a0cb9ba0f372",
+      "referenceIndex": 363,
+      "score": 0.14514146698538138,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/b3a863eed2528769d61a3d7cd8ef6a95679bb1c8029de308c3d70400b4486740.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_335f89d6ae4f6ac1",
+      "referenceIndex": 364,
+      "score": 0.11096345936309794,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/5cf585ce863f01d8b7462e45b6b1c65c1ceb2243032aeb0fa818f76ab48a06db.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_350f5ba8f33a8a9e",
+      "referenceIndex": 365,
+      "score": 0.40043629504540207,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/73e0df3e0f092dbf6d65315b62eb5c810620515847ada77298ac6a2f9e3afc90.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_353b364a8f85acae",
+      "referenceIndex": 366,
+      "score": 0.06974876680072012,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/c3f0d6657ecd52df0e6ab9f321a3753a88abca66dfbeb8edfd1af489a25744aa.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_353e81020dca55f9",
+      "referenceIndex": 367,
+      "score": 0.004586251375552055,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/af6e776265333d6d59714a9de0575c0daf605bb4885956bd500a8c7f3d842254.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_36559d6851ae0144",
+      "referenceIndex": 368,
+      "score": 0.6120980032557874,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/5bf96de1cf61cccfefdfd914b5bd3cb03d7b87557e122b6a2d2feba18d6bd3c1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_370b58c2b57270f8",
+      "referenceIndex": 369,
+      "score": 0.9834137923759666,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "real/bca09006b1f565c79766f29099336b81c9fd9b562e1f6af3528d89e1611cf136.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_38dce42277f4ee23",
+      "referenceIndex": 370,
+      "score": 0.6571235976142068,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/5b75db82856773fc400873cb0f5aef73666893068b555e2360c3a2bf65bcbf73.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3962b63862526cc3",
+      "referenceIndex": 371,
+      "score": 0.26887055085596495,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/cac73964239504e7e959800d752a9e32141b31f6070ded5a3f4b9fd2aa42b1a9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_39c57e23d5b15836",
+      "referenceIndex": 372,
+      "score": 0.05411581703042024,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/8215aa0b5762607b274a8070fcdc8b6d8cbaaa00a9311eeaf027eb88c3356cfc.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_39ff14019dc16161",
+      "referenceIndex": 373,
+      "score": 0.006369232482407323,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/dad6370fb5d10be1ec605ad961ac4aa0304ced4a10f2ee35b97b5ed8bbbb85a3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3ab0cbcacf2303cb",
+      "referenceIndex": 374,
+      "score": 0.0006201701755199148,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/b2c476ba1e29f9d6e7243314644954f9cb2637031f30fe36a509e9f4bcb429a1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3b214029c54b090f",
+      "referenceIndex": 375,
+      "score": 0.002121281868362984,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "real/66b907270eab4dc2c19be2859bdd95692668794944d4543656c013ac73b99971.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3b3bb701aa1bcace",
+      "referenceIndex": 376,
+      "score": 0.002557701151503419,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/310692d065fa42667fc2cf2bd7529e7c30e6a03086887fbf567adb56e7ab7674.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3b8d2e58924e1845",
+      "referenceIndex": 377,
+      "score": 0.02468347966004548,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/efccdf5730f2d48ea189a3aef4f14f2898eda804575dae6cb306daaf6e99063f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3d1d96393c2eccd6",
+      "referenceIndex": 378,
+      "score": 0.010628355731044693,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/ead65f4fadec904d6557b7ec33cf0d09cfb848f804c795f0a0d12a42fe560485.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3dc6ad95cd7068ac",
+      "referenceIndex": 379,
+      "score": 0.13257483465291614,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/717e9880074ca8a2ac85e111d485a0fe82f527aa46e0bac476ebafcf6baf754b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_3fb69da2444aa5be",
+      "referenceIndex": 380,
+      "score": 0.015187493959247794,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/118080dd4563daf7d86cce2bf3c3fa5c75155694c579a75a9003d0d5e2bff159.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_402a04b92bfb2564",
+      "referenceIndex": 381,
+      "score": 0.0075097210404326846,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/bfb0448c3a7ee0ff59b51c2e575de99880781ca709c8cebcd97e2c6fe2ee217a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_403dcdab374d4e8d",
+      "referenceIndex": 382,
+      "score": 0.9324158328335087,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/7b1af462f3359933b8a382d40885dcb51f6413d27bf07b7594740c408bd570db.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_41f6998d787b3736",
+      "referenceIndex": 383,
+      "score": 0.04410826027157492,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/26dec115742612d389cf00adf885990cb5911281474f413d70e402adedbb6c3a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_445d8423295e2f1a",
+      "referenceIndex": 384,
+      "score": 0.8006327739829237,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "real/d2fc06e3c5bfd8b34a2e94959da558f69b351e04cad826efb257964b52e915c3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_44e9973a38fbf087",
+      "referenceIndex": 385,
+      "score": 0.022997208749223036,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/0c0cc71661e7535b1e90d423866028108b2732529f62227df18739c331916d1e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4500f6af95ebe199",
+      "referenceIndex": 386,
+      "score": 0.051870858185802254,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "real/b84b24e9b198f603528148d24d75ab30d88afdaeada8ad1d83f3cfd2f1e5249f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_456439ac45f0f784",
+      "referenceIndex": 387,
+      "score": 0.3316409451790273,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/43d2d57311d93ba081fd7b3a4662060f2a678e6556ccbddc50ca4bc1c1313e50.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_465f80cd7ae92b9b",
+      "referenceIndex": 388,
+      "score": 0.7121170185444146,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/894d8e49dde035b5d2aaaece876cfcb11ac7e20b141f0ae3a5429aa69ebdf6fa.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4677c83a9c6865b0",
+      "referenceIndex": 389,
+      "score": 0.011711793059851875,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/6e62152379435c1aa2c0413d9787f3b92b4e4b5c7abdd9c57702cd3e2bacf201.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_46ff8ccde968255a",
+      "referenceIndex": 390,
+      "score": 0.9377265587637619,
+      "backend": "webgpu",
+      "ms": 36
+    },
+    {
+      "file": "real/743a7b5325f204200ffaa9e3a0ff7e583d372a284e372ea1f68a402af0209cc7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4737906639f16aef",
+      "referenceIndex": 391,
+      "score": 0.0004752235552246953,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/8548a33f80076cfd2fe35f04d960d5ff33a73076af1cee645478feac95cd1083.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_473a8c0fc07c75e8",
+      "referenceIndex": 392,
+      "score": 0.018533562498560488,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/9ba450bc126fc568cdc993bbe20f45f2767740bcd2bebf59aa14c0b557bcdca3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_481a0df477d7274b",
+      "referenceIndex": 393,
+      "score": 0.4983005887143953,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "real/b40822934d92994d3d348f9aaccffc6fa0d233b3d9a4657706ef5fac7fc5df05.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4854790e570cfae9",
+      "referenceIndex": 394,
+      "score": 0.08213455433706122,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/ac80db8fa3031c9a9d641a41c1e2d59b4363436f52698d2652c69650a94d859a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4936ddb01d7f097a",
+      "referenceIndex": 395,
+      "score": 0.047473880855146075,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/61f4ef0b83d6e157f416ae581aa9ef2701c4e150be77a0d74d1d6b5146bf7755.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4a0ef071f32a4f26",
+      "referenceIndex": 396,
+      "score": 0.41468231183102683,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "real/7a12c3a6dce0403938bbf64b91222ddd8c9d059a3af2592b258f856ad3c6d56e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4c7a01c99ce20b09",
+      "referenceIndex": 397,
+      "score": 0.01585534330505296,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/6b3d8cf10ca53561ea5181f401b576ad08e062f3e8b72dabf511a93b4be90c8a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4d12cd0fe67c89ca",
+      "referenceIndex": 398,
+      "score": 0.14867272243864507,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/3fce233dfa159d45ec063cb3a24000f8b8b890c153ce8b8110053ea30ff979d4.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4e9228104b3c2404",
+      "referenceIndex": 399,
+      "score": 0.014193607427606348,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/30cad518ee25a58f3ab40225237e5966adb9f81791987c52c3c0b16972ac5966.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4edec884ed5ca2ba",
+      "referenceIndex": 400,
+      "score": 0.1140536870114983,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/b945302550abe6465e42ad96465e918ccc38a631dff6c9aab08a950e098ddc2d.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_4ff7bd25b93c4f15",
+      "referenceIndex": 401,
+      "score": 0.2367883085596072,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/d3b7d5fc61e7ba18f16dff6235b18beb897573426f4fad8e1fab60d285094d42.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_517d0bf8268fd589",
+      "referenceIndex": 402,
+      "score": 0.16067650723153362,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/f393d167332db9eb6022527df3b331fe1c4b8e9cce68d8a356683b55a479a2af.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_526bed1470a16cf3",
+      "referenceIndex": 403,
+      "score": 0.007702459457015811,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/3f0323326476edee749c0bcf45b741eee195929f51fb6907f9d2b05f323e7c86.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_534d5345916af701",
+      "referenceIndex": 404,
+      "score": 0.0032761340682013985,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/7099485e383570fbbcf919926bc99ead223686da6d631328317bc4a2ef06e651.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_539e0871494dea5d",
+      "referenceIndex": 405,
+      "score": 0.0006797185074784322,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "real/1d92fbc511b0034fa9172a15dea32d9698a6b6550c4b8ea979b02cef68fae191.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_54097762ca6a9920",
+      "referenceIndex": 406,
+      "score": 0.19461313624461965,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/3c8ffdef9bc9822b2e412ed18ffda83d28d9a4d51d10c34c9a91f189c7127e3a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5546a4bed0141c70",
+      "referenceIndex": 407,
+      "score": 0.0003701186863076861,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/b63526c6a1a837d66ef7d3aa77ce2d4ac1021b0fb3e2141148c1b68d4f469444.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_554b49c5949332cc",
+      "referenceIndex": 408,
+      "score": 0.018518658289189315,
+      "backend": "webgpu",
+      "ms": 46
+    },
+    {
+      "file": "real/3f3180c0d6f561c78854f6dd574e830957c4c728427ddf67f72bed75810bcf75.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_55a78921461881d3",
+      "referenceIndex": 409,
+      "score": 0.2570408093128841,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "real/7bd0695e33cc363530b0b1fb76d69ea6f592ce9acf792707a381fdc86dc8aaba.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_56091be1873bf4c6",
+      "referenceIndex": 410,
+      "score": 0.009910969651201973,
+      "backend": "webgpu",
+      "ms": 44
+    },
+    {
+      "file": "real/d06f23ab7dbe8e03925d094fcdb6b460acd58955fb653f32ef887f29e2b26dee.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_569fdb7d91b4e046",
+      "referenceIndex": 411,
+      "score": 0.061247227710311165,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/54f7d9049a94940f0ce360f66b3ceb30a8e8da585c99e8ec8d89389c8f430c95.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_56a96142277e2b3b",
+      "referenceIndex": 412,
+      "score": 0.0029381545026684283,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/eb67ab3a4ae01062e5335162d8b2d3f5ea07f7cfeeb37904006628ba887bffd4.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5752e22421cbd850",
+      "referenceIndex": 413,
+      "score": 0.0024967230629530323,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/cb83ac1ef3a82b425f3f96da831edda54227e9536187bf6f2c990a6c36cfce2a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_577aa0124e4d6a6f",
+      "referenceIndex": 414,
+      "score": 0.0002895893256373088,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/33c4f092fbf6499d73b06e2fe8982309cd2ff66e0f28e26a967b6ce8b6094f5c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5a401476c1a897bb",
+      "referenceIndex": 415,
+      "score": 0.07449887815861109,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/8ca535e2ffce3a55e09cf932c2fe6b04fcb42755cdf811777a0bb7e5032a40c7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5b00589fc9a65024",
+      "referenceIndex": 416,
+      "score": 0.041778089725416065,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/da99de3364cb99627e4c55354934e5a47eb172470edf1f262d61aa2abdc20957.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5b5a879ab998b0f0",
+      "referenceIndex": 417,
+      "score": 0.9989278658387549,
+      "backend": "webgpu",
+      "ms": 47
+    },
+    {
+      "file": "real/255972fe8881a051e8c9407aa0eb0d5f1a5c983bea7adc581c4c90139daa6698.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5be5706b9f9f22ab",
+      "referenceIndex": 418,
+      "score": 0.0025044278974461786,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/e9f978a4ebe775edae1d79564e398c2943b19f905d996b0f9bf26ac13c7a6e51.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5bf354dac89b06c7",
+      "referenceIndex": 419,
+      "score": 0.0484302668753682,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/2854f0a7e3fc79babe659f1f8f0edd1186995551d8541d9fb6599473a479e877.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5c746298e5d7aef5",
+      "referenceIndex": 420,
+      "score": 0.10046596761719857,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/72757959f801fac6982cba14a2b669b67ec7d352277a866951840859e0e78a00.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_5f9aed2343da94b8",
+      "referenceIndex": 421,
+      "score": 0.02011398050950889,
+      "backend": "webgpu",
+      "ms": 45
+    },
+    {
+      "file": "real/5988b94c1f36b8095cb00c0e6ff440fb5eb2bc6fb6dafc202f7f4558293f20fc.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6043263dde1b62f6",
+      "referenceIndex": 422,
+      "score": 0.010874908695416373,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/9129d7d95b813590e0e69f761c8343c7925b16a90ccf2022f3e58dc4d9531b13.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_60deca7fe2ab7475",
+      "referenceIndex": 423,
+      "score": 0.25829296367299315,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/50b67bdd423d1d5db5ace6f123a1b65d5d7f5967e4ab45d5e1756584fde63a8e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_61b9f3a4db94791b",
+      "referenceIndex": 424,
+      "score": 0.0044385962535958045,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/68877b2192a6caffb1f2d063ce36b723562702af0b474af1c386ee37a19c68e2.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_620d744ea82f40e3",
+      "referenceIndex": 425,
+      "score": 0.8115850759500789,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/d23c636029d8d0ddee8b197198847c566174c8815de8c802664418106068b211.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6325c038418482bf",
+      "referenceIndex": 426,
+      "score": 0.0685775342181922,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/ee0b29e389e761556af467b826055beb8454a8f40321d07f72196d2475727563.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_65e94c9d38c2bd5b",
+      "referenceIndex": 427,
+      "score": 0.002246918048173598,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/773058d418efd64c3351f21f53f432d344a6adb7bfdf56915772e04904880b2a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_66f018052f50e4f6",
+      "referenceIndex": 428,
+      "score": 0.4589116302109429,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/2f136d13b1ede25a77cf675ce232ac3240631f21d5faac7842c47444f70a92ce.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6833931f37595779",
+      "referenceIndex": 429,
+      "score": 0.2934569037357933,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "real/dd9d4034d72364694f27abe837bd97064ea06a870aa54b42be350ef5ad476c32.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6843a5affdb5d445",
+      "referenceIndex": 430,
+      "score": 0.0005259978031545174,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/ddca6601015b95233d1c400a3cc7e39c9ff92f3c7afa9c85f665208510971bd9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_68907defc0c961e1",
+      "referenceIndex": 431,
+      "score": 0.0003838455871096448,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/0b16f7a141b370b8c26bf60148d0f88075eef5a1fd6587dd7f280ad0a9653526.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_697303f8f5a0b4e6",
+      "referenceIndex": 432,
+      "score": 0.5163096421243475,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/2a809406ba4c449022a4ef40797e82a3ee36bea2f019e788928a5f46e59b7472.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_69afae00d78ac1ef",
+      "referenceIndex": 433,
+      "score": 0.018879864044539126,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/e3e987cab1c69219eb478a7795b775e631db853ec8ed39e98ad903491918bb59.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6bae9b436b6a15cb",
+      "referenceIndex": 434,
+      "score": 0.07817186871882953,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/56b02904793d9b416a93f5858130fa46a9fa0dfe27d923653abaf3066b89804e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6c130c93eaf833a0",
+      "referenceIndex": 435,
+      "score": 0.003249754825052827,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/e3845c7d0257b039e0fdafc860bee39b2430c2ae9acac4f85adc996a5fa7e0ac.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6c18b3182a012e30",
+      "referenceIndex": 436,
+      "score": 0.002269360685945468,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/590bc827aad73b5916baa9537a80dfdcf3db7dddd180061618c49b99b6b457b7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6d4cc6dbb365c22f",
+      "referenceIndex": 437,
+      "score": 0.001415726400112713,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/a99583dbf495da9bf121f8b5a49f664b38fa6505b71ad7300223dfad480f4d1a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6ebb5d6952eb10c2",
+      "referenceIndex": 438,
+      "score": 0.20803730402505977,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "real/a2b00bb5fc3aa6f4063899e619a222505b6e8d09e4199d33cd8f71233544fd59.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_6ff4eccba22c32ee",
+      "referenceIndex": 439,
+      "score": 0.7991307829266031,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/0afda6186df0a474f599b78fd624d52ffb6846040c23a822d9cb7869d8ae91f0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_70314a9f079fc940",
+      "referenceIndex": 440,
+      "score": 0.024392915297083314,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/118a56f7d8348b03a7a3ddc429bb9dc7fe10eae433c7a368ea7000186d034e7e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7198fa0857500b4e",
+      "referenceIndex": 441,
+      "score": 0.28173182946625414,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/cfcfcd34f5306d2be9eadb32bb50f5a71f3a26a5c795a788f5aeccdb1542a000.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_71dfd53737d44fd8",
+      "referenceIndex": 442,
+      "score": 0.0005073784826847449,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "real/fa5efbc05a544ed49126364790f77f5b97626fecfed3d2fb69507834ca4a234a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_71f5556efb79e111",
+      "referenceIndex": 443,
+      "score": 0.004221769635857128,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/9c05f0fd66353454b12d9db30b620e9588586eebe89e287742589024a021a4f3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_72ab500856e28bcf",
+      "referenceIndex": 444,
+      "score": 0.7156716559255117,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/d20c7ae25e2b97edf05b16b5e34b5ba0140524537ba84d6503574cdc82d42dde.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_72cdb4837c1600b6",
+      "referenceIndex": 445,
+      "score": 0.005765344524271706,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/7200c2a90565ae103c85ac1099dbe4c7ae1ce70b67c2591ff50c7184ef7f29b4.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_74e1827e460d4854",
+      "referenceIndex": 446,
+      "score": 0.23874231118308673,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/aaf3cb4ba093af4bcb99179dbd573c7c39f88a372944542088129977804418d9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_75fd0814b0d48e90",
+      "referenceIndex": 447,
+      "score": 0.000251930065934856,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/ccf3af9aa5bf6d5ef888e9eda1551cd1e19fa8f300d3f355fe2622ddf7f7cde4.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7772b99700e64661",
+      "referenceIndex": 448,
+      "score": 0.0470356459383904,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/f7b814c2085099c2df315864c7b86de31751c9b847fb2c217986556ec9091a50.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_78204ba22763b1d5",
+      "referenceIndex": 449,
+      "score": 0.23030417535114348,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/0b2d2e14ef2ae6403e6030e7310b491935903e793276e0de9e5d87813d41c4ea.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_79dadac5124f292c",
+      "referenceIndex": 450,
+      "score": 0.007940690706128708,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "real/0551e55d7acc3afe9712f684b944f91c726def704458afbc4df15b5c6511764c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7a533589f2a64458",
+      "referenceIndex": 451,
+      "score": 0.00518952577985309,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/841a6b30aca92cb899e1fa688c910598e7cf108132c3672f652dcae00c1b65ff.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7a6ba553e83e554a",
+      "referenceIndex": 452,
+      "score": 0.36896717908144067,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/c3cba37c7abe14b81fba19edc41bf4fd771b80228fd9a20f065a27012a48f3af.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7b8ba978b8f60421",
+      "referenceIndex": 453,
+      "score": 0.20727670647270782,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/5b12d4a56f16abfa5fbefce5f8d58e35325a415d49b0213178d59ed328652283.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7cb343824d0e8223",
+      "referenceIndex": 454,
+      "score": 0.03691814404976271,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/1d689f1d29ebd3d889224b4c2fe59a89c42c62e0b4878abeaf49d851543c27a0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7dbfeb4cef319270",
+      "referenceIndex": 455,
+      "score": 0.004455891019633396,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/d7e252e5fc3f923886c0e53c8fbef2f366091b6885aed5d74be260d77b397dad.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7ec5e980e92024e6",
+      "referenceIndex": 456,
+      "score": 0.000059288944509699706,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/b3530328507d3d47b8d0371dddacf4c836e1accd754e5abe78f22122f0afab16.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_7ff76c84761e761e",
+      "referenceIndex": 457,
+      "score": 0.12864769521484828,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "real/d0453d306cb023f04740ec34e039a230f277ba87d5172234a20879d789002f64.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_80611262aa320134",
+      "referenceIndex": 458,
+      "score": 0.025185472813228034,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/bb44bb7fb2b370f019d7e98f712b8c5bd5d2d90d7ac96461a134db10e214a07a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_80d907ff68a77e90",
+      "referenceIndex": 459,
+      "score": 0.059000534595498956,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/0195ff222ac8801f80882e631c85b105c37769fac760b723958fcb81d95c55d8.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_81dc1dc4bbc22917",
+      "referenceIndex": 460,
+      "score": 0.005782628164627879,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "real/ddff7114c7127213c3589241385b650693078909552c07206722e81f48ef901a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_826690670ace3be4",
+      "referenceIndex": 461,
+      "score": 0.0009483447795675219,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/4dbfb2a3bbf5cdabb49ebc326203677ebc4efb23e7c3b5d13b239181e633e209.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8501cf7421671938",
+      "referenceIndex": 462,
+      "score": 0.36572813479958394,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/addbc42d198f5bea7c98a044f6fbd06fb19be17d70586fb7f316d6ad5a5bf8af.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_85dc1feede5ab731",
+      "referenceIndex": 463,
+      "score": 0.5696019495406147,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/c6a684efe06ea7f28823fde463d76e1a32d789f06ef456df499f2a77b3becb64.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_85f53d928f835b22",
+      "referenceIndex": 464,
+      "score": 0.23284383846557968,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "real/dd86c1894a890481a45a13970475f07593eb7b77fda3519824b2489a48f4771d.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_864fddb487280815",
+      "referenceIndex": 465,
+      "score": 0.00019566425272738293,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "real/cac223d2fd897ba340f4452295b92f056ed6d7fbb848c2579147a8a8bc8654ce.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_872601d03eddc9a4",
+      "referenceIndex": 466,
+      "score": 0.83616668228555,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "real/50ae9dcc42c3712f631ce5616e9d64fd1a20782eb323a83aad96895fdbabe7a0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8814f0083f1744b0",
+      "referenceIndex": 467,
+      "score": 0.012957920770460013,
+      "backend": "webgpu",
+      "ms": 46
+    },
+    {
+      "file": "real/a309c8357a09d8db657f714944ed1ad4420702b5e4f81bd8c250ea4140f8acb9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8878aaad631eb8fd",
+      "referenceIndex": 468,
+      "score": 0.045942135381695975,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/a5fff5ff2d6cd88c5025b24349fe12aa4b48d5fa84455720a108bead1b349c4f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_89a6a1e965ba26a9",
+      "referenceIndex": 469,
+      "score": 0.007885468404709373,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/4304a9326d235472f83900eaef22f07079efb4108423b8412d07a0d3f19ad250.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8b7fee1942ea8849",
+      "referenceIndex": 470,
+      "score": 0.009551285324409721,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/273543de5507fda704d814033eb9fbe034230d412371722915ae7e9195af4342.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8c7bc58f9c7e0791",
+      "referenceIndex": 471,
+      "score": 0.1135013627764486,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/07bac629148e41dc339d9f0c2df7ede4c80a6f0a62ea41b820c82d56dd407165.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8c83b62f334b77ff",
+      "referenceIndex": 472,
+      "score": 0.0015145917088949198,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/e599db2a7b93750479852a08b34ccdf8882d0da8ecda6f4d9f17f5ad9eafb653.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8edb19a248373836",
+      "referenceIndex": 473,
+      "score": 0.9345219673658262,
+      "backend": "webgpu",
+      "ms": 47
+    },
+    {
+      "file": "real/10e863672b552d0159bf80d33156275176dcd38de7eacdc6dc294ac0f51037eb.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_8f894ad5625a2311",
+      "referenceIndex": 474,
+      "score": 0.002147659279121541,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/743b794b143b6addf88e0682795d1e6f5ce54887445f790e601ddef7e54cf710.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_902606f16a6826a0",
+      "referenceIndex": 475,
+      "score": 0.6130970133271804,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/f95e63c4fe3ad60ccd931ca2627a1c95257beb67bbdb661d573eedb98ebe275e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_905f2081595488f2",
+      "referenceIndex": 476,
+      "score": 0.52801167366758,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "real/11ed29cea61d34eb336daaa5bdb61eb433c9ca9f0be002b6eba4246111a242f1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9469909dcf66877f",
+      "referenceIndex": 477,
+      "score": 0.585428387582024,
+      "backend": "webgpu",
+      "ms": 39
+    },
+    {
+      "file": "real/ed45fd8c8548a2278a1e2cf01e23089a55d40176c1b302781dfd44011c4138c6.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_95d16a6155425f54",
+      "referenceIndex": 478,
+      "score": 0.0010811774714901674,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/0582e779f1bf548a4b4663af71f1a34ee2b728dda636951bb7534e88a1ec3e4c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_95f636455e31a382",
+      "referenceIndex": 479,
+      "score": 0.006889585566991349,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/0428bc70604dbd370065d102549fab479e51fcbcb67c592a8a93c1b6b24e7145.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_96e193629871022c",
+      "referenceIndex": 480,
+      "score": 0.18629200689392025,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/745ef586e6ad1f53165d7175f4ea264e99338173f0fb90564183ce923849be62.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_978502eef1aa0d13",
+      "referenceIndex": 481,
+      "score": 0.8267252168512169,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/7be827bf41b5782a69ca1cb5e1bd7a0ffbf6b2302ebf322c81cea3cfe39cb93b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_97c0c59213737f10",
+      "referenceIndex": 482,
+      "score": 0.41066646260444545,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/ddd172cfc5e46a3887eb264ed4be2b4c29ce6976849b77b702657fbf879f9b27.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_981c8ba68da0da41",
+      "referenceIndex": 483,
+      "score": 0.9872548236847476,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/391c7895bf5f9f30a16de9d357fdab291062e05d32555d543607d8e1455ca9e5.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_983c3d933014ac0b",
+      "referenceIndex": 484,
+      "score": 0.2750263176393015,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/a8de763c7a10f014e58b7b2495fdb4eb1387a0c329adfdb86ce0bb6b16df3bbe.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_98cad664b7d00a9c",
+      "referenceIndex": 485,
+      "score": 0.0027908072355830177,
+      "backend": "webgpu",
+      "ms": 47
+    },
+    {
+      "file": "real/b21231640cd2d11b491b132950b50fc72e65a2e3f2a9903eb896806321440455.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9a72889ee03d73a3",
+      "referenceIndex": 486,
+      "score": 0.04110572539261502,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/2754dd6b5ccb5e95f05dc80e848dfd92ea82b3db0f665b12fff0d726ff7188fc.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9a8e4d5497293d5a",
+      "referenceIndex": 487,
+      "score": 0.005423593388250642,
+      "backend": "webgpu",
+      "ms": 45
+    },
+    {
+      "file": "real/597e4440d27af01d4c62c408ad4daf6d277097bda7309a8d49499cfeb2005475.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9c5ee757fa1ce0b8",
+      "referenceIndex": 488,
+      "score": 0.11447291559612155,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/977ae6bba056ed35199738e7204c854e03efc9478a902d1c43454c5e0ad37932.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9cbfacd061df0cb7",
+      "referenceIndex": 489,
+      "score": 0.2920700619746252,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/8b9afc0efa23831f6aaf8fb96909224d5bfc174c42800ae0cddc0316bfe1f3a1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9e6a05826a8dfc7c",
+      "referenceIndex": 490,
+      "score": 0.061348993454073214,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/c6b1572ca00ca2be3f3cc3cdd5f2cd13dbb9703031c7658e124f6582b57a7e77.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_9eec29e3b118b712",
+      "referenceIndex": 491,
+      "score": 0.03825750611544318,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/3c2fa7d5721892c1c72067068d37a4f4255927e47d9ed3376d4140fb51b15ec7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a0236b70a551c4aa",
+      "referenceIndex": 492,
+      "score": 0.016150841966326452,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/4acfd392aa7c82147bc60fcc32b9f31eaab740c989cdb836eb6eb2f9f8ff0b2f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a04ec0b930e9da66",
+      "referenceIndex": 493,
+      "score": 0.4447683281351008,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/b553128d61d0e05f2b1f02120138709fccc01640ff4297f16f24d49562915496.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a122d6a358aca32a",
+      "referenceIndex": 494,
+      "score": 0.007926624281495875,
+      "backend": "webgpu",
+      "ms": 45
+    },
+    {
+      "file": "real/efc40180c472d6518a8c7bd97557ce2b80237d0345803453e7293a91c361f11b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a2a9fe507171fd5d",
+      "referenceIndex": 495,
+      "score": 0.03245626360155824,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/d5b2f9444d0d220776d5f6204849cb2646d36201a982df868bc438ac9940268c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a3bce93a1f85e753",
+      "referenceIndex": 496,
+      "score": 0.8539435329308527,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/60f1ff5861f653b7c7ce1d920b123a2abee83afb2df5eb866152f69392d74025.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a5649bf36e04eefa",
+      "referenceIndex": 497,
+      "score": 0.030779510726656998,
+      "backend": "webgpu",
+      "ms": 38
+    },
+    {
+      "file": "real/8c9e566d71a06d0de91ef114433f84ab293f98de571993c11f0560c591036553.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a61ac2bd6c0fbe6f",
+      "referenceIndex": 498,
+      "score": 0.029171046178983796,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/1df50fe8b55f848b76ca8aa6b8721d349bdb33fa2abd1016fc980514e4191f79.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a761673ee6dc3124",
+      "referenceIndex": 499,
+      "score": 0.0007313291055992456,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/41ca729979424cff2ce7deafe1e9412a011f74d1ba3f71de88bde9c488314362.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_a879c728f07675a6",
+      "referenceIndex": 500,
+      "score": 0.06159993735284713,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "real/061806e1680307970d0b43afb525bfd655ca88dceea7657c1c2c494e973064a0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_aa5782b9a08d297e",
+      "referenceIndex": 501,
+      "score": 0.012453799111113783,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/525b8a88aff0a099d72af1a4f4b2b34aab8266853f8030e44ad31bc3d4cbabcd.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_aac405248e9b7c8b",
+      "referenceIndex": 502,
+      "score": 0.17203705021251786,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/6226edf66198b015e924b48157a7b4c84fb4c6742ac450d294a2e6f3ee86b9a0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_abcdec9ba2f16efd",
+      "referenceIndex": 503,
+      "score": 0.033921855036363496,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/c3bc491b02be81d45fb0f59f06d98a54b966ec17949181a34821f85c1e8f14fc.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_abd3ce2b380c17a1",
+      "referenceIndex": 504,
+      "score": 0.005031365827840847,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/1f8afcc06c798829b195a34b69adcb607af2446c565f965a5462acfb9eb17570.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ac32e1e3473a38e3",
+      "referenceIndex": 505,
+      "score": 0.4891143061876877,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/1710de425d2f5fa64ebc62922477be67e8f4f7db3ee577e2e135cb474be1587f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ad23cd404aef4ccd",
+      "referenceIndex": 506,
+      "score": 0.03884697263035832,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/d61961243649c5f78974894898fca16bce99100835e6a72498606b06b6a2440a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ad7e219243f39ef4",
+      "referenceIndex": 507,
+      "score": 0.2613431681439678,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/689150d86de9279247aa706e7d4ab1451877afedc47812f1ff269281844a34cb.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_adfc18a346339503",
+      "referenceIndex": 508,
+      "score": 0.0007170628491090437,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/83de3f09d671f4f4dc1429b7a5ef6ab8d0d840f8bbe684bea8cbea1fb0a2bf68.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_aef0a8bc66d5205d",
+      "referenceIndex": 509,
+      "score": 0.02373138235512044,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/1bba8160d76c35c122476cac07a35382c8ec3b3f435c0bb1690df87f7fe79498.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_af36f6a1620e83b5",
+      "referenceIndex": 510,
+      "score": 0.004090456380247719,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/79d4e26cd5ca0f6be0a1b358de62e8b128d143e4a0f941d38b40c776f36ed2a6.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b12bf6c38ba86556",
+      "referenceIndex": 511,
+      "score": 0.008133528645843185,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/e9e9f2d66b3989b4dd2374ff41b83e7d57aa76c982566ce6c9aa3cefb0f0f68b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b1bfdbdf9dce22c7",
+      "referenceIndex": 512,
+      "score": 0.005008601593751586,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "real/abead91bdf8e4e3b7f2f113017a0369a7a8c1469593ec794f9ca6dbac8216f6a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b3455254b3790813",
+      "referenceIndex": 513,
+      "score": 0.004095976795937164,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/09b0f4e25e41ccba1ebc7e2e5f1970c77d9e9cba48df90cb541ac5724664cf0f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b3e12eeb18dd3c84",
+      "referenceIndex": 514,
+      "score": 0.7853952934836396,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/bab38df48800fc2c6846501b1050a9456194158606ae94145fa0a81eb86110a5.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b40a6634ebe48f2b",
+      "referenceIndex": 515,
+      "score": 0.810421900313533,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "real/d2f20c0886d7e3307988edfc2a1192b26658fe9c42a1f85a12b2dee4d8760919.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b441452de301b7e2",
+      "referenceIndex": 516,
+      "score": 0.0002768631067070623,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/dfdd14165067dd9f3413ba3a4d5b03bd3d7d25a52d19e0b4d8cc1e5e6d5c382c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b4bd333b05ccc5d0",
+      "referenceIndex": 517,
+      "score": 0.001421390816190773,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/ab3ce1dc744f6ef18db11c38b25c8995941c4634af60b27ed6e5f4644ee42097.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_b8b937211799ef8d",
+      "referenceIndex": 518,
+      "score": 0.0038850374896825008,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/d72d07dae54928b702096e27764f397064120424185a67e6fe0d6396971e16a7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bab1e2360b1e6847",
+      "referenceIndex": 519,
+      "score": 0.016420690234550128,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/b1eea7a2fda1e9a0bb88662f5769443e1e1ae3e7ab75e0a1954802bbccee4c3c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bacc60bd6f528993",
+      "referenceIndex": 520,
+      "score": 0.06179450699060778,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/e166af7021f05b4e6df6a3e3757be5abe9f1b8c7a408172631f99f23cd991698.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bb821c3ef0d6f317",
+      "referenceIndex": 521,
+      "score": 0.0019836182201067227,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/b41d9d49bb3ebbce67afa8ae62d12177957623964ec3d1f966881c4098823f54.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bbb06ba600c9b472",
+      "referenceIndex": 522,
+      "score": 0.0676969216524001,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "real/9da39703ce27f9f57270664dfbff6aaea43e4c876de97d7dc35e19e546a512cf.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bbf50ddbb9d5564d",
+      "referenceIndex": 523,
+      "score": 0.016778723379153624,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/8da22c6a7b73c2270d828c1da9c9c0c047ca1cdc30ee5f185bf9ec37ae48af20.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bc4badad2666eb7b",
+      "referenceIndex": 524,
+      "score": 0.00496908240978399,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/036a4c955af5080db79c87464c84ec5bea1b5ecda9f56f080c35a02bb189eaa3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bc7608b50a961ba6",
+      "referenceIndex": 525,
+      "score": 0.0015112508399607238,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/a871d382aa0b40df3fc87d1b65165b69bb34d23314cc5126199c4378e0f5ff85.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bcb13c1ab0ec084a",
+      "referenceIndex": 526,
+      "score": 0.5075970703521848,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "real/149ea78793db502227fe2037e84a067a67ec8433499ec2a87bc6f583fb6d38cd.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_bfe4e92a6abafe46",
+      "referenceIndex": 527,
+      "score": 0.04373738576950966,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/81c3d2b441feb429f7fb52c1abad33e18affa8e39326cf6c351ee4d1c42bd52b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_c0b6756c4b0bb5d7",
+      "referenceIndex": 528,
+      "score": 0.05074020614397932,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/cf52f528f0f73dd6c2d06b96aec5c63c100012a6dcb1da8eec83aa390389a2b1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_c3ea1d6ee9591a18",
+      "referenceIndex": 529,
+      "score": 0.5362206195358866,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/bf0e123ee48f97ef5c80b02c4049c26f93848059d11388b4d466aabad7d8f4f9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_c792d1d41af8f8f5",
+      "referenceIndex": 530,
+      "score": 0.005220105884345979,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/0a4fc95237cae87bb2fff34d183935980fbef5420d2f9abde36f0e6faa9f7af2.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_c918c8e0ef80fe00",
+      "referenceIndex": 531,
+      "score": 0.0010471027321016378,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/a9b0b08352bf20156f179f0a0f2815cddcdb4a0b023ca630109a3efae7fb0eae.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ca71955a61ac639d",
+      "referenceIndex": 532,
+      "score": 0.22836565881488372,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/4c48a3f6b6813bbed87e55144251b5a53dbda7dccd1c1407fd88ebe50b0e9d52.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cad282b9edfa61d8",
+      "referenceIndex": 533,
+      "score": 0.008099991556667211,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/5e716dbfbafa2d550d2c09f61a2fab22433e24db56a64c46ac5bcde59a995541.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cb9d0326742a3504",
+      "referenceIndex": 534,
+      "score": 0.014413191217484916,
+      "backend": "webgpu",
+      "ms": 53
+    },
+    {
+      "file": "real/5631188352c576445dcf6f0c687a386eeabd419c07b151de4087afa77496b9eb.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cd5ce87adc68bef2",
+      "referenceIndex": 535,
+      "score": 0.0644616198275526,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/423d74f0900145905b5d5ac02fd544f979a1c3093e92c5c15183214afa6874b7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cd82a557fec03a7f",
+      "referenceIndex": 536,
+      "score": 0.0003122426025932996,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/b91fc612e344f2971713bdb429e01e0711ff4994fda12b2e459b92145608a47d.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cdedea7665e12b0f",
+      "referenceIndex": 537,
+      "score": 0.0019009852380505324,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/d52e24ff58cc3087b463467e9cea860b0d4180f92443c6bd09f786de3a2d0841.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cf4b7039988e8097",
+      "referenceIndex": 538,
+      "score": 0.1692561454148045,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/bc604214eba816ebd2621f320a808a22b0f5183f59181b6698137cd24877bccb.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_cf81974e591f7825",
+      "referenceIndex": 539,
+      "score": 0.19553240286476506,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/507b976620a4919771238d1b7e33cc8ba454d0ac59283b71ed663166bcd8eb14.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d209f39dd71d356d",
+      "referenceIndex": 540,
+      "score": 0.0029720242435937287,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/d988e320dbbe061d845d1673f7653f0157ea4391b6f411805950550ca1e8ffa0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d25db153b75ce0d2",
+      "referenceIndex": 541,
+      "score": 0.00042934840912430136,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/48edef002e28f7c350c13fbe8ca2db4f2ca605d73ef4de734f934996fddf4140.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d39032dd0f1f7f27",
+      "referenceIndex": 542,
+      "score": 0.0294468406463054,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/1f745120675c0145a608612eb58f3c883f667241798958cf478f9e8d428aa987.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d3bb3abcc802d041",
+      "referenceIndex": 543,
+      "score": 0.013682976544618397,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/5200ee495ac7da552356fae06b6e6c334fbca148371c35d6cc756f78ddec420e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d432d45e42ae7e15",
+      "referenceIndex": 544,
+      "score": 0.8671662916315027,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "real/4cd86d2dca25fcd889f6ca97c2f2712038080cf2fd4270a8c1d3e61acb678697.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d498be1090fb6195",
+      "referenceIndex": 545,
+      "score": 0.10105582683290099,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "real/cadf078f057d2d3d922cc31f90615d218fa77d5b24a4cfb67006152f0b505cef.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d648b2ae1abc09f3",
+      "referenceIndex": 546,
+      "score": 0.011465656399513855,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/ef90559db1aa339caa2437e4e65cd2b840f5a5926e8bbf83c303186e6860a4b1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d680e4254373dfe4",
+      "referenceIndex": 547,
+      "score": 0.08881396367530098,
+      "backend": "webgpu",
+      "ms": 44
+    },
+    {
+      "file": "real/48fb9bba8f55c196a89b4c3100d52d9a6b91b36490347b2ff7036d1ea9611a35.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d8f7fd1906c9326e",
+      "referenceIndex": 548,
+      "score": 0.008283313514207361,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/80364732393abd291235fb0708706595aee88181a58ff46744d8667d4d712160.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_d9da038f9de4239c",
+      "referenceIndex": 549,
+      "score": 0.0935241125834824,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/96d7fd5f6840dbdb6e599bc70678c143ff9a1b1a900bf0befa598457cabfd3c3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_da0f920cb8efbbe4",
+      "referenceIndex": 550,
+      "score": 0.2767836811597463,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "real/4fb7016db64f02d34f1ada07771d32abd9a901ea7d7afb9a81aea7dc7f80b64e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_da2bd781fd4cb345",
+      "referenceIndex": 551,
+      "score": 0.009133229166852684,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/3f690e97b9d490689651865a542bf1beda2b18e3731fd0edcf1ebb25697d3390.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_dccd539b0900d846",
+      "referenceIndex": 552,
+      "score": 0.009184160275640599,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/5137bab20a93d1babb27de80a44b9cd99074825e67dda5e52c732ae5e9739cf8.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_dcf7e77ed4fcb59d",
+      "referenceIndex": 553,
+      "score": 0.12626672424346694,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/415ee72bffd80c6ef5c017f5358edf9ca12a59ebcba9def391d930aa4aa633f6.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_dcffa372e15b7f49",
+      "referenceIndex": 554,
+      "score": 0.597166313918683,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/e2abf7e143a08b94de9cd03058f239fc25507d6e2080445873508f4a42fe5818.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_dd592422d24a1603",
+      "referenceIndex": 555,
+      "score": 0.013912717735356385,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "real/907ea044a6347ea71ce37d1ffdff959572a4016b0623f6989a518f5f6a4c4b81.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_dff6f60afdd03e92",
+      "referenceIndex": 556,
+      "score": 0.00001173875616664077,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/9e2cc01ef485839d0f415803dcf3fe0c2278240313c7d9fc873d5c9e9b7707f3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e01b3061c3f006dd",
+      "referenceIndex": 557,
+      "score": 0.1802682320483279,
+      "backend": "webgpu",
+      "ms": 45
+    },
+    {
+      "file": "real/26c4d9aeb06c139c2ed704960c28a33ae12389c7401d0f93b29fb8da32210a02.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e056450d5d650ea9",
+      "referenceIndex": 558,
+      "score": 0.772203053167096,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/12d1221ba04ca78795136ed2aad758f671a8e930a2fafd7edf868a11c64c7d93.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e0c0969347aad030",
+      "referenceIndex": 559,
+      "score": 0.0012807058442627559,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/194635a9127fc1c9e868bbf18c43bacc9c20be411dc6fcdca5efc6e8a600f4f7.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e14c67d99954be35",
+      "referenceIndex": 560,
+      "score": 0.003804924379663913,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/0249da5dd9b91df9ca56acb363cd2521976e28fff62f0f94270acce9145ab7d0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e14edc280eed7b7a",
+      "referenceIndex": 561,
+      "score": 0.03748186002668939,
+      "backend": "webgpu",
+      "ms": 44
+    },
+    {
+      "file": "real/df5a797b838d3bca5e43a3e9e36a0c35a59846e8362fbb2fbd2e69efcb815c4e.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e16488d284c921c8",
+      "referenceIndex": 562,
+      "score": 0.021166166493970826,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/4344f7b46ba21381e57abf6ceaa0f60d17f8633c678ddf43ea7cb2950c84fbe1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e238009ba714c2f8",
+      "referenceIndex": 563,
+      "score": 0.050144898675068945,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "real/0384d478f01da910e8b4321bb5a81cb7eca62657a5bb429fedde0a4e23b7156f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e25061c510cc9747",
+      "referenceIndex": 564,
+      "score": 0.04245163090658158,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/8c3ec14ed252983aeb176be8d8e2981cfde051ad0ba78228dce8479bdd2f2d86.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e2d75446564c3f89",
+      "referenceIndex": 565,
+      "score": 0.0021771943012723473,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "real/493734dee2e52506eb257201c7db41163635279c8af56f55aaf4622a952b0634.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e352b1187ce99a45",
+      "referenceIndex": 566,
+      "score": 0.0532422622345066,
+      "backend": "webgpu",
+      "ms": 33
+    },
+    {
+      "file": "real/ffeeec5e8c1ef4fda883fbe0b7b64d5545988ee9e384f7824c6ab8c31c2784cc.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e4470963bb65ec52",
+      "referenceIndex": 567,
+      "score": 0.10571472709443101,
+      "backend": "webgpu",
+      "ms": 48
+    },
+    {
+      "file": "real/f84537ae5f63164e01ef8bdfecbbf3e35c32af5cf59c43972e1023d9d8584252.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e5b2f74566fa06c4",
+      "referenceIndex": 568,
+      "score": 0.008287066914427637,
+      "backend": "webgpu",
+      "ms": 49
+    },
+    {
+      "file": "real/ed79fd6f5d7092d665f96839ccb1a105698e15b45872f1988799664736ef58de.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e5b5f77f3787967b",
+      "referenceIndex": 569,
+      "score": 0.18171052250164382,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/1e42f36d5c6a6666e88ca8670c2ea5ef9e1c6af629340a19f5bd4750ee177565.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e5ce4b73c57fc2db",
+      "referenceIndex": 570,
+      "score": 0.0018748724282229852,
+      "backend": "webgpu",
+      "ms": 51
+    },
+    {
+      "file": "real/e78777be6d68579d0d2bc14e0b495cc4ab842015eb583799577eb2800f42eb7a.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e671284913c2cb97",
+      "referenceIndex": 571,
+      "score": 0.0003434862746010527,
+      "backend": "webgpu",
+      "ms": 56
+    },
+    {
+      "file": "real/edc92e0579ec8777caa7f4e9861007d67d3e4bd8d6932d1f30d75dd20aa98971.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e7966145efde61a5",
+      "referenceIndex": 572,
+      "score": 0.0003339329912642534,
+      "backend": "webgpu",
+      "ms": 55
+    },
+    {
+      "file": "real/0ec9eb69d0bc5d9204cb92dd8bd534f41a7febedf129fe0139dd2bcf0a996580.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e7f45b9e1de2c6eb",
+      "referenceIndex": 573,
+      "score": 0.012188964779219689,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/972a9dcaa739774454a96db9e2d19855a0d7220559f276c6404ef799995a59e8.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e7ffab5a52dd9820",
+      "referenceIndex": 574,
+      "score": 0.0035220575444313714,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "real/6d487b5b54b18e4473fdf0355b2c7293580d5fb2b3dbd553cd865888a94e9be9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_e81fe04c334231af",
+      "referenceIndex": 575,
+      "score": 0.2514858975979268,
+      "backend": "webgpu",
+      "ms": 52
+    },
+    {
+      "file": "real/d0315c12f23be1d0c2e203fa0f6a160afaacfe2da5edb486e0f1b669f1dd5845.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_eb59a7a5d5518d31",
+      "referenceIndex": 576,
+      "score": 0.07804232159855223,
+      "backend": "webgpu",
+      "ms": 54
+    },
+    {
+      "file": "real/c0bdda06fe49f98dbb6050ec0f9df38a44520e30f3375c298375e844d10e2d46.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_eb6f07ca3fbcdb01",
+      "referenceIndex": 577,
+      "score": 0.04548468507110332,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "real/de7c6ae5389da545f43491062609f9b036e95559dd28fbf7f3d0c09f02bc11e0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ebb3973705745056",
+      "referenceIndex": 578,
+      "score": 0.05592739474628799,
+      "backend": "webgpu",
+      "ms": 50
+    },
+    {
+      "file": "real/8a004225e769e38c082c349e126fff941020be0b6641ac7fe9c7bf2743de739b.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ecf2f7cda0dd606b",
+      "referenceIndex": 579,
+      "score": 0.009115915253600832,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/413a8c9ad7a2d617732e4a480313a377281133e7b2acdbbb8d72f8a5f86590c3.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ee57bbfb0ebab0a7",
+      "referenceIndex": 580,
+      "score": 0.002190773612280526,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "real/4d86be15942c71935adac24faeb4532ca79cefb69d93d2dabdc4f9aded74bac5.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ee920107e8522456",
+      "referenceIndex": 581,
+      "score": 0.035636600241830574,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/6e17d552fc1b1135ffb72980a6cf2e463996dc92255571b3a494e52d04c0479f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_ef5af4df5d7a8779",
+      "referenceIndex": 582,
+      "score": 0.11398181887253468,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/a65c9ef7027c39643aa9ad86449bcdfa00891e492999b314fc1b47fdb0acfe05.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_efca145fc7ca78a2",
+      "referenceIndex": 583,
+      "score": 0.0007929342129087359,
+      "backend": "webgpu",
+      "ms": 58
+    },
+    {
+      "file": "real/7085853e37722e5c8ffa1c06597352f2f505b463d9d647b36508b029f764aff1.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f0e1f28fddf194bf",
+      "referenceIndex": 584,
+      "score": 0.007452392585900643,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/4d47af10c19117472bd5c879ad425f04eaab2d0262a20447dcce58bd3c8de4a9.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f1a294b48a576376",
+      "referenceIndex": 585,
+      "score": 0.4553571554729737,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "real/838e761d5ad9ce5bfbe71f3b88a882aa16912c52a8c7ffc70770eed510aceec0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f2a0d09a8a1471d8",
+      "referenceIndex": 586,
+      "score": 0.016918719717625933,
+      "backend": "webgpu",
+      "ms": 59
+    },
+    {
+      "file": "real/32b8303653c14ebadb04c6a8afe81d04161f2a0e4ee603ed15719d3ce5bbd464.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f2e0e82060279d11",
+      "referenceIndex": 587,
+      "score": 0.0021527276525787078,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "real/91d7ed8da76b4216645ad4b40b3a394b0cf36b48965a25320c695e9e0a8ccf08.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f44cdd2942011550",
+      "referenceIndex": 588,
+      "score": 0.023378183586592237,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "real/8bf9102bd750e9e90ffb10263dbd490308584bbfccd21da7671fba012d137a23.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f4948f0bd30a18b4",
+      "referenceIndex": 589,
+      "score": 0.48043008522502967,
+      "backend": "webgpu",
+      "ms": 57
+    },
+    {
+      "file": "real/a93178795748c739adac2ebfa831ce0bbe5b0a8535fd6a7329cce22481d797db.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f51042779da77131",
+      "referenceIndex": 590,
+      "score": 0.0010803764464139465,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "real/89ef4ab274507ec5f4412574800ae7694f20ef98545a2fb4bb17e9e2ad0814b8.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f7ac2b411972923b",
+      "referenceIndex": 591,
+      "score": 0.004336222132360452,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "real/a0c793c4a1cc7a1e123a86f773f20347e0ba3cbfbe62f2d3ef205bfa247114d0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f7fb45fc9f5e71b9",
+      "referenceIndex": 592,
+      "score": 0.07828982678536488,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/99cf9c57932849deb1cf4ce591136f8a1f2fab94333941c4ef9442aaeadc706f.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_f98a01e056b70647",
+      "referenceIndex": 593,
+      "score": 0.01936188688389464,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "real/12d7ab6fa5b31eb575353b4e7812f6bee0ca0ec2cbda842a0ffcfdac93c25f10.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_fabc6e2324c48ad4",
+      "referenceIndex": 594,
+      "score": 0.017304311056623597,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "real/abbf3446418ee16f1141024af6a1c4a8fab3472f4b96b555fa00e46a56044fa4.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_fc0a1a2b56d129f1",
+      "referenceIndex": 595,
+      "score": 0.7111557233785539,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "real/64e0aded271fb89677dcc503d7e0c1ccbc0fa9acaa5cf7e132412d4d5ad68eb0.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_fd8060d94df19cbf",
+      "referenceIndex": 596,
+      "score": 0.07389534038328381,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "real/919058da61fa14463f39a78a0d1718621b296bde8e9783698e566c49579c2274.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_fe57e5f58ff182b2",
+      "referenceIndex": 597,
+      "score": 0.13505111921011034,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "real/760115c4f9626a774f1997ab946ea11db558f2dd6bd1048f3f81c38bee761581.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_fe67317504c74466",
+      "referenceIndex": 598,
+      "score": 0.07152137860966964,
+      "backend": "webgpu",
+      "ms": 60
+    },
+    {
+      "file": "real/6f00d1c189254bfbdb1040afa89c6b5cd5d0a960f2cf88b9206519a28c177b6c.jpg",
+      "label": 0,
+      "source": "openimages",
+      "origId": "oi_val_fe6a2debc2901252",
+      "referenceIndex": 599,
+      "score": 0.919474195536051,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "ai/02cc3d1b53350c868617132e6801d8dbfeebe2a824f44ab6d102888de656ba43.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_baseball_glove_right_of_a_bear",
+      "referenceIndex": 0,
+      "score": 0.9997431390726781,
+      "backend": "webgpu",
+      "ms": 89
+    },
+    {
+      "file": "ai/e867c91afbfd37236defd48f7926862beb9b8f998eab138ba7c2f030008912a9.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bear",
+      "referenceIndex": 1,
+      "score": 0.9999544742811021,
+      "backend": "webgpu",
+      "ms": 96
+    },
+    {
+      "file": "ai/084b520f0cc493771597a80cc2afbb9cf5ed9cfd6ede8d8914f20a587aab861b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bird",
+      "referenceIndex": 2,
+      "score": 0.9818255316839736,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/80cda3ed5f374be96ef9e85938011e4b62f96b5d8811dc3e9884784b26a67f1f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bird_below_a_skateboard",
+      "referenceIndex": 3,
+      "score": 0.999978325991682,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/a18e0db3643d3f0722c5efea9b66a8d07b223d356abe49c8e66dc98a4897abf8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_black_hot_dog",
+      "referenceIndex": 4,
+      "score": 0.9855609036125893,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/f996a184675ff1de0922cce4044add22c271a18075767f5b27a781d1a1d4b39b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_black_kite_and_a_green_bear",
+      "referenceIndex": 5,
+      "score": 0.9999732363083582,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/23fe87e0158b57c9edf446de83e3243479de4184801915ed3e4688e0f7899ee0.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_blue_book",
+      "referenceIndex": 6,
+      "score": 0.9993709696291878,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/2537ecb1b18a69d485c65e513983b4577ab4b60d8e39e99b68849c67b2903a65.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_blue_laptop_and_a_brown_bear",
+      "referenceIndex": 7,
+      "score": 0.999978325991682,
+      "backend": "webgpu",
+      "ms": 88
+    },
+    {
+      "file": "ai/e5368051159bb1c634856e64d2747ca8bf11d020d1613b24d6f175a6d941c7a8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_blue_toilet_and_a_white_suitcase",
+      "referenceIndex": 8,
+      "score": 0.9969269829768436,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "ai/33f0aed0948979bea552566221f4708e0b419e51e63410fdbffac91727637a33.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_book",
+      "referenceIndex": 9,
+      "score": 0.9995239594500231,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/575e9d9fc332f14865a46e5eeb567592ecf7a71a084d8c12ab9e7b5684a1a4dd.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_book_and_a_baseball_bat",
+      "referenceIndex": 10,
+      "score": 0.9989464683786303,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/6c078d5fd4e9f25d49ed817e0e279e8950e680c6e54c6f750338032743c71e0e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bottle_and_a_refrigerator",
+      "referenceIndex": 11,
+      "score": 0.9012382982163937,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/e2c58e49e0761a7bc2777a7d0bfcdeed9778a10844033bcb4b8ce625219f4b79.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bowl",
+      "referenceIndex": 12,
+      "score": 0.9850590211708221,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "ai/562978c23842a720af67450c50e7e4a782c017de226f311b087a494ed21ccb7a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bowl_and_a_skis",
+      "referenceIndex": 13,
+      "score": 0.987959239802731,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/d76ee33ae7829a8ac2d97ee23408430ecbd615885242ffe3a4b8950eacaded35.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_brown_refrigerator",
+      "referenceIndex": 14,
+      "score": 0.7743578633174275,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "ai/33a25a40608591bfa263674ab7c86f54ed72cec53d9896fec082f4dd30171d9d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_bus_and_a_baseball_glove",
+      "referenceIndex": 15,
+      "score": 0.9992628865551132,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/0cdf2f5966a027425aac005b9966f4d718089c1f617ecc06936d19f8f3adbdbf.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cake",
+      "referenceIndex": 16,
+      "score": 0.9917115927367249,
+      "backend": "webgpu",
+      "ms": 63
+    },
+    {
+      "file": "ai/2f3d259d8f6e04876c746ce3f895cef560b7de1a195e116d2db7fe294260ea1b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cake_and_a_zebra",
+      "referenceIndex": 17,
+      "score": 0.9926354084712182,
+      "backend": "webgpu",
+      "ms": 88
+    },
+    {
+      "file": "ai/187a5dbf06f34b39339e3b3de49a9bf9a0e7032aa3baef763bafda982dc14791.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cake_below_a_baseball_bat",
+      "referenceIndex": 18,
+      "score": 0.99765873508778,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/d10d3c2d312457efe9b72b6efcd824b2f1ca8e72fa84ddf482cc4b203ff28d6b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_carrot",
+      "referenceIndex": 19,
+      "score": 0.9742820156626611,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/ea732282382ef68ced253d09e194c48c93e759385e5b5f1ae6a2281b416ce4b2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_carrot_left_of_an_orange",
+      "referenceIndex": 20,
+      "score": 0.9994873420492201,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/43de3a29cf65e5ca1c435714c3395e9b71cd8cc55faf0c00fda9e955fc6990a4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cat_below_a_backpack",
+      "referenceIndex": 21,
+      "score": 0.9999906780100347,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/4acbde8fe237e56685b31ad4a13fca36e98c534cad6ca9c2d8b36a4d1d4deddc.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cat_below_a_baseball_glove",
+      "referenceIndex": 22,
+      "score": 0.9999977858175698,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/8467d3bcf9187f5ad86de4d360a218f488aeab5a7d1092698c74ea3ffa65aa30.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cell_phone",
+      "referenceIndex": 23,
+      "score": 0.9974121881120065,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/005b6d02f313c8832bc45abeea1fe5bd6927e01004e4665e1f67e2ea38eaa113.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cell_phone_left_of_a_tennis_racket",
+      "referenceIndex": 24,
+      "score": 0.9997975573263163,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/db9cf131a2f64ce273c8cd048140492a0de0bf14ca7fa979c3a72a75b768dbe7.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_chair",
+      "referenceIndex": 25,
+      "score": 0.9999375306956726,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/3be00cfaa7f6b1d155b1ca0fa18bef7c95ee2d8d8a976c2ad61d0465d3fd5c2e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_chair_left_of_a_zebra",
+      "referenceIndex": 26,
+      "score": 0.9642097951763151,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/d6f182dd67df353c5f2c6b5c7dae08de9b92200f1f9547d1d6ada530db0b5b0d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_clock",
+      "referenceIndex": 27,
+      "score": 0.999638430633547,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/5c13f588680e3ea1ee2445fef6ee775a872a3be63a69695721a5bdf0dd68eae5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_clock_below_a_tv",
+      "referenceIndex": 28,
+      "score": 0.999507440777536,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/469d4fc371285df4895658b582911f002bd004d5a087ddf47ef2aef006e6b1c5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_computer_keyboard_and_a_microwave",
+      "referenceIndex": 29,
+      "score": 0.9950461014267901,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/b954fb308331b3926693029616131ba33cb756e982d28c5bad084f5a424f2694.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_computer_mouse_and_a_spoon",
+      "referenceIndex": 30,
+      "score": 0.9999537573885002,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/67831217d7151a43823c0c1b554496ec8df39c2fdd2dbde86c0dfa8b9c88fa7c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_computer_mouse_and_a_zebra",
+      "referenceIndex": 31,
+      "score": 0.9999760091153406,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/8cc6a4444fb0bb2cf931c658448267e7ccd73ada5f5a219d9f44a27720eb0e92.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_computer_mouse_left_of_a_bench",
+      "referenceIndex": 32,
+      "score": 0.9995037545543156,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/3cb9b2196bcba6971ac1ef60ef33aa1b5405a080cfbe2144bd93ba5a8c91a47c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_couch",
+      "referenceIndex": 33,
+      "score": 0.9998619577370226,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/b84be2f483030bb11fb28927dd2cf96103e3774207c45777c2f0b4483e2f5ad4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_couch_and_a_wine_glass",
+      "referenceIndex": 34,
+      "score": 0.9996335383363248,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/fca6124b3e0c7da178ba9e393bc48bffb355e45f0e77ef3ac994623e2254f5b2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_couch_below_a_vase",
+      "referenceIndex": 35,
+      "score": 0.9997838103714528,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/a2ad4cbd58e53c6cb838a71a04a473fc714ba32855d8c520febeef735ba63a21.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_cow_and_a_horse",
+      "referenceIndex": 36,
+      "score": 0.9936865208732409,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/b1c71a3e548db1f4905c06da09688bda9d06086d7250a75fd03521a08476529e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_dog_above_a_cow",
+      "referenceIndex": 37,
+      "score": 0.9936024045642271,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/5bea3cf753833685409eb5e4485aacb3cec55d10ffc13aa2762a147d1b7a7c4b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_fire_hydrant_and_a_tennis_racket",
+      "referenceIndex": 38,
+      "score": 0.9238667685985327,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/1ac4d44e81c514f930445d667415fffefe8dbd522a0c0916e687f206765c356f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_fire_hydrant_and_a_train",
+      "referenceIndex": 39,
+      "score": 0.9999922111739051,
+      "backend": "webgpu",
+      "ms": 89
+    },
+    {
+      "file": "ai/b6d3177a520a350d043cad30870948afff9e92825082d3342c938c8a21d02719.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_fork_above_a_hair_drier",
+      "referenceIndex": 40,
+      "score": 0.9925840172299665,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/c6d5f16220c4d269201f6b8fc8b9f0c2f9f11ecd46da001b91ef1497cf28405a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_frisbee",
+      "referenceIndex": 41,
+      "score": 0.922200823734855,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/7546481185765b778a8ac706c900948a95b28dcb31696defa450f71200f1bc30.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_frisbee_and_a_cell_phone",
+      "referenceIndex": 42,
+      "score": 0.9990863853161944,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/1a14fa1ae47975f9e9dae403d1f8efc220c3aa26519ea6251648bca3cbdcb47b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_frisbee_and_a_vase",
+      "referenceIndex": 43,
+      "score": 0.9997255076440219,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/774a1902336c920b1b4c9f81dddc074f0454f6003e26ecd566e9a7a3eebf821c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_frisbee_below_a_horse",
+      "referenceIndex": 44,
+      "score": 0.9999803238080042,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/7b5f65ae2592414c643ece66087a5419c1326f958a2054cd7ed09358fd0e03c4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_frisbee_right_of_a_motorcycle",
+      "referenceIndex": 45,
+      "score": 0.9992907237826028,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/13dbdb174d6490f7c2e7bbdac6de6d555145e849a3f2837b384fe7f8a5c5f5ef.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_giraffe",
+      "referenceIndex": 46,
+      "score": 0.9851914582405427,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/4ec044ae6ad41e81d587fcd9387fe37c1868e7df022c508162e1f903c8ca4233.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_bus",
+      "referenceIndex": 47,
+      "score": 0.9999691953042322,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/d5d852ec32e1b7a38ca2df0dafc38067b97b5546f90aa761b858b38ad063578b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_clock",
+      "referenceIndex": 48,
+      "score": 0.9975883491019144,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/dce7897433887db420294ef43a2eb56bb3f23baf4ab4c52281b0d44dc81fdd55.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_computer_mouse",
+      "referenceIndex": 49,
+      "score": 0.9917935673508543,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/68f77c4ab371b7ac774f2b2276a3a81132e728de341b12faa96f597a6b06b77a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_couch",
+      "referenceIndex": 50,
+      "score": 0.9968688649219002,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/42d8ea657eb465dc4279669f2f7e0ca12ea5f114ffa5fb45653f507bf0e3b345.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_couch_and_an_orange_umbrella",
+      "referenceIndex": 51,
+      "score": 0.9953594800938833,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/47fef2d6a9ebf29b7bd228fd94fec65676f63485c936a751c3f0a8338ae8d658.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_hot_dog",
+      "referenceIndex": 52,
+      "score": 0.9976084578654355,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/d745548a92b55df94b60bc3602515ee37c809e7f707eab42710318dc0dfb611a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_suitcase_and_a_blue_boat",
+      "referenceIndex": 53,
+      "score": 0.9914979229821055,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/0bcc11059e8f6d5f00f71be22d7f67b90b57e29a1fc6c2311849e496bccf74ae.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_surfboard",
+      "referenceIndex": 54,
+      "score": 0.9914109826513525,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/f98d1c42fde2492cf0e99966195ea25f1df0e8d8d68a9de077319517c7cda873.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_tennis_racket_and_a_black_dog",
+      "referenceIndex": 55,
+      "score": 0.9947038708156626,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/0bd7458e333de0d001271d06cf63fdc41c8c4c5309da517539d79e6fcd3b8390.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_green_traffic_light",
+      "referenceIndex": 56,
+      "score": 0.9784490114656272,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/bd2ba9ac27dccc5da85a0edba2995cd4b7f15afaa33e3a0f235fd78f46287152.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_hot_dog",
+      "referenceIndex": 57,
+      "score": 0.9998651358914966,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "ai/aaeb28de4b0af18ae540a9671fd7ccf878ab6f9ff68787ccf98388c35c576496.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_kite",
+      "referenceIndex": 58,
+      "score": 0.9891439914143376,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/0cb74f64561e166205611208f91428b13f90a00f5361ef488d4e9d95863e86d1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_laptop",
+      "referenceIndex": 59,
+      "score": 0.9999043768624062,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "ai/e1d39d44d8a9947f62021d6e1ccc79db4a046c449333234bd66b20ef5c9ebb90.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_laptop_and_a_carrot",
+      "referenceIndex": 60,
+      "score": 0.9994546797032091,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/8af132cb0f2555599374a7272283f214df093bbe8bbee48cacb77ef02fafae54.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_laptop_below_a_sports_ball",
+      "referenceIndex": 61,
+      "score": 0.7967000607386954,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/812222180008388f0809daafc991d29018516899d122932e8d523fdc3f976328.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_laptop_left_of_a_cow",
+      "referenceIndex": 62,
+      "score": 0.9993816346976477,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/de792d57b73dd60786854387fcc4834d99851b926ee9e70a4f4bc15dfa3519eb.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_parking_meter_and_a_teddy_bear",
+      "referenceIndex": 63,
+      "score": 0.9994751510762896,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/9d13aaf4086ef4e0c5ca0801a9f1ddd3b7eed21f00a72ddef3da177d1458f627.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_person_and_a_traffic_light",
+      "referenceIndex": 64,
+      "score": 0.9999171239681574,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/01c94e15627bcb8918d59a98a79d8b3aa9e6465eefa80f489b2e9d9d6252fa54.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_person_and_an_apple",
+      "referenceIndex": 65,
+      "score": 0.9999367949162852,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "ai/36a5451af32ff71ceaa981a8c58c6a91987ad5033a543f438397024517fb12f5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pink_dining_table_and_a_black_sandwich",
+      "referenceIndex": 66,
+      "score": 0.9960357006565757,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/b8ef6309813ef32c45db6fed24b0d8de2e97f7e25e24175487d7d93ce01341d5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pink_handbag_and_a_black_scissors",
+      "referenceIndex": 67,
+      "score": 0.9988006658122781,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "ai/d26a82dcbb70d387a47b6b137e771f735fc01b093abb496c573d55629d7386de.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pink_parking_meter",
+      "referenceIndex": 68,
+      "score": 0.9783295641221327,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/322625ee2d98e85f319ebddee78672dc75dd1bd732915886d58f9368bd74ee4a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pink_skateboard",
+      "referenceIndex": 69,
+      "score": 0.999432527205128,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/5ee8cabb638a720abdf36a39696e0fb29880a7bf1e440bac44fe0a9ca7efda3d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pink_tv_remote_and_a_blue_airplane",
+      "referenceIndex": 70,
+      "score": 0.9948259207357145,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/47e050a6d5fc344d36166a792bd6a71da8969a2f0576b074760b2fa4ee5e2533.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pizza",
+      "referenceIndex": 71,
+      "score": 0.9998579981615316,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/1c84622667f07a4cff1825110520f03d71041eb8f49af9e0f5c982e46bfd3f62.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pizza_and_a_bench",
+      "referenceIndex": 72,
+      "score": 0.99815112875948,
+      "backend": "webgpu",
+      "ms": 61
+    },
+    {
+      "file": "ai/3d76b2ce9afdd7fa5d1e6cc038aabe65981bea1ad21ec066f881ba9f843e66f2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pizza_below_a_computer_keyboard",
+      "referenceIndex": 73,
+      "score": 0.9983126446093389,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/2ec11296e941da510f1ca43f0197b13138a1a6050d54d7a8e78066ab67ac054c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_pizza_right_of_a_banana",
+      "referenceIndex": 74,
+      "score": 0.9987504774750698,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/415a2c180596256951c2755b67a540bcea3a69604938bebd86264bf9ad38a0ba.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_potted_plant",
+      "referenceIndex": 75,
+      "score": 0.9988938702923053,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/79dec42c0b2bb00f630302630222cdf81e714bcf01d5d7a689e4fb4f49f8e478.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_purple_backpack_and_a_white_umbrella",
+      "referenceIndex": 76,
+      "score": 0.9899535895125464,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/ba0d52072fbcd5ab86b077860db6650b089fd7a891d091dac026b9dd8a9aca87.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_purple_carrot",
+      "referenceIndex": 77,
+      "score": 0.9881828543903942,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/14fea6c351a3706613c5ff8a8178a16931da11cf60a0807438092e48a7870f2c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_purple_elephant",
+      "referenceIndex": 78,
+      "score": 0.9999953852586135,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/194bbdd6cf79662a608395242a37c5a175be11aa3b5d74dcaf79fcaa0637fb0e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_purple_scissors",
+      "referenceIndex": 79,
+      "score": 0.9768892851310595,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/2760a322d5598e71f0559b5f5354f7e737679d406c2531f92674e655ff2e6d93.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_bicycle",
+      "referenceIndex": 80,
+      "score": 0.9998974120632464,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/630fb52249df73c15a66aa193693d656421821790f00fc9c551635bd8fb6c63d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_cake",
+      "referenceIndex": 81,
+      "score": 0.9959066988102874,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/b39e9db0732522cedca91ca6ae4df2159353372cfd94bfa4476162f365e8d8cc.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_dog",
+      "referenceIndex": 82,
+      "score": 0.9999932856050001,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/d25095f03676db5148328544c023b31e3925954a20c85c0212bc71707dd7bf64.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_giraffe",
+      "referenceIndex": 83,
+      "score": 0.9992227861955596,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/9c056010f48d25cdde23eedccb438346edd927ee14d115c956fb6e31a87a5ccd.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_giraffe_and_a_black_cell_phone",
+      "referenceIndex": 84,
+      "score": 0.997741825065158,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/c805d3272d194fd441f5cf59c6a19186a112fde7fdfbcc81297b4097c387732b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_laptop_and_a_brown_car",
+      "referenceIndex": 85,
+      "score": 0.9999548285490538,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/94222f55f96c6dfef00999169c49a58d036e81a01b7f6ef17f2a6b667463ecea.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_stop_sign_and_a_blue_book",
+      "referenceIndex": 86,
+      "score": 0.99533112729666,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/b821926a184afbb757958efe9028c6213524c2ec529e180de7569cc33945a439.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_umbrella_and_a_green_cow",
+      "referenceIndex": 87,
+      "score": 0.9996350552416269,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/6570bc90117c7a84b19839d878d17f0460e3eae3220fbcfc372efb8b42fa3f9b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_red_zebra",
+      "referenceIndex": 88,
+      "score": 0.9943446144504351,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/f329c83eeb03694422b5de06766cc119bb13f2b30c9b30af4d38c4f5f7c85d02.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_refrigerator_above_a_baseball_bat",
+      "referenceIndex": 89,
+      "score": 0.9251466048704745,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/b32a1684f3bb61acca01b02c83724be5551be75b5837b8635e575e455de35e75.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_refrigerator_below_a_scissors",
+      "referenceIndex": 90,
+      "score": 0.997090174573141,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/ac052b9d0594bfc882d54a98b9d2511c08fd475ffcf4b6a96d31f2c4535a68e0.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_sandwich_below_a_knife",
+      "referenceIndex": 91,
+      "score": 0.9996663219153621,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/1560718d83b61b213eded485bfc7718db82abc509f6430c90f6257461800e013.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_scissors",
+      "referenceIndex": 92,
+      "score": 0.9997697452252331,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/40dd59303845ab406746e2a51cd61b6e97064572fe9e770d8eaef4a3c1dd25ac.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_sink",
+      "referenceIndex": 93,
+      "score": 0.7068759711532704,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/e4c2a407cdde9ef516b5deb41db5cc5ffcb3686fc8321e5faa8d9567300c62f1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_sink_and_a_sports_ball",
+      "referenceIndex": 94,
+      "score": 0.9764214026498181,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/ededb6a00980997665c9764ed556d3e7609859d2441f98e9722dfd9bdf87f085.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_skateboard_and_a_cake",
+      "referenceIndex": 95,
+      "score": 0.9199150470287637,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/e497cfbb1d25e188b87a8e9c1af4598a05b9a1e6735d47f1d9d97ced2b1fd56f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_skateboard_and_a_sink",
+      "referenceIndex": 96,
+      "score": 0.4629576944423948,
+      "backend": "webgpu",
+      "ms": 99
+    },
+    {
+      "file": "ai/59ab2bdbe950101f10225bc69abc853684ab06bea021602994d30ef630df992f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_sports_ball",
+      "referenceIndex": 97,
+      "score": 0.9995842158042394,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/884a5350e4865bfbfe082b3f079b2e06e28bc8a021fb30a8d31869a714abc42d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_stop_sign",
+      "referenceIndex": 98,
+      "score": 0.9992053631043541,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/cd0eab65242eb4ffbe69f9431cdd4336993feec672fb42cbdc4960643fd7e9a2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_stop_sign_above_a_chair",
+      "referenceIndex": 99,
+      "score": 0.9995968554343923,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/962762680a22dd9ead800a66f93794d00f4d0591fa6c500c11c05f4be952f926.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_stop_sign_and_a_bottle",
+      "referenceIndex": 100,
+      "score": 0.9991047640267672,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/f74a7d61e4bda463d7f08e8d72e015e82245e17c150ad1e85aada323b5440542.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_stop_sign_and_a_toaster",
+      "referenceIndex": 101,
+      "score": 0.9997712847226574,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/3c922a1fcb543f501c54b4a6a480bad3d63fb3fbc1a863e3e697d577cd01261d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_suitcase",
+      "referenceIndex": 102,
+      "score": 0.9942089001449097,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/804458967f52ea88458223c7c30499c7b34ace6399b9d1589144808f7749fdda.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_suitcase_above_a_skis",
+      "referenceIndex": 103,
+      "score": 0.9999811692417022,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/f9decccc37ba3cd33df874de23c589955957381e65ab8ff7974b6081b51f6e85.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_surfboard",
+      "referenceIndex": 104,
+      "score": 0.9723391770879285,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/8ac9c2a9889d462dd3a5a05e8f7a3bad83f74648883ab25f2c341a0c732bf254.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_teddy_bear",
+      "referenceIndex": 105,
+      "score": 0.9999834710990244,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/ea3d57ab23c71a4926ebdc3e23110f5380b6ed10397ab475638c20960e91254e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_tennis_racket_right_of_a_spoon",
+      "referenceIndex": 106,
+      "score": 0.99906160773564,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/650bb5fd79e18616e18e3342ec759287db9fadd098ca6294d253fe77becdd512.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_tie_right_of_a_baseball_bat",
+      "referenceIndex": 107,
+      "score": 0.9979193017206478,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/ece2a14d847c6e0f3bfe31eb9d001fd6027b3da54f6a09a019bb433e5aff217c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_toaster",
+      "referenceIndex": 108,
+      "score": 0.9961266333535159,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/bb640d40cfd21399bfc348912bfcf69d8af4f08b26413d5ef8944ead0209168c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_toothbrush_and_a_bench",
+      "referenceIndex": 109,
+      "score": 0.7852428311558242,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/3448212719b846d5b9b514b59bb7b32df750276cfb03fd192c7dbeb4dd19d604.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_toothbrush_and_a_toilet",
+      "referenceIndex": 110,
+      "score": 0.8442381822866036,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/34cf6b22290af8fc13cb01c4a62f17bd6ffd42830e3af599de6e7047457bd616.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_toothbrush_below_a_pizza",
+      "referenceIndex": 111,
+      "score": 0.9966051967000488,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "ai/0302250b61a2ee02ca2f953144c20df00b75ce56b4fce9643b85c58fddae6bd2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_train_above_a_potted_plant",
+      "referenceIndex": 112,
+      "score": 0.9991873321761497,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/ecb13cb601d2c967605d7b9e3a1f5ecdaa9ba11db9dafd472d1c3945a0845891.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_truck_left_of_a_baseball_bat",
+      "referenceIndex": 113,
+      "score": 0.9999925678475693,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "ai/766339a7f3ed6eac90ed8d2f37237ad4543bcc3da6120435d595abd65245a748.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_tv_above_a_baseball_bat",
+      "referenceIndex": 114,
+      "score": 0.9998149546666201,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "ai/bc5f1290ec5014964223e2a54f2773268fe7ba67b7e3465d053c002429aae7b3.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_tv_below_a_cow",
+      "referenceIndex": 115,
+      "score": 0.9999588558916815,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/ff8819b21841a2f7435ce07676b55ecc0f7fe2d0ac14b2d94ea42a42e6eb399d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_tv_remote",
+      "referenceIndex": 116,
+      "score": 0.9998291415553131,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "ai/0b332f53688ec120f3a6a80b54fb9951bc862c3072a2e1ebb2eae47736cd51af.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_tv_remote_below_a_cow",
+      "referenceIndex": 117,
+      "score": 0.9999950102767177,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/13811d1efa5aa978e2bf1e74b8355ca01f1eccd76b0763bb5a07bdbb2b90ca6a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_vase",
+      "referenceIndex": 118,
+      "score": 0.9981489627419468,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "ai/933b01a559482bde1d1d5d221814620b5e001d34728c2d38648d6614ad401f0f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_white_bottle_and_a_blue_sheep",
+      "referenceIndex": 119,
+      "score": 0.9999974315043558,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/f27987aa2b6263c3eaf4bba92ee661915bd39a64cfd45a694076dfe55f964ba8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_white_dining_table_and_a_red_car",
+      "referenceIndex": 120,
+      "score": 0.9741687643551253,
+      "backend": "webgpu",
+      "ms": 62
+    },
+    {
+      "file": "ai/3d91c0cec48352e101c3f02e997a982d04a20903098459b1a758c66f60e80cd4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_white_sheep",
+      "referenceIndex": 121,
+      "score": 0.9995296566879265,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/7eb1bd4e756e3a0dac3fac7e1e48252a973b8c5b55f67a35d0cda70df4193601.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_white_teddy_bear",
+      "referenceIndex": 122,
+      "score": 0.9992745267250893,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "ai/42a952b211324c0ae9c8a0a8c97978c646c98ef3a69a9a4aea1a0d41ac1bfe30.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_wine_glass_above_a_kite",
+      "referenceIndex": 123,
+      "score": 0.9993521125810089,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/fca919772a2cffe48aff3da7e967f8970b25f1a1c492c81e97d9631a9b62536d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_boat",
+      "referenceIndex": 124,
+      "score": 0.4647621044530615,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/915489dc8d06096164da69852e9af8b24469a211b6dc68e4e4932f37f9720be5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_car_and_an_orange_toothbrush",
+      "referenceIndex": 125,
+      "score": 0.9906612903211215,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/14a96cdbaaecf0c696553047ed9961eb8dcb5a8a9a6259255a2324fb85c3565d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_carrot",
+      "referenceIndex": 126,
+      "score": 0.992166334458562,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "ai/0b65885135662ecaac1206bc188c86ea713f4591eaa151b9489ee1919ae39488.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_elephant",
+      "referenceIndex": 127,
+      "score": 0.9953594977138814,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/d7d4630a63a10fb60dd8a31562bd5258c26f9372d655c7208855dc1cf6988420.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_fork",
+      "referenceIndex": 128,
+      "score": 0.8571259117854483,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/ece8d0296523967199e61c42a199016895afa69b2bd92c3243deb45d3bdffeb4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_oven",
+      "referenceIndex": 129,
+      "score": 0.972555444368462,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/722aad7d4cbb55643eb9d9b3492284fdda543cab8c6690926af3f264a781ea9f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_parking_meter",
+      "referenceIndex": 130,
+      "score": 0.6937343263283595,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/c00d502e3425d3ae6938fce3eacef465ae091efbeb8cdab95b79dbc227b58a84.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_yellow_skateboard_and_an_orange_computer_mouse",
+      "referenceIndex": 131,
+      "score": 0.9959718134865047,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/46b4854be6c20e8bbb8e5aca68ef2e63f5e08d27c805d890b7c988fed40c79b6.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_a_zebra_right_of_a_parking_meter",
+      "referenceIndex": 132,
+      "score": 0.901072352387715,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/ce8c7647bedf6d23861549d7d2824fa12b24469e67b6909c3d1e66e41eb9b16b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_elephant_below_a_horse",
+      "referenceIndex": 133,
+      "score": 0.9999986674803668,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/a7751664f287d197a1f02cfa6a5cb9432cec73b8d17951e022a9f85d0c2392a5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_elephant_below_a_surfboard",
+      "referenceIndex": 134,
+      "score": 0.9999690447636904,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/026cbb10e4c86717430ad940fd45cc681d665332e4f880a022770cbd8a583cf2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_orange_giraffe_and_a_white_baseball_glove",
+      "referenceIndex": 135,
+      "score": 0.9541516791178674,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/6c228b8b4cb2adb5a164e266c9ff41d09e212ed532c1ee0000e3d4793543f17f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_orange_handbag_and_a_green_carrot",
+      "referenceIndex": 136,
+      "score": 0.9992737499088054,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/507c3358b4228a93e597aeaec0bd72c2b57c85c797188dcc3435aa3460110fe5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_orange_motorcycle_and_a_pink_donut",
+      "referenceIndex": 137,
+      "score": 0.9946279133675238,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/06636beaa92091db83edb97ad9263cc1f7a8a704b65c15943ecff33e42d41974.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_orange_potted_plant_and_a_black_spoon",
+      "referenceIndex": 138,
+      "score": 0.9611178490145418,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/2af695fc4ffdea1e1012562220c00e4b236e282a9f65f0837a6c433c9d0d47a8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_an_orange_tennis_racket_and_a_yellow_sports_ball",
+      "referenceIndex": 139,
+      "score": 0.9984992665360659,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/9f235da045f341fc289f9c4ad41a06522481592563bb423a39639a4bb9ba33d7.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_four_benchs",
+      "referenceIndex": 140,
+      "score": 0.9994432046722808,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/0b7a4409a52e218b8e455c47ff468e8c7dd220e4463dab929a58156298032c9c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_four_books",
+      "referenceIndex": 141,
+      "score": 0.9999614653323045,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/1ee4ab6e74fa5a596692c3130e4f14a19e89b2ecec1375ebc4b34e888f3a14c6.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_four_broccolis",
+      "referenceIndex": 142,
+      "score": 0.9986785265226993,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/3e60e7fbb3348f1b050fb2d5e080c7d096facaebef68b8bea9c700dd9386cb06.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_four_frisbees",
+      "referenceIndex": 143,
+      "score": 0.9969022695238675,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/3273783c14df7e10bc4ff249b3374e74727324c71e7e421a82c19e6e37c740d4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_four_giraffes",
+      "referenceIndex": 144,
+      "score": 0.9999906048974482,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/9183a73494dd762f9a7c5b8d0529382b17eae2e4dd8255dce34d767bf8074088.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_four_knifes",
+      "referenceIndex": 145,
+      "score": 0.8662462261006619,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/e3aea14d5f583add47812e6f9ecc8b314b630b2ee251dace130d2cba43977dd8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_benchs",
+      "referenceIndex": 146,
+      "score": 0.9999848690046461,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/a7ac0581858817fb1d0a016473a12c86e8f26d01637cd35ce4708406a8a77d02.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_hot_dogs",
+      "referenceIndex": 147,
+      "score": 0.9961052365705017,
+      "backend": "webgpu",
+      "ms": 91
+    },
+    {
+      "file": "ai/59c986842543590fdfdc016294c9c3afa311fe8c152db2f8e0aaec8d4621647b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_oranges",
+      "referenceIndex": 148,
+      "score": 0.999167460965532,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/fd57ed41977a4bd3069abc963ea3a9ca8479c0e864490f31f022211b2b5a7f2c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_pizzas",
+      "referenceIndex": 149,
+      "score": 0.996949655924033,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/4e02eeadb6ea138dc461aab20ef5cec66018adb3deaab433616a8dd956a436e4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_sinks",
+      "referenceIndex": 150,
+      "score": 0.4249654133829561,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/f4398207376240230e7bba1d841b06aed375c05c3be008ec6b1aacb2edb61e2e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_trucks",
+      "referenceIndex": 151,
+      "score": 0.9998752875455136,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/b4248ef9a4ce76dfee43cc8a97711ee65487b7a989d47c43c152791df9f1467a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_three_zebras",
+      "referenceIndex": 152,
+      "score": 0.9998321882831755,
+      "backend": "webgpu",
+      "ms": 91
+    },
+    {
+      "file": "ai/870b2767e35ec2defb9fcfdad9bece2cb23e49b57bf98e66d1108a7e4667c025.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_bears",
+      "referenceIndex": 153,
+      "score": 0.9999691953042322,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/92208792870ec7699204c0e056f1477965172395903b5ee93502d63bd7188e46.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_sandwichs",
+      "referenceIndex": 154,
+      "score": 0.9996714934151372,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/75bafe873810eaa59a98cd28586cd8a24c8240adbdd208feca1bcb52f649854a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_teddy_bears",
+      "referenceIndex": 155,
+      "score": 0.9998429683857732,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/8f24f42cb2416ffddb71a0bca021714e264bd20a70d1c8503bca5fbf730ed3e1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_toilets",
+      "referenceIndex": 156,
+      "score": 0.9990647398314411,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/d0c60bd91b9b14eb2a4acb668e1e2db9dcb83665b91906cf1d40c785faf5257f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_toothbrushs",
+      "referenceIndex": 157,
+      "score": 0.998872078445917,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/4a4e05100be81d30f3505550643924a8318bd63dbaa776916dd5b0526fcdddce.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_trains",
+      "referenceIndex": 158,
+      "score": 0.9788376267818134,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/eb2fac98e28c098a44807f1795104d2763fbd5d1634dc654d0f6a7420776076c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_GenEval_a_photo_of_two_tv_remotes",
+      "referenceIndex": 159,
+      "score": 0.9979030168227033,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/dfbce6ac1b0b5fdd764459974437d9f5f2f497857ab8b88d16a0267bba8279b8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_001",
+      "referenceIndex": 160,
+      "score": 0.9999294901489555,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/9fa79404cb6c868375330deacd2597cf89719144eb111c616deec28dd7d52bdf.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_001",
+      "referenceIndex": 161,
+      "score": 0.9995421879280646,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/cc25ec8b6d766448f7c321662abf04b422ceddf72e0a90e3bacc93c0dc12cb31.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_001",
+      "referenceIndex": 162,
+      "score": 0.997516799810808,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/955133d312bd8db45817bdbde9b77fcf2931163b59f9945aedf3103ff61cdf38.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_001",
+      "referenceIndex": 163,
+      "score": 0.9790013352860741,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/c979b0d4a4cdf045d8888fd7f699c9c4ef5ac8af757b09f4f124279ea4287cd7.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_001",
+      "referenceIndex": 164,
+      "score": 0.9939653250889466,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "ai/dc044e09c3f6f7b26906906f823a426f97e5e5484d494873ca26eff8fd126299.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_002",
+      "referenceIndex": 165,
+      "score": 0.9999824477808159,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "ai/7ba8923981b06c81fb469a1c2ae9320e5e8d7bbde8ebe3528f89593de29025fe.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_002",
+      "referenceIndex": 166,
+      "score": 0.40430045235331263,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/205843d7ef83148912bfbe4c8acb997859c6cea7791d02dcdcbe5cc6e5d27959.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_002",
+      "referenceIndex": 167,
+      "score": 0.7349378796131192,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/f65f102b25173a8182581575b7aade98087354b2fd8df0c53389eda645643f4d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_002",
+      "referenceIndex": 168,
+      "score": 0.9845697984894642,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/435b2edd076acf60b61347e4bff8ebfc01d6c8acabe2797e9c8261e2fc0871e5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_002",
+      "referenceIndex": 169,
+      "score": 0.9973337658803392,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/15cee576aea3d4b471d19575be0c45681b06015f58d42a4a1e50bdd821d550e6.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_003",
+      "referenceIndex": 170,
+      "score": 0.9999828543705641,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/8842f6702339c21829f677714212c466a369a48219d519008a4a4d6c51b4274c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_003",
+      "referenceIndex": 171,
+      "score": 0.020119286466481725,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/40c7f98b143d9a53880292b2f4b35f7270379317bbb78cdf29fbb8f8da61a6cf.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_003",
+      "referenceIndex": 172,
+      "score": 0.9817558076262856,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/327546e8e9ab55a42133251a539f6983b126959253132ee47d5b54e805a7787a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_004",
+      "referenceIndex": 173,
+      "score": 0.9993324737130507,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/1ffb0a9b21e6e5fa5b9f480fdb2b3567076ebd582630a3976137ddd5f66ad771.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_004",
+      "referenceIndex": 174,
+      "score": 0.9999283798598935,
+      "backend": "webgpu",
+      "ms": 64
+    },
+    {
+      "file": "ai/2db7a38cfbc66ff45efe04cdbaba9aecc66f4f5ce496282fc663ecfdddf8d191.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_004",
+      "referenceIndex": 175,
+      "score": 0.9999471896268942,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/d7d06cef89d51c491b76f2a68b0d8b84250fa642f9f720b8377e8d875c8c2342.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_004",
+      "referenceIndex": 176,
+      "score": 0.998772175138647,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/668009e8d9988417f3cd8669a397063ba925027f1356c83d1e4af444a05c7614.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_005",
+      "referenceIndex": 177,
+      "score": 0.9975977309367313,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/4216078c398ba675330eb5734c9dd9b464bb9f7c1381fadc3aa8b35970460948.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_005",
+      "referenceIndex": 178,
+      "score": 0.999801501672283,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/78814bb837bad6340bb5360834dd33549e9c5228c033a011d69e4af77752b543.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_005",
+      "referenceIndex": 179,
+      "score": 0.12212805738663772,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/33982109138782025b1b7269fe863d1be3d4c6c5d3a7149791689896739dc820.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_005",
+      "referenceIndex": 180,
+      "score": 0.9999699088727683,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/19469784c2c748d70390998fec2e07ff1e7534c6cc85be97de01efb7610f71d5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_006",
+      "referenceIndex": 181,
+      "score": 0.9999013417576509,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/17d220b66db421230f828ac157cb19e25a483dbb2a8c88664913881fc26aa488.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_006",
+      "referenceIndex": 182,
+      "score": 0.9999989292901146,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/a92c40578f7d5829b445d14a31ce71c4072e1aac8a1e42d712acfcbf8ecd365d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_006",
+      "referenceIndex": 183,
+      "score": 0.9730139470085898,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/6baa7cc1d6f613f75284514587b39ffe8b5fff5bf2c9380eac7f7414639ff644.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_006",
+      "referenceIndex": 184,
+      "score": 0.02662011588138392,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/234ac59ce00591916cd2bb746bd58019c06b4453f79437ab7d323ad569bf09a4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_007",
+      "referenceIndex": 185,
+      "score": 0.9992149189274857,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/d6f926752bdbc81821164f6b111644345eadddc7de5a93f47f31cf0f2ce5830f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_007",
+      "referenceIndex": 186,
+      "score": 0.6717848216751501,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "ai/3ec5d51d75cb2e8658ed2cb45ef649b021be0438f21137870f542f1745df194b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_007",
+      "referenceIndex": 187,
+      "score": 0.99990585922218,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/f3aad20ae86b1afd24a3e4f87860a735f7c74c0b9103e952a73b3e716c6536f1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_007",
+      "referenceIndex": 188,
+      "score": 0.9915745466196206,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/e1afb958de0011c1561c5c14ec83ae7435058510bd74947afdba646721d7aa83.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_008",
+      "referenceIndex": 189,
+      "score": 0.9424635164809753,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/848079c8a3ab2322f610f1cf45c68456f0da26c6881a3357cb94203d8cfdf25d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_008",
+      "referenceIndex": 190,
+      "score": 0.5692916715503056,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/f91c9248a5293508ba3281bb6c6f427316ba73a0b573a6c989c9d95a495669c2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_008",
+      "referenceIndex": 191,
+      "score": 0.9695439178351786,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/9b8825c3027b8b93065b54bbd8b54db97d1877933644fb5495544e26fc07e6dc.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_009",
+      "referenceIndex": 192,
+      "score": 0.9996531116968286,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/a8be1698f94c185da73d9bcc04dad6aeaa7a74361b75bf8a6662ae53de39daca.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_009",
+      "referenceIndex": 193,
+      "score": 0.927151966102778,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/1c456b665194c5fdce2aecf91dfb995b22636e28420319c3650187f80ec0a767.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_009",
+      "referenceIndex": 194,
+      "score": 0.9922977883670097,
+      "backend": "webgpu",
+      "ms": 93
+    },
+    {
+      "file": "ai/af0c303ae384bd8bcad595d700bc7535504187c3216c69887605bb204290e9ed.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_009",
+      "referenceIndex": 195,
+      "score": 0.9500933681094521,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/77fa4960791a14010cb969486e81540d69957683c74b277ec41980e050ffe674.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_009",
+      "referenceIndex": 196,
+      "score": 0.7623407295686211,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/72edaf564497abc8bdb4f9521691a5b21440cc780e029a8ea8b2643a6de2540d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_009",
+      "referenceIndex": 197,
+      "score": 0.9973915997393153,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/77318a71228ad690a9e6289a8962fadd3b9e396b531636fad08f0acda1b1d1b3.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_010",
+      "referenceIndex": 198,
+      "score": 0.6888267474365874,
+      "backend": "webgpu",
+      "ms": 88
+    },
+    {
+      "file": "ai/0df61147af8eef351c4c1bf9ba9ba31b0bc7f74e5ca13483c58eacfd36567317.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_010",
+      "referenceIndex": 199,
+      "score": 0.9959577357656081,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/04befe52b6aeb4a0a83f7e6ddb69ff43403a4690f1c4c9de844b8b473c46d3e3.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_010",
+      "referenceIndex": 200,
+      "score": 0.9599364791868416,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/2b1c6f6eeccde720a963f66d53b3d3e58086710c1d9295a2f614a03d3b16e1e2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_010",
+      "referenceIndex": 201,
+      "score": 0.9797309544754169,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/9b75e5900594f665d76e7c34b39a7c52f2c3c556400ce4f02409b5ac0b424c07.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_010",
+      "referenceIndex": 202,
+      "score": 0.9983051079597636,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/03c3b1a11b9bef869fe67c9fc5ab935f9e5820f7271d15f4e729c2d3322c6223.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_011",
+      "referenceIndex": 203,
+      "score": 0.9924894401638004,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "ai/06d6645c3108c3c9571e8b30fa940177756ab37698ce006ad3cc998ef706076c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_011",
+      "referenceIndex": 204,
+      "score": 0.9999694350209494,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/250a744c49c6e918c66aa5cf41aa69e071ea0b370763025463f1a6a215434952.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_011",
+      "referenceIndex": 205,
+      "score": 0.9999940745625349,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/04bca6dc7fc52f66144150861c51f6f5f6a10be0b720487a9a6991e4fdc977ca.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_012",
+      "referenceIndex": 206,
+      "score": 0.9811509857458319,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/b68159ac8bc34f2cb052ce20206955397652a50cfe04d54e47f9a40b57fa5ed8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_012",
+      "referenceIndex": 207,
+      "score": 0.9997529768295206,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/8ee48c00ffa21dcb2ff667a23c7c0dd17ff8c2adebff74a8cf930075ab0163ce.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_012",
+      "referenceIndex": 208,
+      "score": 0.9999961742419994,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "ai/70e55484ef88ea0cefb10f723c839923a28cbb0bb088c7305c68210a2c663eab.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_012",
+      "referenceIndex": 209,
+      "score": 0.9959657445638694,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/9a0faf073e1f63cbc58e67b5c6c6a74a51b35287b89441f055653802abaa24db.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_012",
+      "referenceIndex": 210,
+      "score": 0.9999051209369628,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/222643289082386e3949b356a1cc37e8a18c695d78ce4e2c7eff446ec7e60409.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_012",
+      "referenceIndex": 211,
+      "score": 0.9860955486807893,
+      "backend": "webgpu",
+      "ms": 68
+    },
+    {
+      "file": "ai/8c89c7a907dd217519898fd23197cff3ab796ff5dd898e34d5d659bde1ef4e7c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_013",
+      "referenceIndex": 212,
+      "score": 0.3426285607343027,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/311d793ec5066d07e6eefecf0e5ef2875063bacc7368290513b7a6d19388f06d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_013",
+      "referenceIndex": 213,
+      "score": 0.999199921342562,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/d270561dfc441bf8de2e82e7c8994028d0f0b1e7ed54ce915fb9fd1408e8178b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_013",
+      "referenceIndex": 214,
+      "score": 0.9998597841925004,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/968c74e9419376ae6b4b3910bf18598cf22a7a2387ecc87fd2987d19ecbdcd5e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_013",
+      "referenceIndex": 215,
+      "score": 0.9925474522203135,
+      "backend": "webgpu",
+      "ms": 69
+    },
+    {
+      "file": "ai/5c0eca6b6d9dac9d2abc3c908b4b5dc3a610e57baf48ff218c46fab325eab0d5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_013",
+      "referenceIndex": 216,
+      "score": 0.9999910351266608,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/7216417f2b085a1c9aa6de6d37caf2695d08c547e968db139dffbbcd24b1adc5.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_014",
+      "referenceIndex": 217,
+      "score": 0.9967810273692497,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/831cb6ff380fe8b3483779a7c2b1b138692960edba1b07b16096858e89d392e2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_014",
+      "referenceIndex": 218,
+      "score": 0.5318829258824603,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/cb00fd80dde7e5a653c68ec3e7dcbebac38e639dd0df954fb6ffb0414e9a3cc9.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_014",
+      "referenceIndex": 219,
+      "score": 0.9999321911557651,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/dd55ac3261c5f8cecfc59cb42be8b66782b03e5f6700cb2e52e7fd139f15091b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_014",
+      "referenceIndex": 220,
+      "score": 0.9963073644988588,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/933b20707845ac7ffef46457c031d998a71bc88e0a75a743b9e5ffb38217f2c2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_014",
+      "referenceIndex": 221,
+      "score": 0.9996053163997023,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/a76e00c2bd1a6aed907254e3f8513d0be883d42ff4492702cb7ac1a8dc5847e2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_015",
+      "referenceIndex": 222,
+      "score": 0.9970105967543017,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/881b628736bd4147ba18c9a7552f9e6cbbb5cb867ca557f3cd1e9112e242fe77.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_015",
+      "referenceIndex": 223,
+      "score": 0.9862167487849697,
+      "backend": "webgpu",
+      "ms": 72
+    },
+    {
+      "file": "ai/5c6d2e17c19c468c87749a365e2b7e2e38e995686529369e5b8499f32218a283.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_015",
+      "referenceIndex": 224,
+      "score": 0.9371022930562148,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/7caf448bb110cbdbb383a713af2d609297018ac582dda57a74072dbfd0d5d71b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_015",
+      "referenceIndex": 225,
+      "score": 0.9999463580291389,
+      "backend": "webgpu",
+      "ms": 89
+    },
+    {
+      "file": "ai/26eb16cde2e604b695fcba3df352a2b3e7ad4b41535aa9020a8c6701169d0562.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_015",
+      "referenceIndex": 226,
+      "score": 0.9451951200660968,
+      "backend": "webgpu",
+      "ms": 90
+    },
+    {
+      "file": "ai/39b11450fe3720f14a7346ff3c2a411aa0e7a8beccea92ce3a7974dc7b4049a1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_016",
+      "referenceIndex": 227,
+      "score": 0.681407019616352,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/9b7b63d5c859f29adc7edcdc86520a9726ea52b41faee82317d767c86fb7e7b7.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_016",
+      "referenceIndex": 228,
+      "score": 0.4458403865369329,
+      "backend": "webgpu",
+      "ms": 88
+    },
+    {
+      "file": "ai/8afa8b5d4f4f9d9029f8d4a795c5bfff5e9345a37c4b9c445b23b56c05f41c6e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_016",
+      "referenceIndex": 229,
+      "score": 0.9997340416863879,
+      "backend": "webgpu",
+      "ms": 77
+    },
+    {
+      "file": "ai/84a6e210b378c1b035620bb10c459df1d707c08f4b2f11f7b56324302f2ea086.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_016",
+      "referenceIndex": 230,
+      "score": 0.9327612018107971,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/fd2037461cef5dd13b236e40009ed27c81d668c616b1af52daf3704854ac28ee.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_016",
+      "referenceIndex": 231,
+      "score": 0.9999582230953816,
+      "backend": "webgpu",
+      "ms": 90
+    },
+    {
+      "file": "ai/2b5fe76c6c351f880f6e961e63e04218cd0616aa0dc9e0648e7da5aedb205e68.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_017",
+      "referenceIndex": 232,
+      "score": 0.9981538125139431,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/f7b830a4ad4e87da0f428e746b00374ed800dd6db0907575bcee4328f19fc7e0.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_017",
+      "referenceIndex": 233,
+      "score": 0.10486990478651176,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/fd09e693a46234f51fa5785ba75292e1262e19c0f752d942f80a96af8791ae32.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_017",
+      "referenceIndex": 234,
+      "score": 0.9999666922655683,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/a9885cdb198e5996c7ec76ea33bd980a266beb65e4a2c82c21c4b9bc7f251318.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_017",
+      "referenceIndex": 235,
+      "score": 0.9990322435164672,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/fa92afe7e56a8d832bc1138fa6c1f708b668339dd80a348a0ca0bea4ba76474b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_017",
+      "referenceIndex": 236,
+      "score": 0.9789157050898423,
+      "backend": "webgpu",
+      "ms": 90
+    },
+    {
+      "file": "ai/818bf482270faebd6e3d2a97b477402ecd73c9cf96ad176adb7e38688736dc54.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_017",
+      "referenceIndex": 237,
+      "score": 0.9995177309926803,
+      "backend": "webgpu",
+      "ms": 95
+    },
+    {
+      "file": "ai/868838333e885a2a8f42bd4ae08b12bf5d22c928a56007aafa8879809f445c9d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_018",
+      "referenceIndex": 238,
+      "score": 0.9353682938036487,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/8516aa911d1fac84342d3afb49ae6bb65df699ab10ad0581c1aaa746135aa885.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_018",
+      "referenceIndex": 239,
+      "score": 0.9235838195449102,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/5a815b799fb068c0efc8c8e93371ce165c8c1d33050ce0d947d1f38be8e09816.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_018",
+      "referenceIndex": 240,
+      "score": 0.9998519808426068,
+      "backend": "webgpu",
+      "ms": 266
+    },
+    {
+      "file": "ai/2902db33be2f845cd954742535cf51875560a75fbf361ced67219ca879fa599e.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_018",
+      "referenceIndex": 241,
+      "score": 0.9861485632564,
+      "backend": "webgpu",
+      "ms": 89
+    },
+    {
+      "file": "ai/c7c8d27748bd23ee61bf888c131d20f685ec32aed7fb331a18014d51dd588b03.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_018",
+      "referenceIndex": 242,
+      "score": 0.9928309080477109,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/24425ebb74962a78b40f1810a42deaa44bc24cccdc81f2c0367f4ab135b9e63d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_019",
+      "referenceIndex": 243,
+      "score": 0.9925181549936087,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/c5a88160b9f7dd0b70257e45f78f64e4ec4f810b571ccfd2781209dcccd1d783.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_019",
+      "referenceIndex": 244,
+      "score": 0.9990463110695722,
+      "backend": "webgpu",
+      "ms": 95
+    },
+    {
+      "file": "ai/2504c29f51e37a044b5a3d292b1501ca23decbaf1ad607e2595103bb2d1187c1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_019",
+      "referenceIndex": 245,
+      "score": 0.9989883646787268,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/0b687d451a1c3e89eae2cbb11bf24881e22073847b78a62444fe93c7ce2434ee.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_019",
+      "referenceIndex": 246,
+      "score": 0.9999903821011547,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/7f3c61d144df799c71cb14dfc68a54ef4b14fe47a295151ba6ebe8e4ca9fa18a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_019",
+      "referenceIndex": 247,
+      "score": 0.9924894401638004,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/ec37c67714e88b4792b0bd894919d54fa9df1203f20208ed23cb248f39a0d8c8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_019",
+      "referenceIndex": 248,
+      "score": 0.9827674490290754,
+      "backend": "webgpu",
+      "ms": 96
+    },
+    {
+      "file": "ai/ba8978094c01aa143064c585a8b0af9ba3d2874629ac84ac819aa715fe8aa255.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_020",
+      "referenceIndex": 249,
+      "score": 0.9930561029100885,
+      "backend": "webgpu",
+      "ms": 93
+    },
+    {
+      "file": "ai/c1d77601309c9e9fc7b04c135ab14ba7b99a858f67bc9131aa19aa33d524374b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_020",
+      "referenceIndex": 250,
+      "score": 0.9888324840917365,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/b6784a2015a949d31312742f12ed067e21ee7786a499bdab27afb33b504e9141.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_020",
+      "referenceIndex": 251,
+      "score": 0.9880067719336966,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/030c4d21f6f8c18aafa1f4e64cc655bb1e4b9a679902d03b3af369aa91666196.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_020",
+      "referenceIndex": 252,
+      "score": 0.9998997882720938,
+      "backend": "webgpu",
+      "ms": 90
+    },
+    {
+      "file": "ai/c1b18eb1aac510851155c6bfd339c5f84d41e3154735cbe6f5d49da557a7afc9.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_020",
+      "referenceIndex": 253,
+      "score": 0.9937571316895755,
+      "backend": "webgpu",
+      "ms": 79
+    },
+    {
+      "file": "ai/9c4ab8f9e6abc5b91304bbe40ac98fd4cc7188b677fa8771e9a56bac275d849d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_021",
+      "referenceIndex": 254,
+      "score": 0.9991680763468004,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/db3564dc3e202427691cd292f09a5ea47b805c11967eb64ebc57ea73b2f24ac8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_021",
+      "referenceIndex": 255,
+      "score": 0.9973493265887443,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "ai/63cbed9170f3874175359ba048ae9295a9064badf2aca124162fe9de3b68ee7d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_021",
+      "referenceIndex": 256,
+      "score": 0.9863409677406229,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/d3c3c9f1d4ebbce0f237a44df142e04d2c97777e2d1a69f93bb17bd45a56b3de.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_021",
+      "referenceIndex": 257,
+      "score": 0.9998854580938895,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/9169e6c918971ad33d1163064f5ebaa6ad9fcc6e0c114e86bca912cdaa8abd2d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_021",
+      "referenceIndex": 258,
+      "score": 0.9998222074058875,
+      "backend": "webgpu",
+      "ms": 88
+    },
+    {
+      "file": "ai/b9b55d85d541181f91c045ba5bd0f6f704a574337b9eae64a0552772006db1aa.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_022",
+      "referenceIndex": 259,
+      "score": 0.9888486379781616,
+      "backend": "webgpu",
+      "ms": 67
+    },
+    {
+      "file": "ai/f6dc0cd0a6017596254a06272ad540a8ba1dd362a235f76ea662adf08ea6a2e4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_022",
+      "referenceIndex": 260,
+      "score": 0.9962326968460199,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/f1c52aa6db5443932fdeb7d5d01217a25066180e4fe3dbcd1ef80c4294607049.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_023",
+      "referenceIndex": 261,
+      "score": 0.5893190541287171,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/0e40bbb9cea467672a73eccfa3f41c0cb47c088d31014be2542e5a92f25694c4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_023",
+      "referenceIndex": 262,
+      "score": 0.9988432036695452,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/ac68a8c3a55cc3c1f3e9f8e64c43b887e205f8dd8abdb794a912824a64c8e365.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_023",
+      "referenceIndex": 263,
+      "score": 0.9999972010127802,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/c619084cac99b8482c5ea527ec8933dcad78f9ef1de1ef3ec62ee51b95c76b0c.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_023",
+      "referenceIndex": 264,
+      "score": 0.7739080108319296,
+      "backend": "webgpu",
+      "ms": 70
+    },
+    {
+      "file": "ai/8e1287895db35c03b9c7742bf4c810aed965ad55a93e6c9976e3b09f0d424ccf.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_024",
+      "referenceIndex": 265,
+      "score": 0.9981051498348679,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/671414971fc9e0268694b0f0810e51c9abcf81eb0463d6f3d6134b88276ecce1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_024",
+      "referenceIndex": 266,
+      "score": 0.9963611393442517,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/23a185f4d6cb653acec27eceb961dbeaceefc3fdc9571b351dfaed075c5de8ff.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_024",
+      "referenceIndex": 267,
+      "score": 0.9977460175889512,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/15bbf88cc03196cecef55ec4420bbe20f281ad9b3c296023e1b07f1de67727fc.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_024",
+      "referenceIndex": 268,
+      "score": 0.9999916438141304,
+      "backend": "webgpu",
+      "ms": 89
+    },
+    {
+      "file": "ai/df33869cd4f0e2970f206acc5f07cad12d8845c8e4678f3e2485b4b8643f33f1.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_025",
+      "referenceIndex": 269,
+      "score": 0.9987965782091404,
+      "backend": "webgpu",
+      "ms": 65
+    },
+    {
+      "file": "ai/06a940e564963ce628bf8bbfc9efccaed2a629dc1481cd4eb33b9bd7bfb11960.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_025",
+      "referenceIndex": 270,
+      "score": 0.7802224007814852,
+      "backend": "webgpu",
+      "ms": 73
+    },
+    {
+      "file": "ai/969ab28d4f1a8089390e027e09bb5b744a941a40bf43c1f8312596d2543ccd5a.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_025",
+      "referenceIndex": 271,
+      "score": 0.9999903066677703,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/665cac6ffe803d61bf08eedc302f246f32e2e5ee7fe3ba963a43f38c5c1eaf25.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_025",
+      "referenceIndex": 272,
+      "score": 0.9997388089338268,
+      "backend": "webgpu",
+      "ms": 87
+    },
+    {
+      "file": "ai/b6975d6cea40ca466ebe6b7d800bc358d68257304e58fa5367d27229c8e26959.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_026",
+      "referenceIndex": 273,
+      "score": 0.9999947298033687,
+      "backend": "webgpu",
+      "ms": 76
+    },
+    {
+      "file": "ai/6da260ead12c2b73b1f7cfe1e8bec91e17a840e973199006b72d58638a2701fe.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_026",
+      "referenceIndex": 274,
+      "score": 0.7022930099339544,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/f02c9904b5bb9d5135f52223cf157da655db8ff9c4fa517d689f09b55aa30d0b.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_026",
+      "referenceIndex": 275,
+      "score": 0.9911254158636935,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/bb2abf5ca7cd52d762d24299e2ffbd5e333eeeb53fe875717bb12ebaaae39140.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_027",
+      "referenceIndex": 276,
+      "score": 0.5477721226335387,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/0cca6123d488e5323029876871d95e8a103a8bdca375e8997bd61c89f0d2c995.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_027",
+      "referenceIndex": 277,
+      "score": 0.9999207243385032,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/1b4e0e48d3c6ba25b69bafc09c856b96c8e4f781c5fc69d654d3e711aacf35a7.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_028",
+      "referenceIndex": 278,
+      "score": 0.9995421879280646,
+      "backend": "webgpu",
+      "ms": 78
+    },
+    {
+      "file": "ai/f8ce27baca9053464395cdd9e975c494c2223824bdf559c2aa23158f07261845.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_030",
+      "referenceIndex": 279,
+      "score": 0.9364971809327368,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/7475077e3890c94a7672d84ef9596d4b01bea9af7dbb1261ae28b63dd187fd01.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_030",
+      "referenceIndex": 280,
+      "score": 0.9999827198980494,
+      "backend": "webgpu",
+      "ms": 71
+    },
+    {
+      "file": "ai/3b760e5b7125910f1c1270adb1d2af3dbce827a820c9e9d4ef1f420bb36bfa32.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_032",
+      "referenceIndex": 281,
+      "score": 0.755824554156375,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/e06a7377a2cf5c4a6e55529eab9d29684aac78346889209943f42c533b52a71d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_035",
+      "referenceIndex": 282,
+      "score": 0.9999455133370407,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/cfdb4b8c3d5aaa54d9fad692ccd9bbbdaed52d9ef667f5d882ae8cd0b58398e2.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_036",
+      "referenceIndex": 283,
+      "score": 0.999224518085883,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/35a7ec88975ce9d041b37554b9d9789a4dfc1f7312d72c90ce9b8ada11dbbd45.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_039",
+      "referenceIndex": 284,
+      "score": 0.939855006474308,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/06ecff163f4c1b453c787be87b7225fe41663eb6cabf8f1eb69d4aaf6c426bb8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_040",
+      "referenceIndex": 285,
+      "score": 0.9271283876837051,
+      "backend": "webgpu",
+      "ms": 80
+    },
+    {
+      "file": "ai/2671384a4b9cfe8effb996d8c282a1523c5f7db29c70246f3d5567b76373cea4.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_041",
+      "referenceIndex": 286,
+      "score": 0.8848497237838401,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/e8be18bb237f86beb6717ac003a86d643381de50db96e74971b042cd0dde5973.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_042",
+      "referenceIndex": 287,
+      "score": 0.3830918623875717,
+      "backend": "webgpu",
+      "ms": 81
+    },
+    {
+      "file": "ai/28e1ce7c0c3fa94854b8469e1b450b026c1faf55f3b4360d5197470fe8d674f8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_043",
+      "referenceIndex": 288,
+      "score": 0.9999604463337483,
+      "backend": "webgpu",
+      "ms": 75
+    },
+    {
+      "file": "ai/511a7a8bbbfc8c75cf4e14fe8526cd8e3f3ee75ba1f9953de41b14e23caa124f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_044",
+      "referenceIndex": 289,
+      "score": 0.9996219099926255,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/1435213eb2888aaf1d2054dda56916a22ce59afa94fa894de92dabb52f2ec9b8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_045",
+      "referenceIndex": 290,
+      "score": 0.9003364919329943,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/a0660682f0008e7a09a5d2c71974e5840e5c0ebe2eb4b1f2d6b0ae27ef9f225d.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_046",
+      "referenceIndex": 291,
+      "score": 0.9825782277516963,
+      "backend": "webgpu",
+      "ms": 66
+    },
+    {
+      "file": "ai/d912cfa71ec11d4adb5d0d705a9dd5df392aae3db0db06c3555f4c30622eba95.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_048",
+      "referenceIndex": 292,
+      "score": 0.9788875095906464,
+      "backend": "webgpu",
+      "ms": 86
+    },
+    {
+      "file": "ai/aa0395ac79445aea6e1484e248e46e2bff514d7998ed2b799a15a34f31f4a2c8.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_049",
+      "referenceIndex": 293,
+      "score": 0.9309385464417889,
+      "backend": "webgpu",
+      "ms": 83
+    },
+    {
+      "file": "ai/00e76c1cebafb20bb8a8b1456b127d3117c1ade32c5479dd8b0895a4b1f3b26f.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_050",
+      "referenceIndex": 294,
+      "score": 0.7913744748741257,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/1b45028890ef007dc8081f0a99ade4125a047ec573c4d5e7a91d4dc0eb573234.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_051",
+      "referenceIndex": 295,
+      "score": 0.9982541216867409,
+      "backend": "webgpu",
+      "ms": 74
+    },
+    {
+      "file": "ai/4f7eb1f40655c7bdb1706ddb29a460922d7dff7252e63c81633ddc4ade97da75.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_053",
+      "referenceIndex": 296,
+      "score": 0.9995385989202187,
+      "backend": "webgpu",
+      "ms": 82
+    },
+    {
+      "file": "ai/3d5e64a9f1ae4e4541cc11bbf215e2d96c964b75205b64d1eda082f09405f965.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_054",
+      "referenceIndex": 297,
+      "score": 0.8537445577533131,
+      "backend": "webgpu",
+      "ms": 84
+    },
+    {
+      "file": "ai/be81ccec4cb7743f5ec3f8db50a9579b0ca721ff9484b5b691a473cd44993afc.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_055",
+      "referenceIndex": 298,
+      "score": 0.9993208998502172,
+      "backend": "webgpu",
+      "ms": 85
+    },
+    {
+      "file": "ai/88875813282e2b02468ea2f6c282a75f89ff1911a9554d1013e4bbe04e318369.png",
+      "label": 1,
+      "source": "gptimgeval",
+      "origId": "gptimgeval_ReasoningEdit_057",
+      "referenceIndex": 299,
+      "score": 0.9989350515314926,
+      "backend": "webgpu",
+      "ms": 74
+    }
+  ]
+}

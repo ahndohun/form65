@@ -32,7 +32,7 @@ submission obligation.
 | 19 | Automatically analyze images displayed on ordinary webpages. | `test:ordinary` proves top-level and framed HTTP/data/blob `<img>` elements through the mutation/intersection path. CSS backgrounds and closed shadow roots are outside the documented scope. | PASS |
 | 20 | Display a confidence score for every analyzed image. | Successful results always create an `AI N%` badge, including scores below 65%. | PASS |
 | 21 | Include complete build and installation instructions. | README tool versions, clean build commands, expected graph hash, and Load Unpacked path were executed from a fresh public clone. | PASS |
-| 22 | Be fully reproducible from source. | The documented two-stage build rebuilt E8 byte-for-byte at SHA-256 `36e979…7e1`; a fresh-clone rerun is required after the E8 commit is pushed. | VERIFY |
+| 22 | Be fully reproducible from source. | A fresh public clone of E8 commit `17f03d3…64a2` ran the documented two-stage build and reproduced SHA-256 `36e979…7e1` byte-for-byte. | PASS |
 | 23 | Any browser-local detection approach is permitted, including learned models, metadata analysis, watermark detection, hybrid pipelines, or other techniques. | FORM/65 uses one learned graph; no additional obligation. | CONTEXT |
 | 25 | `the bar` | Section heading; lines 26–34 are audited separately. | CONTEXT |
 | 26 | To win this bounty, your extension must achieve at least 75.0% balanced accuracy on our evaluation benchmark while using a 65% confidence threshold. | Fixed 0.65 is verified; only organizer-private evaluation can verify its score. | EXTERNAL |
@@ -43,7 +43,7 @@ submission obligation.
 | 36 | `evaluation` | Section heading; lines 37–45 are audited separately. | CONTEXT |
 | 37 | `When you believe your extension is ready:` | Introduces the evaluation workflow. | CONTEXT |
 | 39 | Submit a claim linking to your public GitHub repository. | Public repo exists at `github.com/ahndohun/form65`; on-chain claim is not yet confirmed. | EXTERNAL |
-| 40 | The maintainers will independently build your extension from source. | The previous public revision passed a fresh-clone audit; the current E8 revision must repeat that audit after push. Maintainer execution remains independent. | VERIFY |
+| 40 | The maintainers will independently build your extension from source. | A separate temporary directory cloned public E8 commit `17f03d3…64a2`, installed pinned dependencies, fetched and rebuilt the graph, built `dist/`, and passed all documented Chrome checks. Maintainer execution remains independent. | PASS |
 | 41 | The extension will be evaluated using a clean Chrome installation and a fresh browser profile. | Fresh-clone E2E created a new temporary Chrome profile and loaded only the freshly built `dist/`. | PASS |
 | 42 | Internet access will be disabled after the initial model download and native localhost APIs will be blocked. | The packaged build needs no model network or localhost. Clean Chrome additionally scores embedded data/blob images offline and, when a stable far HTTP response of at most 8 MiB finishes priming before shutdown, scores the retained response with no post-shutdown request. Immediate shutdown, changing/authenticated URLs, eviction, and unavailable WebGPU remain documented limits. | PASS |
 | 43 | The extension will be tested against the maintainer benchmark using the required 65% confidence threshold. | Production line is fixed at 0.65; private score remains external. | EXTERNAL |
@@ -133,18 +133,15 @@ submission obligation.
 
 ## Verification run
 
-On 2026-08-16, public code commit `0ebc1afc313b4a34f2e0da7e8f7548c3bb6ebbaa` was
+On 2026-08-16, public E8 commit `17f03d37fe1e1c8b25bec9ddec6d31a8c29864a2` was
 cloned into a new temporary directory. With no local model copied in, the documented commands:
 
 - installed the pinned npm and Python dependency sets;
 - downloaded the public Sieve v0.1.0 base asset and matched SHA-256 `872776…6aed`;
-- rebuilt the then-current V1 graph at 43,786,037 bytes and exact SHA-256 `460cde…5aab`;
+- rebuilt the E8 graph at 43,791,090 bytes and exact SHA-256 `36e979…7e1`;
 - built a self-contained `dist/` and passed `npm run check` plus all 15 unit/policy tests; and
-- passed correctness, stable cacheable/`no-store` HTTP shutdown, ordinary top/frame/data/blob,
-  and clean-profile offline Chrome WebGPU tests.
-
-The E8 revision now rebuilds locally at 43,791,090 bytes and SHA-256 `36e979…7e1`; its current
-clean-profile suite and post-push fresh-clone rerun are tracked as the final release gate.
+- passed image eligibility, correctness, stable cacheable/`no-store` HTTP shutdown, ordinary
+  top/frame/data/blob, and clean-profile offline Chrome WebGPU tests with no diagnostics.
 
 The current ordinary-page harness separately proves primed HTTP discovery and inference, then
 data/blob mutation discovery and additional inference after server shutdown and the offline

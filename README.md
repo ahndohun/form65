@@ -73,14 +73,17 @@ ONNX Runtime's `.wasm` helper is packaged because its WebGPU execution provider 
 npm run check
 npm test
 npm run build
+npm run test:eligibility
 npm run test:correctness
 npm run test:offline-http
 npm run test:ordinary
 npm run test:chrome
 ```
 
-`test:correctness` proves recovery from a one-time image fetch failure and reanalysis when the
-bytes behind one URL change. `test:offline-http` closes the page server and switches Chrome
+`test:eligibility` proves that a small source displayed as a large page image is analyzed while
+a genuinely small icon is skipped. `test:correctness` proves recovery from a one-time image fetch
+failure and reanalysis when the bytes behind one URL change. `test:offline-http` closes the page
+server and switches Chrome
 offline before viewport inference of stable cacheable and `no-store` HTTP images. `test:ordinary`
 covers top-level and framed HTTP/data/blob images. All paths must receive scores, badges, blur,
 and reversible reveal without page errors. The full bounty-to-evidence audit is in

@@ -43,8 +43,9 @@ const httpFixture = bmpFixture(3);
 const dynamicFixture = bmpFixture(9);
 const dynamicDataUrl = `data:image/bmp;base64,${dynamicFixture.toString("base64")}`;
 const html = `<!doctype html><meta charset="utf-8"><title>ordinary image page</title>
-  <style>body{margin:0}.spacer{height:2600px}main{display:flex;gap:20px;padding:20px}img{width:320px;height:260px;object-fit:cover}</style>
-  <div class="spacer"></div><main><img id="http-image" src="/fixture.bmp" alt="ordinary HTTP image"></main>`;
+  <style>body{margin:0}.spacer{height:2600px}main{display:flex;gap:20px;padding:20px}img,iframe{width:320px;height:260px;object-fit:cover;border:0}</style>
+  <div class="spacer"></div><main><img id="http-image" src="/fixture.bmp" alt="ordinary HTTP image"><iframe src="/frame.html" title="ordinary image frame"></iframe></main>`;
+const frameHtml = `<!doctype html><meta charset="utf-8"><style>body{margin:0}img{width:100%;height:260px;object-fit:cover}</style><img id="frame-image" src="${dynamicDataUrl}" alt="ordinary iframe image">`;
 
 let imageRequests = 0;
 const server = createServer((request, response) => {
@@ -55,6 +56,11 @@ const server = createServer((request, response) => {
       "cache-control": "public, max-age=31536000, immutable",
     });
     response.end(httpFixture);
+    return;
+  }
+  if (request.url === "/frame.html") {
+    response.writeHead(200, { "content-type": "text/html; charset=utf-8" });
+    response.end(frameHtml);
     return;
   }
   response.writeHead(200, { "content-type": "text/html; charset=utf-8" });
@@ -98,6 +104,17 @@ try {
     () => document.querySelector("#http-image")?.dataset.form65Backend === "webgpu",
     { timeout: 300_000 },
   );
+  const frame = page.frames().find((candidate) => candidate.url().endsWith("/frame.html"));
+  if (!frame) throw new Error("ordinary iframe did not load");
+  await frame.waitForFunction(
+    () => document.querySelector("#frame-image")?.dataset.form65Backend === "webgpu",
+    { timeout: 300_000 },
+  );
+  const frameResult = await frame.$eval("#frame-image", (image) => ({
+    score: Number(image.dataset.form65Score),
+    backend: image.dataset.form65Backend,
+    badges: document.querySelectorAll(".form65-badge").length,
+  }));
   const scoresBeforeOffline = await page.$$eval("img[data-form65-score]", (images) => images.length);
   const requestsBeforeOffline = imageRequests;
   await closeServer();
@@ -133,6 +150,7 @@ try {
       id: image.id,
       score: Number(image.dataset.form65Score),
       backend: image.dataset.form65Backend,
+      source: image.dataset.form65Source,
       filter: getComputedStyle(image).filter,
     })),
   );
@@ -157,6 +175,7 @@ try {
     imageRequestsBeforeOffline: requestsBeforeOffline,
     imageRequestsAfterOffline: imageRequests,
     results,
+    frameResult,
     badges,
     reveal,
     diagnostics,
@@ -171,6 +190,13 @@ try {
   if (results.length !== 3 || badges.length !== 3) throw new Error("not every image was scored");
   if (results.some((result) => result.backend !== "webgpu" || !Number.isFinite(result.score))) {
     throw new Error("ordinary-page image did not receive a local WebGPU score");
+  }
+  if (
+    frameResult.backend !== "webgpu" ||
+    !Number.isFinite(frameResult.score) ||
+    frameResult.badges !== 1
+  ) {
+    throw new Error("ordinary iframe image did not receive a local WebGPU score and badge");
   }
   if (
     !reveal ||

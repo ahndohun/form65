@@ -21,7 +21,7 @@ submission obligation.
 | 5 | No external APIs. | Production source has no fixed external endpoint or API client; it only reads the displayed image URL. | PASS |
 | 6 | No local server dependencies. | Production source has no localhost reference or native bridge. Test servers are harness-only and are closed before inference. | PASS |
 | 7 | Everything must run entirely inside the browser runtime. | Content script, MV3 service worker, offscreen document, ONNX Runtime Web, and WebGPU are all packaged in `dist/`. | PASS |
-| 8 | Install the extension, visit any webpage, and AI-generated images should automatically be identified with a confidence score. | `<all_urls>` content script plus clean-profile HTTP/data/blob test: initial and dynamically inserted images all receive `AI N%` badges automatically. | PASS |
+| 8 | Install the extension, visit any webpage, and AI-generated images should automatically be identified with a confidence score. | `<all_urls>` all-frame content script plus clean-profile HTTP/data/blob test: top-level, framed, initial, and dynamically inserted `<img>` elements receive `AI N%` badges automatically. | PASS |
 | 10 | The goal is to create a detector that is genuinely useful for everyday browsing while preserving user privacy by never sending image data to a remote server. | Ordinary-page test covers automatic badge, blur, and reveal; static policy test rejects upload transports/methods, telemetry, localhost, and inference endpoints. | PASS |
 | 12 | `requirements` | Section heading; lines 13–23 are audited separately. | CONTEXT |
 | 13 | `Your submission must:` | Introduces mandatory lines 15–22. | CONTEXT |
@@ -29,7 +29,7 @@ submission obligation.
 | 16 | Run as a native Manifest V3 Google Chrome extension. | `manifest_version: 3`, module service worker, content script, offscreen document. | PASS |
 | 17 | Perform all inference locally using browser technologies such as WebGPU, WebAssembly, or WebGL. | `InferenceSession.create(... executionProviders: ["webgpu"])`; no cloud or WASM EP fallback. | PASS |
 | 18 | The extension may perform a one-time download of publicly available model weights during initial setup. After that, all inference must run entirely offline and the extension may not download additional models, weights, or inference-related assets. | Build fetch is pinned and hash-checked; finished `dist/` bundles the graph and ORT runtime, so extension runtime downloads none. | PASS |
-| 19 | Automatically analyze images displayed on ordinary webpages. | `test:ordinary` proves initial HTTP plus dynamically inserted data/blob images through the mutation/intersection path. | PASS |
+| 19 | Automatically analyze images displayed on ordinary webpages. | `test:ordinary` proves top-level and framed HTTP/data/blob `<img>` elements through the mutation/intersection path. CSS backgrounds and closed shadow roots are outside the documented scope. | PASS |
 | 20 | Display a confidence score for every analyzed image. | Successful results always create an `AI N%` badge, including scores below 65%. | PASS |
 | 21 | Include complete build and installation instructions. | README tool versions, clean build commands, expected graph hash, and Load Unpacked path were executed from a fresh public clone. | PASS |
 | 22 | Be fully reproducible from source. | Fresh public clone rebuilt the final graph byte-for-byte at SHA-256 `460c…5aab`, built `dist/`, and passed static plus Chrome E2E tests. | PASS |
@@ -45,7 +45,7 @@ submission obligation.
 | 39 | Submit a claim linking to your public GitHub repository. | Public repo exists at `github.com/ahndohun/form65`; on-chain claim is not yet confirmed. | EXTERNAL |
 | 40 | The maintainers will independently build your extension from source. | A separate temporary directory cloned public commit `16218e1…`, installed pinned dependencies, fetched/rebuilt the graph, and built `dist/` successfully. Maintainer execution remains independent. | PASS |
 | 41 | The extension will be evaluated using a clean Chrome installation and a fresh browser profile. | Fresh-clone E2E created a new temporary Chrome profile and loaded only the freshly built `dist/`. | PASS |
-| 42 | Internet access will be disabled after the initial model download and native localhost APIs will be blocked. | E2E closes its image server and switches Chrome offline before inference; built extension needs no localhost or model network. | PASS |
+| 42 | Internet access will be disabled after the initial model download and native localhost APIs will be blocked. | The packaged build needs no model network or localhost. Clean Chrome additionally scores embedded data/blob images offline and, when a stable far HTTP response of at most 8 MiB finishes priming before shutdown, scores the retained response with no post-shutdown request. Immediate shutdown, changing/authenticated URLs, eviction, and unavailable WebGPU remain documented limits. | PASS |
 | 43 | The extension will be tested against the maintainer benchmark using the required 65% confidence threshold. | Production line is fixed at 0.65; private score remains external. | EXTERNAL |
 | 44 | You will receive the evaluation results. | Future organizer action. | EXTERNAL |
 | 45 | If your submission reaches the qualifying score and complies with every rule below, you win the bounty. | Cannot be claimed before organizer verification. | EXTERNAL |
@@ -58,7 +58,7 @@ submission obligation.
 | 54 | Hardcode benchmark image hashes or lookup tables. | Production contains no benchmark IDs, hashes, decisions, or lookup branch; graph is a general learned model. | PASS |
 | 55 | Circumvent the evaluation process. | Same source and fixed threshold are used for proxy QA and evaluator build; no environment or dataset-specific bypass. | PASS |
 | 56 | The maintainers reserve the right to disqualify any submission that technically satisfies the letter of these rules while clearly violating their spirit. | Minimal real inference, explicit limitations, and proxy labeling address the spirit; final judgment is discretionary. | EXTERNAL |
-| 58 | The objective of this bounty is to create a practical, easy-to-use, privacy-preserving AI image detector that performs real inference entirely inside a Chrome extension. | Ordinary-page Chrome QA proves automatic badges, reversible blur, fixed presentation, bounded queue/cache, and no settings dependency. | PASS |
+| 58 | The objective of this bounty is to create a practical, easy-to-use, privacy-preserving AI image detector that performs real inference entirely inside a Chrome extension. | Ordinary-page Chrome QA proves automatic badges, reversible blur, fixed presentation, bounded byte retention, and no settings dependency. | PASS |
 | 60 | `winner-take-all` | Section heading; lines 61–70 are audited separately. | CONTEXT |
 | 61 | The first submission that legitimately achieves 75.0% balanced accuracy wins the entire prize pool. | Timing and legitimacy are organizer/on-chain facts; no victory is claimed. | EXTERNAL |
 | 63 | `A qualifying submission must:` | Introduces lines 65–69. | CONTEXT |
@@ -125,8 +125,9 @@ submission obligation.
 - `extension/manifest.json`, `extension/src/`
 - `scripts/fetch-base-model.mjs`, `tools/build-patch-model.py`,
   `scripts/build-extension.mjs`
-- `test/static.test.mjs`, `test/chrome-e2e.mjs`, `test/chrome-ordinary-page.mjs`,
-  `test/chrome-parity.mjs`
+- `test/static.test.mjs`, `test/byte-lru.test.mjs`, `test/chrome-e2e.mjs`,
+  `test/chrome-ordinary-page.mjs`, `test/chrome-correctness.mjs`,
+  `test/chrome-offline-http.mjs`, `test/chrome-parity.mjs`
 - `README.md`, `MODEL_CARD.md`, `BENCHMARK.md`, `bench/final-holdout-protocol.md`
 - `artifacts/final-holdout-*.json`, `artifacts/chrome-*.json`
 
@@ -142,6 +143,8 @@ cloned into a new temporary directory. With no local model copied in, the docume
 - passed clean-profile Chrome WebGPU E2E after its page server was shut down and Chrome was
   switched offline.
 
-The current ordinary-page harness separately proves initial HTTP discovery and inference,
-then data/blob mutation discovery and additional inference after server shutdown and the
-offline transition. Its machine-readable result is `artifacts/chrome-ordinary-page.json`.
+The current ordinary-page harness separately proves primed HTTP discovery and inference, then
+data/blob mutation discovery and additional inference after server shutdown and the offline
+transition. The correctness harness proves bounded transient-fetch recovery and reanalysis when
+one URL changes bytes. Their machine-readable results are `artifacts/chrome-ordinary-page.json`
+and `artifacts/chrome-correctness.json`.

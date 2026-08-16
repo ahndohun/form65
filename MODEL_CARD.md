@@ -43,4 +43,10 @@ On the untouched 600-image final holdout, balanced accuracy was 93.50% clean, 82
 - Promotion raises AI recall by accepting more false positives. Real recall fell by 4.67, 4.33, and 4.67 points on the clean, web, and hard holdouts.
 - Transparent PNGs can differ between Pillow RGB conversion and browser Canvas semantics when hidden RGB exists under zero alpha.
 - Production requires Chrome WebGPU. ONNX Runtime's packaged WASM helper is required by its WebGPU runtime, but no WASM execution-provider fallback is configured.
+- To survive a later offline transition without altering pixels, far HTTP images can be fetched
+  once into a bounded volatile compressed-byte LRU before viewport analysis. The page request
+  and extension request are separate: a changing URL can return different bytes, while an
+  oversize, authenticated, one-time, or evicted resource can miss the retained-byte path.
+  A retained entry is deleted only after a successful score, so a bounded retry can reuse it
+  after a transient model/session failure.
 - The score is a local screening signal, not proof of authorship or provenance. Screenshots, severe crops, collages, adversarial edits, and unseen generators can shift performance.

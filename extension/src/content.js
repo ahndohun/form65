@@ -1,10 +1,17 @@
 const THRESHOLD = 0.65;
 const MINIMUM_SIZE = 96;
+const OBSERVER_MARGIN = 256;
+const RETRY_DELAYS = [250, 1000];
+const pageId = [...crypto.getRandomValues(new Uint32Array(4))]
+  .map((value) => value.toString(16).padStart(8, "0"))
+  .join("");
 const seen = new WeakMap();
+const sources = new WeakMap();
 const badges = new Map();
 const pending = [];
 let active = 0;
 let layer = null;
+let requestSequence = 0;
 
 function ensureLayer() {
   if (layer?.isConnected) return layer;
@@ -56,8 +63,21 @@ function render(image, result) {
   badge.setAttribute("aria-label", badge.title);
   image.dataset.form65Score = String(result.score);
   image.dataset.form65Backend = result.backend || "unknown";
+  image.dataset.form65Source = result.source || "direct";
   image.classList.toggle("form65-blurred", flagged);
   position(image, badge);
+}
+
+function clearPresentation(image) {
+  const badge = badges.get(image);
+  if (badge) {
+    badge.remove();
+    badges.delete(image);
+  }
+  delete image.dataset.form65Score;
+  delete image.dataset.form65Backend;
+  delete image.dataset.form65Source;
+  image.classList.remove("form65-blurred", "form65-revealed");
 }
 
 function imageUrl(image) {
@@ -79,6 +99,34 @@ function largeEnough(image) {
   return width >= MINIMUM_SIZE && height >= MINIMUM_SIZE;
 }
 
+function outsideAnalysisMargin(image) {
+  const rectangle = image.getBoundingClientRect();
+  return (
+    rectangle.bottom < -OBSERVER_MARGIN ||
+    rectangle.right < -OBSERVER_MARGIN ||
+    rectangle.top > innerHeight + OBSERVER_MARGIN ||
+    rectangle.left > innerWidth + OBSERVER_MARGIN
+  );
+}
+
+function prepareSource(image) {
+  const url = imageUrl(image);
+  if (!url || !largeEnough(image)) return null;
+  const previous = sources.get(image);
+  if (previous?.url === url) return previous;
+  const cacheKey = `${pageId}:${++requestSequence}`;
+  const protocol = new URL(url).protocol;
+  const shouldPrime = ["http:", "https:"].includes(protocol) && outsideAnalysisMargin(image);
+  const primePromise = shouldPrime
+    ? chrome.runtime
+        .sendMessage({ type: "prime", url, cacheKey })
+        .catch(() => ({ ready: false }))
+    : Promise.resolve({ ready: false, skipped: true });
+  const state = { url, cacheKey, primePromise };
+  sources.set(image, state);
+  return state;
+}
+
 function blobAsDataUrl(url) {
   return fetch(url)
     .then((response) => response.blob())
@@ -94,31 +142,59 @@ function blobAsDataUrl(url) {
 }
 
 function enqueue(image) {
-  const url = imageUrl(image);
-  if (!url || !largeEnough(image)) return;
+  const source = prepareSource(image);
+  if (!source) return;
+  const { url, cacheKey, primePromise } = source;
   const previous = seen.get(image);
-  if (previous?.url === url) return;
-  seen.set(image, { url, state: "queued" });
-  pending.push({ image, url });
+  if (previous?.url === url && previous.state !== "failed") return;
+  seen.set(image, { url, cacheKey, state: "queued" });
+  pending.push({ image, url, cacheKey, primePromise });
   pump();
 }
 
+const delay = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
+
+function isCurrent(job) {
+  const state = seen.get(job.image);
+  return (
+    job.image.isConnected &&
+    state?.cacheKey === job.cacheKey &&
+    imageUrl(job.image) === job.url
+  );
+}
+
+async function requestAnalysis(job) {
+  await job.primePromise;
+  const requestUrl = job.url.startsWith("blob:") ? await blobAsDataUrl(job.url) : job.url;
+  return chrome.runtime.sendMessage({
+    type: "analyze",
+    url: requestUrl,
+    cacheKey: job.cacheKey,
+  });
+}
+
 async function run(job) {
-  try {
-    const requestUrl = job.url.startsWith("blob:") ? await blobAsDataUrl(job.url) : job.url;
-    const result = await chrome.runtime.sendMessage({
-      type: "analyze",
-      url: requestUrl,
-      cacheKey: job.url,
-    });
-    if (!result?.error && typeof result?.score === "number" && job.image.isConnected) {
-      seen.set(job.image, { url: job.url, state: "done", result });
-      render(job.image, result);
-    } else {
-      seen.set(job.image, { url: job.url, state: "failed" });
+  for (let attempt = 0; attempt <= RETRY_DELAYS.length; attempt += 1) {
+    if (attempt) await delay(RETRY_DELAYS[attempt - 1]);
+    if (!isCurrent(job)) return;
+    try {
+      const result = await requestAnalysis(job);
+      if (!result?.error && typeof result?.score === "number" && isCurrent(job)) {
+        seen.set(job.image, {
+          url: job.url,
+          cacheKey: job.cacheKey,
+          state: "done",
+          result,
+        });
+        render(job.image, result);
+        return;
+      }
+    } catch {
+      // A bounded retry below handles transient fetch, messaging, or session failures.
     }
-  } catch {
-    seen.delete(job.image);
+  }
+  if (isCurrent(job)) {
+    seen.set(job.image, { url: job.url, cacheKey: job.cacheKey, state: "failed" });
   }
 }
 
@@ -136,14 +212,22 @@ const observer = new IntersectionObserver(
   (entries) => {
     for (const entry of entries) if (entry.isIntersecting) enqueue(entry.target);
   },
-  { rootMargin: "256px" },
+  { rootMargin: `${OBSERVER_MARGIN}px` },
 );
 
 function watch(image) {
   if (image.dataset.form65Watched) return;
   image.dataset.form65Watched = "1";
-  if (image.complete && image.naturalWidth) observer.observe(image);
-  else image.addEventListener("load", () => observer.observe(image), { once: true });
+  const loaded = () => {
+    clearPresentation(image);
+    seen.delete(image);
+    sources.delete(image);
+    observer.unobserve(image);
+    prepareSource(image);
+    observer.observe(image);
+  };
+  image.addEventListener("load", loaded);
+  if (image.complete && image.naturalWidth) loaded();
 }
 
 function scan(root = document) {
@@ -153,8 +237,14 @@ function scan(root = document) {
 const mutations = new MutationObserver((records) => {
   for (const record of records) {
     if (record.type === "attributes" && record.target instanceof HTMLImageElement) {
-      seen.delete(record.target);
-      observer.observe(record.target);
+      const image = record.target;
+      const previous = sources.get(image);
+      if (previous?.url !== imageUrl(image)) {
+        clearPresentation(image);
+        seen.delete(image);
+        observer.unobserve(image);
+        sources.delete(image);
+      }
     }
     for (const node of record.addedNodes) {
       if (!(node instanceof Element)) continue;
@@ -162,6 +252,7 @@ const mutations = new MutationObserver((records) => {
       else scan(node);
     }
   }
+  schedulePosition();
 });
 
 let frame = 0;

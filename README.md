@@ -66,13 +66,17 @@ ONNX Runtime's `.wasm` helper is packaged because its WebGPU execution provider 
 npm run check
 npm test
 npm run build
+npm run test:correctness
+npm run test:offline-http
 npm run test:ordinary
 npm run test:chrome
 ```
 
-`test:ordinary` verifies an ordinary HTTP image first, then turns the browser offline and
-inserts new data-URL and blob-URL images. All three must receive WebGPU scores, badges, blur,
-and reversible reveal behavior without page errors. The full bounty-to-evidence audit is in
+`test:correctness` proves recovery from a one-time image fetch failure and reanalysis when the
+bytes behind one URL change. `test:offline-http` closes the page server and switches Chrome
+offline before viewport inference of stable cacheable and `no-store` HTTP images. `test:ordinary`
+covers top-level and framed HTTP/data/blob images. All paths must receive scores, badges, blur,
+and reversible reveal without page errors. The full bounty-to-evidence audit is in
 [COMPLIANCE.md](COMPLIANCE.md).
 
 The long parity harness requires an explicit dataset and Python reference; the exact final command is recorded in [BENCHMARK.md](BENCHMARK.md).
@@ -81,7 +85,10 @@ The long parity harness requires an explicit dataset and Python reference; the e
 
 - Pillow-compatible bicubic preprocessing: short side 440, center crop 384.
 - One FP16 graph, one offscreen document, one serialized model queue.
-- Fixed 65% line, bounded URL cache, reversible blur.
+- Fixed 65% line, generation-scoped result keys, reversible blur.
+- Far HTTP images may retain the extension request's compressed response bytes in a volatile
+  LRU capped at 8 MiB/item, 128 MiB total, and 256 items; each entry is deleted only after
+  successful analysis. A changing or authenticated URL can return a different response or miss.
 - Black, cream, and red; no popup and no decorative surface.
 
 MIT. Third-party model, preprocessing, and runtime notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

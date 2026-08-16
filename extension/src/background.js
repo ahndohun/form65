@@ -41,6 +41,7 @@ async function analyze(message) {
       target: "offscreen",
       type: "analyze",
       url: message.url,
+      cacheKey: message.cacheKey,
     });
     if (result && !result.error) remember(key, result);
     return result;
@@ -55,6 +56,20 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
     analyze(message)
       .then(sendResponse)
       .catch((error) => sendResponse({ error: String(error?.message || error) }));
+    return true;
+  }
+  if (message?.type === "prime") {
+    ensureOffscreen()
+      .then(() =>
+        chrome.runtime.sendMessage({
+          target: "offscreen",
+          type: "prime",
+          url: message.url,
+          cacheKey: message.cacheKey,
+        }),
+      )
+      .then(sendResponse)
+      .catch((error) => sendResponse({ ready: false, error: String(error?.message || error) }));
     return true;
   }
   if (message?.type === "status") {

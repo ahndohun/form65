@@ -10,21 +10,29 @@
       "id": "http-image",
       "score": 0.9901539052295893,
       "backend": "webgpu",
+      "source": "primed",
       "filter": "blur(18px) saturate(0.55)"
     },
     {
       "id": "dynamic-data-image",
       "score": 0.9990030979227981,
       "backend": "webgpu",
+      "source": "direct",
       "filter": "blur(18px) saturate(0.55)"
     },
     {
       "id": "dynamic-blob-image",
       "score": 0.9990030979227981,
       "backend": "webgpu",
+      "source": "direct",
       "filter": "blur(18px) saturate(0.55)"
     }
   ],
+  "frameResult": {
+    "score": 0.9990030979227981,
+    "backend": "webgpu",
+    "badges": 1
+  },
   "badges": [
     "AI 99%",
     "AI 100%",

@@ -1,0 +1,38 @@
+{
+  "transientFetchRecovered": true,
+  "mutableUrlReanalyzed": true,
+  "requestsAfterInitial": {
+    "retry": 3,
+    "mutable": 2
+  },
+  "requestsFinal": {
+    "retry": 3,
+    "mutable": 3
+  },
+  "initial": {
+    "retry": {
+      "score": 0.9537432954032802,
+      "backend": "webgpu",
+      "source": "direct"
+    },
+    "mutable": {
+      "score": 0.9537432954032802,
+      "backend": "webgpu",
+      "source": "primed"
+    }
+  },
+  "finalMutable": {
+    "score": 0.06326244561778797,
+    "backend": "webgpu",
+    "source": "direct"
+  },
+  "stalePresentationCleared": true,
+  "clearedMutable": {
+    "hasScore": false,
+    "hasBackend": false,
+    "hasSource": false,
+    "filter": "none",
+    "badges": 1
+  },
+  "diagnostics": []
+}

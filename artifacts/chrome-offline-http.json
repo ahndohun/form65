@@ -1,0 +1,61 @@
+{
+  "experimentStartCommit": "ab5a73654ec32a8f3e0339920e82ebe3d15b6c89",
+  "candidateWorktree": true,
+  "completedWithin20Seconds": true,
+  "serverClosedBeforeTargetInference": true,
+  "browserOfflineBeforeTargetInference": true,
+  "requestsBeforeShutdown": [
+    "/",
+    "/cacheable.bmp",
+    "/no-store.bmp",
+    "/favicon.ico",
+    "/cacheable.bmp",
+    "/no-store.bmp"
+  ],
+  "requestsAfterShutdown": [
+    "/",
+    "/cacheable.bmp",
+    "/no-store.bmp",
+    "/favicon.ico",
+    "/cacheable.bmp",
+    "/no-store.bmp"
+  ],
+  "before": [
+    {
+      "id": "warm",
+      "score": "0.9968067990877836"
+    },
+    {
+      "id": "cacheable",
+      "score": null
+    },
+    {
+      "id": "no-store",
+      "score": null
+    }
+  ],
+  "after": [
+    {
+      "id": "warm",
+      "score": "0.9968067990877836",
+      "backend": "webgpu",
+      "source": "direct",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "id": "cacheable",
+      "score": "0.9901539052295893",
+      "backend": "webgpu",
+      "source": "primed",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "id": "no-store",
+      "score": "0.9990030979227981",
+      "backend": "webgpu",
+      "source": "primed",
+      "filter": "blur(18px) saturate(0.55)"
+    }
+  ],
+  "diagnostics": []
+}

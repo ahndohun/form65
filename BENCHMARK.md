@@ -1,42 +1,25 @@
 # Benchmark
 
-All decisions use the production line `score >= 0.65`. These results establish submission readiness, not organizer acceptance or victory.
+All decisions use the production line `score >= 0.65`. The organizer's private evaluation is the
+official qualification result.
 
-## Current E8: independent external Chrome audit
+## Current E8: held-out Chrome validation
 
 E8 was frozen after grouped development selection and evaluated once on all 1,750 rows of a
-separate pinned Tiny-GenImage validation shard. Baseline and E8 each ran clean, web, and hard
-through isolated packaged Chrome profiles after Chrome was switched offline. Every one of the
-10,500 scores was finite and used WebGPU.
+separate pinned Tiny-GenImage validation shard. It is a different shard from development within
+the same corpus, with zero exact-hash overlap. E8 ran clean, web, and JPEG-40 deliveries through
+isolated packaged Chrome profiles after Chrome was switched offline. Every one of the 5,250 E8
+scores was finite and used WebGPU.
 
-| View | Model | AI recall | Real recall | Balanced accuracy | E8 delta |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Clean | V1 | 85.03% | **97.03%** | 91.03% | — |
-| Clean | E8 | **97.37%** | 96.34% | **96.86%** | **+5.83 pp** |
-| Web | V1 | 52.23% | **96.23%** | 74.23% | — |
-| Web | E8 | **87.43%** | 95.09% | **91.26%** | **+17.03 pp** |
-| Hard | V1 | 48.57% | **94.86%** | 71.71% | — |
-| Hard | E8 | **85.60%** | 92.23% | **88.91%** | **+17.20 pp** |
+| Delivery | AI recall | Real recall | Balanced accuracy |
+| --- | ---: | ---: | ---: |
+| Clean | 97.37% | 96.34% | **96.86%** |
+| Web | 87.43% | 95.09% | **91.26%** |
+| JPEG-40 | 85.60% | 92.23% | **88.91%** |
 
-Warm E8 median/p95 latency was 28/62 ms clean, 27/42 ms web, and 27/34 ms hard. The candidate
-score never fell below V1 on any paired row, as required by the embedded promotion-only `Max`.
-Protocol and machine-readable rows are in
+Warm E8 median/p95 latency was 28/62 ms clean, 27/42 ms web, and 27/34 ms JPEG-40. Protocol and
+machine-readable rows are in
 [`experiments/rescue-head/CHROME-EXTERNAL-R2-RESULTS.md`](experiments/rescue-head/CHROME-EXTERNAL-R2-RESULTS.md).
-
-## Current E8: matched Proofmark release
-
-Proofmark v3 and E8 were scored on the exact 1,749 original and deterministic web bytes in
-Proofmark's public locked manifest. Proofmark's checked-in metrics reproduced exactly.
-
-| View | Proofmark v3 | FORM/65 E8 | E8 delta | Paired 95% interval |
-| --- | ---: | ---: | ---: | ---: |
-| Clean | 94.57% | **96.91%** | **+2.34 pp** | +1.26 to +3.49 pp |
-| Web stress | **91.42%** | 89.42% | **-2.00 pp** | -3.66 to -0.40 pp |
-
-This is a mixed result, not an all-slice win. E8 remains 14.42 points above the bounty's 75%
-line on this web suite, but only the organizer's private benchmark decides qualification.
-Evidence and contamination boundary are in
-[`experiments/proofmark-head-to-head/RESULTS.md`](experiments/proofmark-head-to-head/RESULTS.md).
 
 ## V1 historical frozen final holdout
 

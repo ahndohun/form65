@@ -37,7 +37,7 @@ def main() -> None:
     parser.add_argument("source", type=Path)
     parser.add_argument("head", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--head-only-output", type=Path, required=True)
+    parser.add_argument("--head-only-output", type=Path)
     arguments = parser.parse_args()
 
     head = json.loads(arguments.head.read_text())
@@ -109,46 +109,47 @@ def main() -> None:
     print(f"sha256 {sha256(arguments.output)}")
     print(f"growth {arguments.output.stat().st_size - arguments.source.stat().st_size} bytes")
 
-    head_graph = helper.make_graph(
-        [
-            helper.make_node(
-                "Gemm",
-                ["features", "weight", "bias"],
-                ["rescue_logit"],
-                name="E8/Rescue",
-            ),
-            helper.make_node(
-                "Max",
-                ["baseline_logit", "rescue_logit"],
-                ["logit"],
-                name="E8/PromoteOnly",
-            ),
-        ],
-        "FORM65-E8-head-only",
-        [
-            helper.make_tensor_value_info("features", TensorProto.FLOAT, [None, 1153]),
-            helper.make_tensor_value_info("baseline_logit", TensorProto.FLOAT, [None, 1]),
-        ],
-        [helper.make_tensor_value_info("logit", TensorProto.FLOAT, [None, 1])],
-        initializer=[
-            numpy_helper.from_array(folded_weights, "weight"),
-            numpy_helper.from_array(folded_bias, "bias"),
-        ],
-    )
-    head_model = helper.make_model(
-        head_graph,
-        producer_name="FORM65-E8",
-        opset_imports=[helper.make_opsetid("", 17)],
-    )
-    head_model.ir_version = model.ir_version
-    onnx.checker.check_model(head_model)
-    arguments.head_only_output.parent.mkdir(parents=True, exist_ok=True)
-    onnx.save(head_model, arguments.head_only_output)
-    print(
-        f"wrote {arguments.head_only_output} "
-        f"({arguments.head_only_output.stat().st_size} bytes)"
-    )
-    print(f"sha256 {sha256(arguments.head_only_output)}")
+    if arguments.head_only_output:
+        head_graph = helper.make_graph(
+            [
+                helper.make_node(
+                    "Gemm",
+                    ["features", "weight", "bias"],
+                    ["rescue_logit"],
+                    name="E8/Rescue",
+                ),
+                helper.make_node(
+                    "Max",
+                    ["baseline_logit", "rescue_logit"],
+                    ["logit"],
+                    name="E8/PromoteOnly",
+                ),
+            ],
+            "FORM65-E8-head-only",
+            [
+                helper.make_tensor_value_info("features", TensorProto.FLOAT, [None, 1153]),
+                helper.make_tensor_value_info("baseline_logit", TensorProto.FLOAT, [None, 1]),
+            ],
+            [helper.make_tensor_value_info("logit", TensorProto.FLOAT, [None, 1])],
+            initializer=[
+                numpy_helper.from_array(folded_weights, "weight"),
+                numpy_helper.from_array(folded_bias, "bias"),
+            ],
+        )
+        head_model = helper.make_model(
+            head_graph,
+            producer_name="FORM65-E8",
+            opset_imports=[helper.make_opsetid("", 17)],
+        )
+        head_model.ir_version = model.ir_version
+        onnx.checker.check_model(head_model)
+        arguments.head_only_output.parent.mkdir(parents=True, exist_ok=True)
+        onnx.save(head_model, arguments.head_only_output)
+        print(
+            f"wrote {arguments.head_only_output} "
+            f"({arguments.head_only_output.stat().st_size} bytes)"
+        )
+        print(f"sha256 {sha256(arguments.head_only_output)}")
 
 
 if __name__ == "__main__":

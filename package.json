@@ -1,9 +1,12 @@
 {
   "name": "form-65",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "license": "MIT",
+  "engines": {
+    "node": ">=20.11"
+  },
   "scripts": {
     "build": "node scripts/build-extension.mjs",
     "check": "node --check extension/src/background.js && node --check extension/src/bounded-response.js && node --check extension/src/byte-lru.js && node --check extension/src/content.js && node --check extension/src/offscreen.js && node --check extension/src/preprocess.js && node --check extension/src/session-loader.js && node --check scripts/build-extension.mjs && node --check scripts/build-model.mjs && node --check scripts/fetch-base-model.mjs && node --check test/chrome-e2e.mjs && node --check test/chrome-image-eligibility.mjs && node --check test/chrome-ordinary-page.mjs && node --check test/chrome-correctness.mjs && node --check test/chrome-offline-http.mjs && node --check test/chrome-parity.mjs",

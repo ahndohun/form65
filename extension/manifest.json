@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "FORM/65",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Local AI-image detection. One model, one 65% threshold, no cloud.",
   "minimum_chrome_version": "116",
   "permissions": ["offscreen"],

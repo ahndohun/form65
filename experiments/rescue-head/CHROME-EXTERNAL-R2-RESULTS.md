@@ -1,4 +1,4 @@
-# E8 Chrome-native independent external R2 — pass
+# E8 Chrome-native held-out validation R2 — pass
 
 Date: 2026-08-16
 Decision: **deployment-backend gate passed; continue to modern-generator and hard-real audit**
@@ -7,7 +7,7 @@ Decision: **deployment-backend gate passed; continue to modern-generator and har
 
 - model, E8 head, threshold, external shard, delivery transforms, and metric gates remained
   frozen;
-- all 1,750 external rows were used under clean, web, and hard deliveries;
+- all 1,750 held-out rows were used under clean, web, and JPEG-40 deliveries;
 - baseline and candidate each completed 5,250 rows in isolated clean Chrome profiles;
 - all 10,500 results were finite and backend `webgpu`;
 - Chrome was offline before every scoring run;
@@ -24,7 +24,7 @@ red-green DOM test. R2 includes the previously failing `62 x 80` real row; it is
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Clean | 85.03% | 97.03% | 91.03% | **97.37%** | 96.34% | **96.86%** | **+5.83 pp** |
 | Web | 52.23% | 96.23% | 74.23% | **87.43%** | 95.09% | **91.26%** | **+17.03 pp** |
-| Hard | 48.57% | 94.86% | 71.71% | **85.60%** | 92.23% | **88.91%** | **+17.20 pp** |
+| JPEG-40 | 48.57% | 94.86% | 71.71% | **85.60%** | 92.23% | **88.91%** | **+17.20 pp** |
 
 Every locked absolute and relative metric gate passed:
 
@@ -46,7 +46,7 @@ hard for E8. The Chrome metrics above, not CPU parity, control this deployment a
 | --- | ---: | ---: | ---: |
 | Clean | 28 ms | 62 ms | 80 / 100 ms |
 | Web | 27 ms | 42 ms | 80 / 100 ms |
-| Hard | 27 ms | 34 ms | 80 / 100 ms |
+| JPEG-40 | 27 ms | 34 ms | 80 / 100 ms |
 
 Each timing excludes the first model-loading image. All runs were serial and stayed below roughly
 307 MB maximum parent-process RSS in the command reports. A final fresh-profile two-row smoke
@@ -58,10 +58,10 @@ This is the strongest evidence so far because it measures the exact packaged dep
 not a Python proxy. It confirms that E8's large CPU external gains survive Chrome WebGPU and that
 the added 5 KB head remains fast and promotion-only.
 
-It still does not establish full private-evaluator victory. Tiny-GenImage contains older generator
-families and ImageNet-like real images. Production promotion remains gated on a source-disjoint
-modern-generator audit and a genuinely difficult real-photo/editor false-positive audit. Only
-after those roles are frozen may the untouched direct competitor and final-holdout comparisons be
-opened.
+It still does not establish full private-evaluator victory. This validation shard is drawn from
+the same Tiny-GenImage corpus as development; the measured boundary is zero exact-hash overlap,
+not source-family independence. Tiny-GenImage contains older generator families and ImageNet-like
+real images. Modern-generator coverage and difficult real-photo/editor false positives therefore
+remain separate audit questions.
 
 Machine-readable result: `chrome-external-r2-result.json`.

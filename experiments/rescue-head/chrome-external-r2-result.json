@@ -1,6 +1,6 @@
 {
   "experiment": "E8-Chrome-external-R2",
-  "role": "frozen deployment-backend external audit",
+  "role": "frozen deployment-backend held-out validation",
   "chromeVersion": "151.0.7922.138",
   "candidateSha256": "36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1",
   "materializedIdentitySha256": "4e056f5ef3dfa3e78f149f8161f305ef227dc05317caeb708a14cb128322bc6c",
@@ -127,5 +127,5 @@
     "decisionParityWithFullCleanRun": true,
     "rawSha256": "d119fb99fd996f926f271697b5cad8510ec051a1c6129871268dec989737c2a2"
   },
-  "interpretationBoundary": "This proves the frozen E8 deployment path on the source-disjoint Tiny-GenImage external role. It does not prove modern-generator or difficult real-photo coverage, and it is not the frozen 600 or Proofmark reserved-shard comparison."
+  "interpretationBoundary": "This proves the frozen E8 deployment path on an exact-hash-disjoint held-out Tiny-GenImage shard. Development and validation belong to the same corpus, so this does not prove source-family independence, modern-generator coverage, or difficult real-photo coverage."
 }

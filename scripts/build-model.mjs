@@ -1,14 +1,14 @@
 import { execFile } from 'node:child_process';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 
 const run = promisify(execFile);
-const root = resolve(import.meta.dirname, '..');
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const temporary = await mkdtemp(join(tmpdir(), 'form65-model-build-'));
 const baseline = join(temporary, 'baseline.onnx');
-const headOnly = join(temporary, 'e8-head-only.onnx');
 const python = process.env.PYTHON || 'python3';
 
 try {
@@ -24,8 +24,6 @@ try {
       baseline,
       join(root, 'models/form65-e8-head.json'),
       join(root, 'models/form65-promotion.fp16.onnx'),
-      '--head-only-output',
-      headOnly,
     ],
   ]) {
     const result = await run(python, commandArgs, { cwd: root, maxBuffer: 10 * 1024 * 1024 });

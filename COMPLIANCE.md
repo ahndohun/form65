@@ -16,12 +16,12 @@ submission obligation.
 | Line | Bounty text | FORM/65 evidence or required proof | Status |
 | ---: | --- | --- | --- |
 | 1 | `the challenge` | Section heading; lines 2–10 are audited separately. | CONTEXT |
-| 2 | Build a Google Chrome extension that reliably detects AI-generated images using only the compute available inside the browser. | Native extension source, bundled ONNX graph, WebGPU-only runtime, 88.91% independent external hard-view Chrome BA; organizer reliability remains line 26's external gate. | PASS |
+| 2 | Build a Google Chrome extension that reliably detects AI-generated images using only the compute available inside the browser. | Native extension source, bundled ONNX graph, WebGPU-only runtime, and 88.91% held-out JPEG-40 Chrome BA; organizer reliability remains line 26's external gate. | PASS |
 | 4 | No cloud inference. | `offscreen.js` loads only `chrome.runtime.getURL("model/model.onnx")`; no inference endpoint exists. | PASS |
 | 5 | No external APIs. | Production source has no fixed external endpoint or API client; it only reads the displayed image URL. | PASS |
 | 6 | No local server dependencies. | Production source has no localhost reference or native bridge. Test servers are harness-only and are closed before inference. | PASS |
 | 7 | Everything must run entirely inside the browser runtime. | Content script, MV3 service worker, offscreen document, ONNX Runtime Web, and WebGPU are all packaged in `dist/`. | PASS |
-| 8 | Install the extension, visit any webpage, and AI-generated images should automatically be identified with a confidence score. | `<all_urls>` all-frame content script plus clean-profile HTTP/data/blob test: top-level, framed, initial, and dynamically inserted `<img>` elements receive `AI N%` badges automatically. | PASS |
+| 8 | Install the extension, visit any webpage, and AI-generated images should automatically be identified with a confidence score. | `<all_urls>` all-frame content script plus clean-profile HTTP/data/blob test: eligible top-level, framed, initial, and dynamically inserted `<img>` elements receive `AI N%` badges automatically. | PASS |
 | 10 | The goal is to create a detector that is genuinely useful for everyday browsing while preserving user privacy by never sending image data to a remote server. | Ordinary-page test covers automatic badge, blur, and reveal; static policy test rejects upload transports/methods, telemetry, localhost, and inference endpoints. | PASS |
 | 12 | `requirements` | Section heading; lines 13–23 are audited separately. | CONTEXT |
 | 13 | `Your submission must:` | Introduces mandatory lines 15–22. | CONTEXT |
@@ -29,7 +29,7 @@ submission obligation.
 | 16 | Run as a native Manifest V3 Google Chrome extension. | `manifest_version: 3`, module service worker, content script, offscreen document. | PASS |
 | 17 | Perform all inference locally using browser technologies such as WebGPU, WebAssembly, or WebGL. | `InferenceSession.create(... executionProviders: ["webgpu"])`; no cloud or WASM EP fallback. | PASS |
 | 18 | The extension may perform a one-time download of publicly available model weights during initial setup. After that, all inference must run entirely offline and the extension may not download additional models, weights, or inference-related assets. | Build fetch is pinned and hash-checked; finished `dist/` bundles the graph and ORT runtime, so extension runtime downloads none. | PASS |
-| 19 | Automatically analyze images displayed on ordinary webpages. | `test:ordinary` proves top-level and framed HTTP/data/blob `<img>` elements through the mutation/intersection path. CSS backgrounds and closed shadow roots are outside the documented scope. | PASS |
+| 19 | Automatically analyze images displayed on ordinary webpages. | `test:ordinary` proves eligible top-level and framed HTTP/data/blob `<img>` elements through the mutation/intersection path. CSS backgrounds and closed shadow roots are outside the documented scope. | PASS |
 | 20 | Display a confidence score for every analyzed image. | Successful results always create an `AI N%` badge, including scores below 65%. | PASS |
 | 21 | Include complete build and installation instructions. | README tool versions, clean build commands, expected graph hash, and Load Unpacked path were executed from a fresh public clone. | PASS |
 | 22 | Be fully reproducible from source. | A fresh public clone of E8 commit `17f03d3…64a2` ran the documented two-stage build and reproduced SHA-256 `36e979…7e1` byte-for-byte. | PASS |
@@ -37,7 +37,7 @@ submission obligation.
 | 25 | `the bar` | Section heading; lines 26–34 are audited separately. | CONTEXT |
 | 26 | To win this bounty, your extension must achieve at least 75.0% balanced accuracy on our evaluation benchmark while using a 65% confidence threshold. | Fixed 0.65 is verified; only organizer-private evaluation can verify its score. | EXTERNAL |
 | 28 | Balanced accuracy gives equal weight to correctly identifying both real and AI-generated images. | Scoring code computes the mean of AI recall and real recall; artifact tables report both classes. | PASS |
-| 30 | The benchmark consists of a held-out set of real and AI-generated images assembled from publicly available datasets and additional web-realistic samples. | Organizer dataset is external; E8 proxy evidence includes independent clean/web/hard Chrome views, a 13-generator modern positive slice, and an exact-byte Proofmark comparison. | CONTEXT |
+| 30 | The benchmark consists of a held-out set of real and AI-generated images assembled from publicly available datasets and additional web-realistic samples. | Organizer dataset is external; E8 proxy evidence includes a held-out same-corpus validation shard under clean/web/JPEG-40 delivery and a separate 13-generator modern positive slice. | CONTEXT |
 | 32 | The exact evaluation images will remain private until the bounty concludes to discourage benchmark overfitting. The evaluation methodology and scoring process will remain consistent for every submission. | No access is claimed; public docs explicitly call organizer images private and decisive. | CONTEXT |
 | 34 | We evaluated an existing open-source browser-based detector—which itself relies on a local backend server rather than pure in-browser inference—and it failed to achieve 60% balanced accuracy on our benchmark. This suggests there is significant room for improvement under these constraints. | Organizer background statement; no submission obligation. | CONTEXT |
 | 36 | `evaluation` | Section heading; lines 37–45 are audited separately. | CONTEXT |
@@ -126,7 +126,7 @@ submission obligation.
 - `scripts/fetch-base-model.mjs`, `tools/build-patch-model.py`,
   `tools/build-e8-model.py`, `scripts/build-model.mjs`, `scripts/build-extension.mjs`
 - `test/static.test.mjs`, `test/byte-lru.test.mjs`, `test/chrome-e2e.mjs`,
-  `test/chrome-ordinary-page.mjs`, `test/chrome-correctness.mjs`,
+  `test/chrome-image-eligibility.mjs`, `test/chrome-ordinary-page.mjs`, `test/chrome-correctness.mjs`,
   `test/chrome-offline-http.mjs`, `test/chrome-parity.mjs`
 - `README.md`, `MODEL_CARD.md`, `BENCHMARK.md`, `bench/final-holdout-protocol.md`
 - `artifacts/final-holdout-*.json`, `artifacts/chrome-*.json`

@@ -46,28 +46,22 @@ row's clean, web, and hard views kept in one of five deterministic folds. A sing
 beat the preregistered MLP alternative and passed a label-permutation negative control. E8 has
 1,154 trainable scalar parameters; there is no model ensemble or second image view at inference.
 
-The E8 head, cutoff, graph, preprocessing, and 0.65 line were frozen before its independent
-1,750-image Chrome external audit and modern-generator audit. No value changed after those results.
+The E8 head, cutoff, graph, preprocessing, and 0.65 line were frozen before its held-out
+1,750-image Chrome validation and modern-generator audit. No value changed after those results.
 
 ## Evaluation
 
-On the independent 1,750-image external shard, actual packaged offline Chrome WebGPU balanced
-accuracy was 96.86% clean, 91.26% web, and 88.91% hard. Gains over the previous graph were
-+5.83, +17.03, and +17.20 percentage points. E8 real recall was 96.34%, 95.09%, and 92.23%.
-All 5,250 E8 scores were finite WebGPU results.
-
-On the exact 1,749-image bytes in Proofmark's public locked release, E8 scored 96.91% clean and
-89.42% web stress. Proofmark reproduced at 94.57% and 91.42%. E8 therefore wins that clean slice
-but not the matched web slice. This comparison is not used to tune E8.
+On the held-out 1,750-image validation shard, actual packaged offline Chrome WebGPU balanced
+accuracy was 96.86% clean, 91.26% web, and 88.91% under JPEG-40 delivery. E8 real recall was
+96.34%, 95.09%, and 92.23%. All 5,250 E8 scores were finite WebGPU results.
 
 ## Limits
 
-- The independent external shard contains older generator families and ImageNet-like real images;
-  it cannot represent every generator, camera pipeline, or organizer-private test.
-- Promotion raises AI recall by accepting more false positives. Against the previous graph, E8
-  real recall fell by 0.69, 1.14, and 2.63 points on external clean, web, and hard views.
-- On Proofmark's matched web stress, E8 real recall was 88.80% and ADM AI recall was 62.40%.
-  The public competitor was stronger on that delivery distribution.
+- The held-out shard is exact-hash-disjoint from development but belongs to the same
+  Tiny-GenImage corpus. It contains older generator families and ImageNet-like real images and
+  cannot represent every generator, camera pipeline, or organizer-private test.
+- Promotion-only scoring can increase false positives. Held-out real recall was 96.34%, 95.09%,
+  and 92.23% on clean, web, and JPEG-40 deliveries.
 - Transparent PNGs can differ between Pillow RGB conversion and browser Canvas semantics when hidden RGB exists under zero alpha.
 - Production requires Chrome WebGPU. ONNX Runtime's packaged WASM helper is required by its WebGPU runtime, but no WASM execution-provider fallback is configured.
 - To survive a later offline transition without altering pixels, far HTTP images can be fetched

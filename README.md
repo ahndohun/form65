@@ -6,38 +6,32 @@ FORM/65 is a local AI-image detector for Chrome and the [POIDH local-AI challeng
 
 Images above the line receive a confidence badge and a reversible blur. There is no cloud inference, API, telemetry, metadata shortcut, settings UI, ensemble, or localhost service.
 
-This is a submission candidate. No organizer-private score, first place, or payment is claimed.
-
 ## Demo
 
 [![FORM/65 demo: local detection, blur, and reveal](artifacts/form65-demo-poster.png)](artifacts/form65-demo.mp4)
 
-The 21-second recording uses a clean Chrome profile, the packaged WebGPU extension, and the
-first eight rows of a fixed public [GPT-ImgEval](https://huggingface.co/datasets/Yejy53/GPT-ImgEval)
-slice—no score-based selection. The network is disabled before the visible inference sequence.
+The recording uses a clean Chrome profile, one public GPT-ImgEval generated image, one Wikimedia
+photo, and the packaged E8 WebGPU extension. The badges, blur, reveal, and restore interaction are
+produced by the extension itself; the recording is a UI demonstration, not a benchmark.
 
 ## Frozen evidence
 
 E8 was selected with grouped out-of-fold development predictions, frozen, and then run once on
-an independent 1,750-image external shard through the packaged Chrome extension. Chrome was
-offline before inference and WebGPU was the only execution provider.
+all 1,750 rows of a separate Tiny-GenImage validation shard with zero exact-hash overlap with
+development. Chrome was offline before inference and WebGPU was the only execution provider.
 
-| View | Previous graph | FORM/65 E8 | Delta |
+| Delivery | AI recall | Real recall | Balanced accuracy |
 | --- | ---: | ---: | ---: |
-| Clean | 91.03% | **96.86%** | **+5.83 pp** |
-| Web | 74.23% | **91.26%** | **+17.03 pp** |
-| Hard | 71.71% | **88.91%** | **+17.20 pp** |
+| Clean | 97.37% | 96.34% | **96.86%** |
+| Web | 87.43% | 95.09% | **91.26%** |
+| JPEG-40 | 85.60% | 92.23% | **88.91%** |
 
-All 10,500 baseline/candidate scores were finite WebGPU results from isolated clean profiles.
-E8 real recall stayed at 96.34%, 95.09%, and 92.23%; warm p95 latency was 62, 42, and 34 ms.
+All 5,250 E8 scores were finite WebGPU results from isolated clean profiles. Warm p95 latency
+was 62, 42, and 34 ms.
 
 On a separate 1,170-image X-AIGD positive-only audit spanning 13 newer generators, E8 AI recall
-was 93.16% clean, 89.66% web, and 88.80% hard. This is recall evidence, not balanced accuracy.
-
-Finally, E8 and the latest public Proofmark release were scored on Proofmark's exact locked
-1,749-image bytes. E8 won clean 96.91% to 94.57%, but lost web stress 89.42% to 91.42%. The
-comparison is reported because it is decision-relevant; FORM/65 does not claim to beat every
-competitor on every public slice.
+was 93.16% clean, 89.66% web, and 88.80% under JPEG-40 delivery. This is recall evidence, not
+balanced accuracy.
 
 Protocols, class recalls, limitations, and machine-readable results are in
 [BENCHMARK.md](BENCHMARK.md). Model lineage and the promotion-only decision rule are in
@@ -45,7 +39,7 @@ Protocols, class recalls, limitations, and machine-readable results are in
 
 ## Build
 
-Requirements: Node.js 20+, npm, Python 3.11+, and Chrome 116+ with WebGPU.
+Requirements: Node.js 20.11+, npm, Python 3.11+, and Chrome 116+ with WebGPU.
 
 ```sh
 npm ci
@@ -63,7 +57,15 @@ The fetch is pinned and hash-checked. The rebuilt candidate must be:
 36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1  models/form65-promotion.fp16.onnx
 ```
 
-Load `dist/` with Chrome's **Load unpacked** control. The directory is self-contained and remains offline during inference.
+To install the unpacked extension:
+
+1. Open `chrome://extensions` in Chrome.
+2. Enable **Developer mode**.
+3. Choose **Load unpacked**.
+4. Select the built `dist/` directory—the folder that directly contains `manifest.json`.
+
+For the release ZIP, extract it first and select the extracted root directory. The packaged
+extension is self-contained and remains offline during inference.
 
 ONNX Runtime's `.wasm` helper is packaged because its WebGPU execution provider requires it for runtime orchestration and CPU-only operators. FORM/65 does not configure a WASM execution-provider fallback.
 

@@ -156,7 +156,7 @@ def main() -> None:
     }
     report = {
         "experiment": "E8-Chrome-external-R2",
-        "role": "frozen deployment-backend external audit",
+        "role": "frozen deployment-backend held-out validation",
         "chromeVersion": "151.0.7922.138",
         "candidateSha256": prepared["candidateSha256"],
         "materializedIdentitySha256": materialization["materializedIdentitySha256"],
@@ -170,9 +170,10 @@ def main() -> None:
             "rawSha256": sha256(HERE / "chrome-external-r2-candidate-smoke.json"),
         },
         "interpretationBoundary": (
-            "This proves the frozen E8 deployment path on the source-disjoint Tiny-GenImage "
-            "external role. It does not prove modern-generator or difficult real-photo coverage, "
-            "and it is not the frozen 600 or Proofmark reserved-shard comparison."
+            "This proves the frozen E8 deployment path on an exact-hash-disjoint held-out "
+            "Tiny-GenImage shard. Development and validation belong to the same corpus, so this "
+            "does not prove source-family independence, modern-generator coverage, or difficult "
+            "real-photo coverage."
         ),
     }
     (HERE / "chrome-external-r2-result.json").write_text(json.dumps(report, indent=2) + "\n")

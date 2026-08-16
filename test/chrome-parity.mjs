@@ -61,8 +61,8 @@ if (manifestPath) {
       files.push({
         file: `${label}/${name}`,
         label: label === "ai" ? 1 : 0,
-        source: row.source,
-        origId: row.orig_id,
+        identitySource: row.source,
+        identityOrigId: row.orig_id,
         referenceIndex: row.referenceIndex,
       });
     }
@@ -139,7 +139,10 @@ try {
       ? reference.rows[row.referenceIndex]
       : referenceByFile.get(row.file);
     if (!referenceRow) throw new Error(`Missing Python reference: ${row.file}`);
-    if (row.source && (referenceRow.source !== row.source || referenceRow.origId !== row.origId)) {
+    if (
+      row.identitySource &&
+      (referenceRow.source !== row.identitySource || referenceRow.origId !== row.identityOrigId)
+    ) {
       throw new Error(`Reference identity mismatch: ${row.file}`);
     }
     const referenceScore = referenceRow.score ?? referenceRow.candidateScore;

@@ -28,7 +28,7 @@ test("production inference is local WebGPU with one fixed decision line", async 
   assert.match(content, /const THRESHOLD = 0\.65;/);
   assert.match(content, /result\.score >= THRESHOLD/);
   assert.match(content, /badge\.textContent = `AI \$\{percent\}%`/);
-  assert.match(build, /460cde260bdb5a476a2b972bbf1471bf9563866da7caabf3b2cfa72950e65aab/);
+  assert.match(build, /36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1/);
   assert.match(build, /backend:\s*"webgpu"/);
 });
 

@@ -1,0 +1,131 @@
+{
+  "experiment": "E8-Chrome-external-R2",
+  "role": "frozen deployment-backend external audit",
+  "chromeVersion": "151.0.7922.138",
+  "candidateSha256": "36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1",
+  "materializedIdentitySha256": "4e056f5ef3dfa3e78f149f8161f305ef227dc05317caeb708a14cb128322bc6c",
+  "threshold": 0.65,
+  "result": "pass",
+  "gates": {
+    "candidateShaFrozen": true,
+    "runtimeSourceHashesFrozen": true,
+    "all10500FiniteWebgpu": true,
+    "identityLabelsAndBytesMatch": true,
+    "candidateAllViewsBaAtLeast0_80AndRealAtLeast0_90": true,
+    "candidateAiRecallNeverRegresses": true,
+    "candidateScoresNeverDecreaseBelowMinus1e_7": true,
+    "candidateGainMeets3ppClean8ppWebHard": true,
+    "candidateWarmMedianAndP95WithinGate": true,
+    "freshSmokeDecisionStable": true
+  },
+  "views": {
+    "clean": {
+      "baseline": {
+        "fakeRecall": 0.8502857142857143,
+        "realRecall": 0.9702857142857143,
+        "balancedAccuracy": 0.9102857142857144
+      },
+      "candidate": {
+        "fakeRecall": 0.9737142857142858,
+        "realRecall": 0.9634285714285714,
+        "balancedAccuracy": 0.9685714285714286
+      },
+      "balancedAccuracyGain": 0.058285714285714274,
+      "requiredGain": 0.03,
+      "cpuDecisionParityDiagnostic": 0.9982857142857143,
+      "pairedScore": {
+        "minimumDelta": 0.0,
+        "decreasesBelowMinus1e_7": 0,
+        "increasesAbove1e_7": 837,
+        "unchangedWithin1e_7": 913
+      },
+      "latencyMs": {
+        "first": 391,
+        "warmCount": 1749,
+        "warmMedian": 28.0,
+        "warmP95": 62.0,
+        "warmP99": 67.0,
+        "warmMax": 108.0,
+        "warmMean": 31.136649514008006
+      },
+      "rawSha256": {
+        "baseline": "adc98257e04d982b1ece8d6dd8514effe24878cf2100426a6ce494a0f8067c6b",
+        "candidate": "39aec36f33129898e0195b54edaed22accff3c47d5a71f368c6dfdbe052bbb8c"
+      }
+    },
+    "web": {
+      "baseline": {
+        "fakeRecall": 0.5222857142857142,
+        "realRecall": 0.9622857142857143,
+        "balancedAccuracy": 0.7422857142857142
+      },
+      "candidate": {
+        "fakeRecall": 0.8742857142857143,
+        "realRecall": 0.9508571428571428,
+        "balancedAccuracy": 0.9125714285714286
+      },
+      "balancedAccuracyGain": 0.17028571428571437,
+      "requiredGain": 0.08,
+      "cpuDecisionParityDiagnostic": 0.9948571428571429,
+      "pairedScore": {
+        "minimumDelta": 0.0,
+        "decreasesBelowMinus1e_7": 0,
+        "increasesAbove1e_7": 776,
+        "unchangedWithin1e_7": 974
+      },
+      "latencyMs": {
+        "first": 390,
+        "warmCount": 1749,
+        "warmMedian": 27.0,
+        "warmP95": 42.0,
+        "warmP99": 45.0,
+        "warmMax": 62.0,
+        "warmMean": 28.70268724985706
+      },
+      "rawSha256": {
+        "baseline": "5a301057a68a5b9b96e468468677947cf6b41f62891d2e269f253597c9fe22bd",
+        "candidate": "9a18f1a6cbe94ee0153a08763585374571d1cf37f14550fe86d5777b3a265fa9"
+      }
+    },
+    "hard": {
+      "baseline": {
+        "fakeRecall": 0.4857142857142857,
+        "realRecall": 0.9485714285714286,
+        "balancedAccuracy": 0.7171428571428572
+      },
+      "candidate": {
+        "fakeRecall": 0.856,
+        "realRecall": 0.9222857142857143,
+        "balancedAccuracy": 0.8891428571428571
+      },
+      "balancedAccuracyGain": 0.17199999999999993,
+      "requiredGain": 0.08,
+      "cpuDecisionParityDiagnostic": 0.9914285714285714,
+      "pairedScore": {
+        "minimumDelta": 0.0,
+        "decreasesBelowMinus1e_7": 0,
+        "increasesAbove1e_7": 777,
+        "unchangedWithin1e_7": 973
+      },
+      "latencyMs": {
+        "first": 390,
+        "warmCount": 1749,
+        "warmMedian": 27.0,
+        "warmP95": 34.0,
+        "warmP99": 38.0,
+        "warmMax": 59.0,
+        "warmMean": 27.883933676386505
+      },
+      "rawSha256": {
+        "baseline": "b40cf7437da3b66ebec4b9974ca9df4b865f783f96819bb1d6daca879c40fa70",
+        "candidate": "454e72c734bb2234e0b7b6a3d979ff77a6b5502a60b86fedac1eb75a4099e4a2"
+      }
+    }
+  },
+  "smoke": {
+    "rows": 2,
+    "decisionParityWithFullCleanRun": true,
+    "rawSha256": "d119fb99fd996f926f271697b5cad8510ec051a1c6129871268dec989737c2a2"
+  },
+  "interpretationBoundary": "This proves the frozen E8 deployment path on the source-disjoint Tiny-GenImage external role. It does not prove modern-generator or difficult real-photo coverage, and it is not the frozen 600 or Proofmark reserved-shard comparison."
+}

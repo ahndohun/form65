@@ -1,0 +1,173 @@
+{
+  "experiment": "E8-packaged-chrome",
+  "role": "runtime parity only; not accuracy selection",
+  "candidatePath": "/private/tmp/form65-e8-candidate-v2.onnx",
+  "candidateSha256": "36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1",
+  "extensionPath": "/private/tmp/form65-e8-chrome-extension",
+  "datasetPath": "/private/tmp/form65-e8-parity-dataset",
+  "fixtures": {
+    "total": 26,
+    "ai": 18,
+    "real": 8,
+    "duplicateRealEarthSourceExcluded": true,
+    "contactSheetsExcluded": true,
+    "manifest": [
+      {
+        "name": "ai-01.jpg",
+        "label": "ai",
+        "bytes": 98396,
+        "sha256": "40cfba20dba63d6c77fa6ea1ac80d4601a3146ee269d8b61d87d11cdd1c18266"
+      },
+      {
+        "name": "ai-02.jpg",
+        "label": "ai",
+        "bytes": 202684,
+        "sha256": "84865565d381cca75d69f1a4c19fa6da7fd3641820619e961e775f9577672774"
+      },
+      {
+        "name": "ai-03.jpg",
+        "label": "ai",
+        "bytes": 100149,
+        "sha256": "cb77c3dfa8e7d165a864451c5faea09a96e64694a56d1e85bdb8663d3004b5a3"
+      },
+      {
+        "name": "ai-04.jpg",
+        "label": "ai",
+        "bytes": 105279,
+        "sha256": "a8c5545566444a568568de5025425ee2d7e35ce39a5617bb8b900878642aec02"
+      },
+      {
+        "name": "ai-05.jpg",
+        "label": "ai",
+        "bytes": 40243,
+        "sha256": "a9fd8c1550726c0ec1a47adb94c88f605a1ee91629da49d6c78f947eee0b2f54"
+      },
+      {
+        "name": "ai-06.jpg",
+        "label": "ai",
+        "bytes": 205631,
+        "sha256": "9d77cae75e4f85e273c101e7cac9aecd0ccfe6c8fc7c9b8ff98fa6ee7c118c81"
+      },
+      {
+        "name": "ai-07.jpg",
+        "label": "ai",
+        "bytes": 193101,
+        "sha256": "cfd29b6ef137ceb8817f0377bdf28f5f59cc3c642073cfc4d2de1e2a8ab645af"
+      },
+      {
+        "name": "ai-08.jpg",
+        "label": "ai",
+        "bytes": 85783,
+        "sha256": "55b495071dfa1a9c839b41e9e8f9afaabfaf14f359823b4ed14eecbb09c0279c"
+      },
+      {
+        "name": "ai-09.jpg",
+        "label": "ai",
+        "bytes": 147942,
+        "sha256": "d8434f6122d5372a8bfdcd89a60b98694bd03ddb67418d96aef6e971e4292c0f"
+      },
+      {
+        "name": "ai-10.jpg",
+        "label": "ai",
+        "bytes": 121164,
+        "sha256": "ed48b5288fa4394246b22e99251f6d5324e7677b85ca8c983fc6f0d3524b1fc2"
+      },
+      {
+        "name": "ai-11.jpg",
+        "label": "ai",
+        "bytes": 142028,
+        "sha256": "6921e13cb7d752baf670212872167aa570bb4916b58bafa17848b858517ff95d"
+      },
+      {
+        "name": "ai-12.jpg",
+        "label": "ai",
+        "bytes": 126134,
+        "sha256": "7c40d9d33c9da8094a9d8aeea094b7fc51a48a5c266e2ec8a79d381ac62b64aa"
+      },
+      {
+        "name": "ai-13.jpg",
+        "label": "ai",
+        "bytes": 126347,
+        "sha256": "566c001e48fcc2f16a5d251e787ca9167e993f7ee9ee704c9481704db65d5957"
+      },
+      {
+        "name": "ai-14.jpg",
+        "label": "ai",
+        "bytes": 180911,
+        "sha256": "ed16370c500667f7bc69b133dd90e0e7203878b6ec0e0c008de9e6bff51e1055"
+      },
+      {
+        "name": "ai-15.jpg",
+        "label": "ai",
+        "bytes": 87621,
+        "sha256": "6a92c864c413e05aef6d2f76eafc00ee71723a18a663334875222be15eb55db1"
+      },
+      {
+        "name": "ai-16.jpg",
+        "label": "ai",
+        "bytes": 163330,
+        "sha256": "7f91a112c9561bc4fd6066b64ed04b7e337c3b58c22bd7a17dfdf5970ab127a5"
+      },
+      {
+        "name": "ai-17.jpg",
+        "label": "ai",
+        "bytes": 153037,
+        "sha256": "fd5482b8d348c1a281d20d09480d68cd1ca9707150491f12a27782ad5cd44d3f"
+      },
+      {
+        "name": "ai-18.jpg",
+        "label": "ai",
+        "bytes": 72894,
+        "sha256": "b0d4156da775c4f7dca5f596eb9ce59c4efc079206804b24620e03e51b6e76ef"
+      },
+      {
+        "name": "real-bears.jpg",
+        "label": "real",
+        "bytes": 641856,
+        "sha256": "2e4978c98cecd72085813feaa8be9578d69c96cb2f51db239c111479f0df380c"
+      },
+      {
+        "name": "real-earth-converted.jpg",
+        "label": "real",
+        "bytes": 380161,
+        "sha256": "08220f85eea5cdf8524c62f44ed7fe0b1b1e9e2377d51ad415f2a364c6a0a08b"
+      },
+      {
+        "name": "real-dog.jpg",
+        "label": "real",
+        "bytes": 138407,
+        "sha256": "9e3786fc85cdcf962b7a38a1a7859a31fb124b7fa5d5a0b52345935f127bf9f9"
+      },
+      {
+        "name": "real-river.jpg",
+        "label": "real",
+        "bytes": 196429,
+        "sha256": "129dd3748c466656f87bbf1677fbb9f2b830dc7c9b5648f5bbb6a79f050bdc01"
+      },
+      {
+        "name": "real-mountains.jpg",
+        "label": "real",
+        "bytes": 210316,
+        "sha256": "08272aedeed9b69e624c747db85432fe48126e17fd10ced79f0e5713fdda4c09"
+      },
+      {
+        "name": "real-pug.jpg",
+        "label": "real",
+        "bytes": 158447,
+        "sha256": "91ea1b1f28dccab695b8384dbc24cbf6a262faf2446bdccf4620c9e6e6f51c93"
+      },
+      {
+        "name": "real-waterfall.jpg",
+        "label": "real",
+        "bytes": 109962,
+        "sha256": "d1b791e924c8377547bf8d7ed621347f413fb8a39c23d1836b4c13a12c895059"
+      },
+      {
+        "name": "real-mountainlake.jpg",
+        "label": "real",
+        "bytes": 66981,
+        "sha256": "c5336ee73f11c032a9ba89c23e3b878a0c2eca854d9a5185d7c5009b5c5373e8"
+      }
+    ]
+  }
+}

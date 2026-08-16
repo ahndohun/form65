@@ -94,9 +94,9 @@ function imageUrl(image) {
 }
 
 function largeEnough(image) {
-  const width = image.naturalWidth || image.width;
-  const height = image.naturalHeight || image.height;
-  return width >= MINIMUM_SIZE && height >= MINIMUM_SIZE;
+  if (image.naturalWidth >= MINIMUM_SIZE && image.naturalHeight >= MINIMUM_SIZE) return true;
+  const rectangle = image.getBoundingClientRect();
+  return rectangle.width >= MINIMUM_SIZE && rectangle.height >= MINIMUM_SIZE;
 }
 
 function outsideAnalysisMargin(image) {

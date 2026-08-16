@@ -1,0 +1,61 @@
+{
+  "extensionId": "lejaediakjnpgdoifamddfnkmiiiengb",
+  "offlineBeforeInference": true,
+  "pageServerClosedBeforeInference": true,
+  "threshold": 0.65,
+  "results": [
+    {
+      "expected": "real",
+      "name": "real-bears.jpg",
+      "score": 0.009055538033182656,
+      "backend": "webgpu",
+      "filter": "none"
+    },
+    {
+      "expected": "real",
+      "name": "real-dog.jpg",
+      "score": 0.3822562868670554,
+      "backend": "webgpu",
+      "filter": "none"
+    },
+    {
+      "expected": "ai",
+      "name": "ai-01.jpg",
+      "score": 0.9447871713160008,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    },
+    {
+      "expected": "ai",
+      "name": "ai-02.jpg",
+      "score": 0.8430840928205812,
+      "backend": "webgpu",
+      "filter": "blur(18px) saturate(0.55)"
+    }
+  ],
+  "badges": [
+    {
+      "text": "AI 1%",
+      "flagged": false
+    },
+    {
+      "text": "AI 38%",
+      "flagged": false
+    },
+    {
+      "text": "AI 94%",
+      "flagged": true
+    },
+    {
+      "text": "AI 84%",
+      "flagged": true
+    }
+  ],
+  "reveal": {
+    "changed": 2,
+    "before": "blur(18px) saturate(0.55)",
+    "revealed": "none",
+    "restored": "blur(18px) saturate(0.55)"
+  },
+  "diagnostics": []
+}

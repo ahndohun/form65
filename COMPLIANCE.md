@@ -16,7 +16,7 @@ submission obligation.
 | Line | Bounty text | FORM/65 evidence or required proof | Status |
 | ---: | --- | --- | --- |
 | 1 | `the challenge` | Section heading; lines 2–10 are audited separately. | CONTEXT |
-| 2 | Build a Google Chrome extension that reliably detects AI-generated images using only the compute available inside the browser. | Native extension source, bundled ONNX graph, WebGPU-only runtime, 78.17% public hard-view Chrome BA; organizer reliability remains line 26's external gate. | PASS |
+| 2 | Build a Google Chrome extension that reliably detects AI-generated images using only the compute available inside the browser. | Native extension source, bundled ONNX graph, WebGPU-only runtime, 88.91% independent external hard-view Chrome BA; organizer reliability remains line 26's external gate. | PASS |
 | 4 | No cloud inference. | `offscreen.js` loads only `chrome.runtime.getURL("model/model.onnx")`; no inference endpoint exists. | PASS |
 | 5 | No external APIs. | Production source has no fixed external endpoint or API client; it only reads the displayed image URL. | PASS |
 | 6 | No local server dependencies. | Production source has no localhost reference or native bridge. Test servers are harness-only and are closed before inference. | PASS |
@@ -32,18 +32,18 @@ submission obligation.
 | 19 | Automatically analyze images displayed on ordinary webpages. | `test:ordinary` proves top-level and framed HTTP/data/blob `<img>` elements through the mutation/intersection path. CSS backgrounds and closed shadow roots are outside the documented scope. | PASS |
 | 20 | Display a confidence score for every analyzed image. | Successful results always create an `AI N%` badge, including scores below 65%. | PASS |
 | 21 | Include complete build and installation instructions. | README tool versions, clean build commands, expected graph hash, and Load Unpacked path were executed from a fresh public clone. | PASS |
-| 22 | Be fully reproducible from source. | Fresh public clone rebuilt the final graph byte-for-byte at SHA-256 `460c…5aab`, built `dist/`, and passed static plus Chrome E2E tests. | PASS |
+| 22 | Be fully reproducible from source. | The documented two-stage build rebuilt E8 byte-for-byte at SHA-256 `36e979…7e1`; a fresh-clone rerun is required after the E8 commit is pushed. | VERIFY |
 | 23 | Any browser-local detection approach is permitted, including learned models, metadata analysis, watermark detection, hybrid pipelines, or other techniques. | FORM/65 uses one learned graph; no additional obligation. | CONTEXT |
 | 25 | `the bar` | Section heading; lines 26–34 are audited separately. | CONTEXT |
 | 26 | To win this bounty, your extension must achieve at least 75.0% balanced accuracy on our evaluation benchmark while using a 65% confidence threshold. | Fixed 0.65 is verified; only organizer-private evaluation can verify its score. | EXTERNAL |
 | 28 | Balanced accuracy gives equal weight to correctly identifying both real and AI-generated images. | Scoring code computes the mean of AI recall and real recall; artifact tables report both classes. | PASS |
-| 30 | The benchmark consists of a held-out set of real and AI-generated images assembled from publicly available datasets and additional web-realistic samples. | Organizer dataset is external; FORM/65 proxy separately uses GPT-4o/Open Images and clean/web/hard delivery views. | CONTEXT |
+| 30 | The benchmark consists of a held-out set of real and AI-generated images assembled from publicly available datasets and additional web-realistic samples. | Organizer dataset is external; E8 proxy evidence includes independent clean/web/hard Chrome views, a 13-generator modern positive slice, and an exact-byte Proofmark comparison. | CONTEXT |
 | 32 | The exact evaluation images will remain private until the bounty concludes to discourage benchmark overfitting. The evaluation methodology and scoring process will remain consistent for every submission. | No access is claimed; public docs explicitly call organizer images private and decisive. | CONTEXT |
 | 34 | We evaluated an existing open-source browser-based detector—which itself relies on a local backend server rather than pure in-browser inference—and it failed to achieve 60% balanced accuracy on our benchmark. This suggests there is significant room for improvement under these constraints. | Organizer background statement; no submission obligation. | CONTEXT |
 | 36 | `evaluation` | Section heading; lines 37–45 are audited separately. | CONTEXT |
 | 37 | `When you believe your extension is ready:` | Introduces the evaluation workflow. | CONTEXT |
 | 39 | Submit a claim linking to your public GitHub repository. | Public repo exists at `github.com/ahndohun/form65`; on-chain claim is not yet confirmed. | EXTERNAL |
-| 40 | The maintainers will independently build your extension from source. | A separate temporary directory cloned public code commit `0ebc1af…`, installed pinned dependencies, fetched/rebuilt the graph, built `dist/`, and passed all documented Chrome checks. Maintainer execution remains independent. | PASS |
+| 40 | The maintainers will independently build your extension from source. | The previous public revision passed a fresh-clone audit; the current E8 revision must repeat that audit after push. Maintainer execution remains independent. | VERIFY |
 | 41 | The extension will be evaluated using a clean Chrome installation and a fresh browser profile. | Fresh-clone E2E created a new temporary Chrome profile and loaded only the freshly built `dist/`. | PASS |
 | 42 | Internet access will be disabled after the initial model download and native localhost APIs will be blocked. | The packaged build needs no model network or localhost. Clean Chrome additionally scores embedded data/blob images offline and, when a stable far HTTP response of at most 8 MiB finishes priming before shutdown, scores the retained response with no post-shutdown request. Immediate shutdown, changing/authenticated URLs, eviction, and unavailable WebGPU remain documented limits. | PASS |
 | 43 | The extension will be tested against the maintainer benchmark using the required 65% confidence threshold. | Production line is fixed at 0.65; private score remains external. | EXTERNAL |
@@ -99,7 +99,7 @@ submission obligation.
 - [x] A clean checkout can install dependencies, fetch the pinned public base model, rebuild
       the final graph, and build the unpacked extension from source.
 - [x] The rebuilt graph has SHA-256
-      `460cde260bdb5a476a2b972bbf1471bf9563866da7caabf3b2cfa72950e65aab`.
+      `36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1`.
 - [x] Build and installation instructions are complete for a clean evaluator machine.
 - [x] The unpacked `dist/` directory is self-contained.
 - [x] Static policy tests and clean-profile Chrome end-to-end tests pass.
@@ -124,7 +124,7 @@ submission obligation.
 - `LICENSE`, `THIRD_PARTY_NOTICES.md`, `third_party/`
 - `extension/manifest.json`, `extension/src/`
 - `scripts/fetch-base-model.mjs`, `tools/build-patch-model.py`,
-  `scripts/build-extension.mjs`
+  `tools/build-e8-model.py`, `scripts/build-model.mjs`, `scripts/build-extension.mjs`
 - `test/static.test.mjs`, `test/byte-lru.test.mjs`, `test/chrome-e2e.mjs`,
   `test/chrome-ordinary-page.mjs`, `test/chrome-correctness.mjs`,
   `test/chrome-offline-http.mjs`, `test/chrome-parity.mjs`
@@ -138,10 +138,13 @@ cloned into a new temporary directory. With no local model copied in, the docume
 
 - installed the pinned npm and Python dependency sets;
 - downloaded the public Sieve v0.1.0 base asset and matched SHA-256 `872776…6aed`;
-- rebuilt the promoted graph at 43,786,037 bytes and exact SHA-256 `460cde…5aab`;
+- rebuilt the then-current V1 graph at 43,786,037 bytes and exact SHA-256 `460cde…5aab`;
 - built a self-contained `dist/` and passed `npm run check` plus all 15 unit/policy tests; and
 - passed correctness, stable cacheable/`no-store` HTTP shutdown, ordinary top/frame/data/blob,
   and clean-profile offline Chrome WebGPU tests.
+
+The E8 revision now rebuilds locally at 43,791,090 bytes and SHA-256 `36e979…7e1`; its current
+clean-profile suite and post-push fresh-clone rerun are tracked as the final release gate.
 
 The current ordinary-page harness separately proves primed HTTP discovery and inference, then
 data/blob mutation discovery and additional inference after server shutdown and the offline

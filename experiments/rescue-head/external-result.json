@@ -1,0 +1,256 @@
+{
+  "experiment": "E8",
+  "role": "external",
+  "cacheSha256": "a118b76233f74f27171cff21a1110f50e2542d35f2087fa6b551659361d80831",
+  "headSha256": "0a51f4c634c2fb582b1202ae4c5667f5d154195a00779e84702361b16f34a2be",
+  "headModelSha256": "039dfae98ab6d4d79673925c8d7e189d87512abe7829115529867d11ba8bf8af",
+  "numpyHeadMaxLogitDelta": 2.384185791015625e-05,
+  "examples": 5250,
+  "views": {
+    "clean": {
+      "baseline": {
+        "aiRecall": 0.8457142857142858,
+        "realRecall": 0.9702857142857143,
+        "balancedAccuracy": 0.908,
+        "generatorRecall": {
+          "adm": {
+            "n": 125,
+            "recall": 0.68
+          },
+          "biggan": {
+            "n": 125,
+            "recall": 0.432
+          },
+          "glide": {
+            "n": 125,
+            "recall": 0.968
+          },
+          "midjourney": {
+            "n": 125,
+            "recall": 0.904
+          },
+          "sd15": {
+            "n": 125,
+            "recall": 0.992
+          },
+          "vqdm": {
+            "n": 125,
+            "recall": 0.96
+          },
+          "wukong": {
+            "n": 125,
+            "recall": 0.984
+          }
+        }
+      },
+      "candidate": {
+        "aiRecall": 0.9737142857142858,
+        "realRecall": 0.9645714285714285,
+        "balancedAccuracy": 0.9691428571428571,
+        "generatorRecall": {
+          "adm": {
+            "n": 125,
+            "recall": 0.92
+          },
+          "biggan": {
+            "n": 125,
+            "recall": 0.952
+          },
+          "glide": {
+            "n": 125,
+            "recall": 1.0
+          },
+          "midjourney": {
+            "n": 125,
+            "recall": 0.952
+          },
+          "sd15": {
+            "n": 125,
+            "recall": 1.0
+          },
+          "vqdm": {
+            "n": 125,
+            "recall": 1.0
+          },
+          "wukong": {
+            "n": 125,
+            "recall": 0.992
+          }
+        }
+      },
+      "balancedAccuracyDelta": 0.061142857142857054,
+      "pairedBootstrapDelta95": [
+        0.05028571428571427,
+        0.07257142857142856
+      ],
+      "promotedAi": 112,
+      "promotedReal": 5
+    },
+    "web": {
+      "baseline": {
+        "aiRecall": 0.5291428571428571,
+        "realRecall": 0.9611428571428572,
+        "balancedAccuracy": 0.7451428571428571,
+        "generatorRecall": {
+          "adm": {
+            "n": 125,
+            "recall": 0.152
+          },
+          "biggan": {
+            "n": 125,
+            "recall": 0.024
+          },
+          "glide": {
+            "n": 125,
+            "recall": 0.448
+          },
+          "midjourney": {
+            "n": 125,
+            "recall": 0.8
+          },
+          "sd15": {
+            "n": 125,
+            "recall": 0.984
+          },
+          "vqdm": {
+            "n": 125,
+            "recall": 0.352
+          },
+          "wukong": {
+            "n": 125,
+            "recall": 0.944
+          }
+        }
+      },
+      "candidate": {
+        "aiRecall": 0.8754285714285714,
+        "realRecall": 0.9485714285714286,
+        "balancedAccuracy": 0.912,
+        "generatorRecall": {
+          "adm": {
+            "n": 125,
+            "recall": 0.656
+          },
+          "biggan": {
+            "n": 125,
+            "recall": 0.896
+          },
+          "glide": {
+            "n": 125,
+            "recall": 0.928
+          },
+          "midjourney": {
+            "n": 125,
+            "recall": 0.84
+          },
+          "sd15": {
+            "n": 125,
+            "recall": 0.992
+          },
+          "vqdm": {
+            "n": 125,
+            "recall": 0.864
+          },
+          "wukong": {
+            "n": 125,
+            "recall": 0.952
+          }
+        }
+      },
+      "balancedAccuracyDelta": 0.16685714285714293,
+      "pairedBootstrapDelta95": [
+        0.1508571428571428,
+        0.18399999999999994
+      ],
+      "promotedAi": 303,
+      "promotedReal": 11
+    },
+    "hard": {
+      "baseline": {
+        "aiRecall": 0.496,
+        "realRecall": 0.9428571428571428,
+        "balancedAccuracy": 0.7194285714285714,
+        "generatorRecall": {
+          "adm": {
+            "n": 125,
+            "recall": 0.144
+          },
+          "biggan": {
+            "n": 125,
+            "recall": 0.016
+          },
+          "glide": {
+            "n": 125,
+            "recall": 0.392
+          },
+          "midjourney": {
+            "n": 125,
+            "recall": 0.736
+          },
+          "sd15": {
+            "n": 125,
+            "recall": 0.952
+          },
+          "vqdm": {
+            "n": 125,
+            "recall": 0.312
+          },
+          "wukong": {
+            "n": 125,
+            "recall": 0.92
+          }
+        }
+      },
+      "candidate": {
+        "aiRecall": 0.8571428571428571,
+        "realRecall": 0.9154285714285715,
+        "balancedAccuracy": 0.8862857142857143,
+        "generatorRecall": {
+          "adm": {
+            "n": 125,
+            "recall": 0.648
+          },
+          "biggan": {
+            "n": 125,
+            "recall": 0.936
+          },
+          "glide": {
+            "n": 125,
+            "recall": 0.864
+          },
+          "midjourney": {
+            "n": 125,
+            "recall": 0.784
+          },
+          "sd15": {
+            "n": 125,
+            "recall": 0.976
+          },
+          "vqdm": {
+            "n": 125,
+            "recall": 0.84
+          },
+          "wukong": {
+            "n": 125,
+            "recall": 0.952
+          }
+        }
+      },
+      "balancedAccuracyDelta": 0.16685714285714293,
+      "pairedBootstrapDelta95": [
+        0.1502857142857143,
+        0.1834285714285715
+      ],
+      "promotedAi": 316,
+      "promotedReal": 24
+    }
+  },
+  "gate": {
+    "allFinite": true,
+    "allViewsAtLeast0.80": true,
+    "realRecallAtLeast0.90": true,
+    "aiRecallNeverRegresses": true,
+    "generatorRecallNeverRegresses": true
+  },
+  "passed": true
+}

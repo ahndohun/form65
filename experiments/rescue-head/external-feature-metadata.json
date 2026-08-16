@@ -1,0 +1,18 @@
+{
+  "experiment": "E8",
+  "model": "/private/tmp/form65-e8-features.onnx",
+  "modelSha256": "8a18b117d5fc592cce4ac2069effa01f65234dd34d5aabc86b2425f172b111dd",
+  "manifestSha256": "d600bf46051e5c20cf8d58b37494dbe3456e15efc170e7c0ccf8dd83642aface",
+  "rows": 1750,
+  "examples": 5250,
+  "featureWidth": 1153,
+  "deliveries": [
+    "clean",
+    "web",
+    "hard"
+  ],
+  "allFinite": true,
+  "repeatExact": true,
+  "cacheSha256": "a118b76233f74f27171cff21a1110f50e2542d35f2087fa6b551659361d80831",
+  "seconds": 494.3971390724182
+}

@@ -1,0 +1,46 @@
+{
+  "extensionId": "lejaediakjnpgdoifamddfnkmiiiengb",
+  "offlineBeforeInference": true,
+  "images": 2,
+  "backend": [
+    "webgpu"
+  ],
+  "decisionMatches": 2,
+  "decisionParity": 1,
+  "minimumDecisionParity": 0,
+  "maximumBalancedAccuracyDrop": 1,
+  "scoreDelta": {
+    "median": 0.00016154863865873968,
+    "p95": 0.00016154863865873968,
+    "max": 0.00016154863865873968
+  },
+  "metrics": {
+    "fakeRecall": 1,
+    "realRecall": 1,
+    "balancedAccuracy": 1
+  },
+  "referenceMetrics": {
+    "fakeRecall": 1,
+    "realRecall": 1,
+    "balancedAccuracy": 1,
+    "balancedAccuracyDelta": 0
+  },
+  "rows": [
+    {
+      "file": "real/row-00000-generator-real.jpeg",
+      "label": 0,
+      "score": 0.004537311641330747,
+      "backend": "webgpu",
+      "source": "direct",
+      "ms": 389
+    },
+    {
+      "file": "ai/row-00001-generator-adm.png",
+      "label": 1,
+      "score": 0.9999864357108202,
+      "backend": "webgpu",
+      "source": "direct",
+      "ms": 47
+    }
+  ]
+}

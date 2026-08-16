@@ -1,0 +1,30 @@
+{
+  "result": {
+    "large": {
+      "natural": [
+        62,
+        80
+      ],
+      "displayed": [
+        310,
+        400
+      ],
+      "score": 0.9839007590817258,
+      "backend": "webgpu"
+    },
+    "icon": {
+      "natural": [
+        62,
+        80
+      ],
+      "displayed": [
+        31,
+        40
+      ],
+      "score": null,
+      "backend": null
+    },
+    "badges": 1
+  },
+  "diagnostics": []
+}

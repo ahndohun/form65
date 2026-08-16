@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import puppeteer from "puppeteer-core";
 
 const root = resolve(import.meta.dirname, "..");
-const extension = join(root, "dist");
+const extension = resolve(process.env.FORM65_EXTENSION_PATH || join(root, "dist"));
 const dataset = process.env.FORM65_QA_DATASET || null;
 const chrome =
   process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";

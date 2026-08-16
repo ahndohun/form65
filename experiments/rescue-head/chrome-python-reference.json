@@ -1,0 +1,175 @@
+{
+  "model": "/private/tmp/form65-e8-candidate-v2.onnx",
+  "dataset": "/private/tmp/form65-e8-parity-dataset",
+  "aiDirectory": "/private/tmp/form65-e8-parity-dataset/ai",
+  "realDirectory": "/private/tmp/form65-e8-parity-dataset/real",
+  "images": 26,
+  "threshold": 0.65,
+  "view": "official",
+  "delivery": "clean",
+  "logitBias": 0.0,
+  "metrics": {
+    "fakeRecall": 0.7777777777777778,
+    "realRecall": 0.625,
+    "balancedAccuracy": 0.7013888888888888,
+    "meanEndToEndMs": 93.77473134260912
+  },
+  "rows": [
+    {
+      "file": "real/real-bears.jpg",
+      "label": 0,
+      "score": 0.009499800420179644,
+      "decision": false
+    },
+    {
+      "file": "real/real-dog.jpg",
+      "label": 0,
+      "score": 0.37480259663824916,
+      "decision": false
+    },
+    {
+      "file": "real/real-earth-converted.jpg",
+      "label": 0,
+      "score": 0.8943780787432849,
+      "decision": true
+    },
+    {
+      "file": "real/real-mountainlake.jpg",
+      "label": 0,
+      "score": 0.7741107126677602,
+      "decision": true
+    },
+    {
+      "file": "real/real-mountains.jpg",
+      "label": 0,
+      "score": 0.2929467851505514,
+      "decision": false
+    },
+    {
+      "file": "real/real-pug.jpg",
+      "label": 0,
+      "score": 0.666234777819253,
+      "decision": true
+    },
+    {
+      "file": "real/real-river.jpg",
+      "label": 0,
+      "score": 0.017264866626399467,
+      "decision": false
+    },
+    {
+      "file": "real/real-waterfall.jpg",
+      "label": 0,
+      "score": 0.5957159412671514,
+      "decision": false
+    },
+    {
+      "file": "ai/ai-01.jpg",
+      "label": 1,
+      "score": 0.9577239622681625,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-02.jpg",
+      "label": 1,
+      "score": 0.8511333198103987,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-03.jpg",
+      "label": 1,
+      "score": 0.9984925743843258,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-04.jpg",
+      "label": 1,
+      "score": 0.9886918025752214,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-05.jpg",
+      "label": 1,
+      "score": 0.5849573780881533,
+      "decision": false
+    },
+    {
+      "file": "ai/ai-06.jpg",
+      "label": 1,
+      "score": 0.9942949205634442,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-07.jpg",
+      "label": 1,
+      "score": 0.6139371968772507,
+      "decision": false
+    },
+    {
+      "file": "ai/ai-08.jpg",
+      "label": 1,
+      "score": 0.9845422464870441,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-09.jpg",
+      "label": 1,
+      "score": 0.15653910654417866,
+      "decision": false
+    },
+    {
+      "file": "ai/ai-10.jpg",
+      "label": 1,
+      "score": 0.9581764642097778,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-11.jpg",
+      "label": 1,
+      "score": 0.45542246475154236,
+      "decision": false
+    },
+    {
+      "file": "ai/ai-12.jpg",
+      "label": 1,
+      "score": 0.9991740360194157,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-13.jpg",
+      "label": 1,
+      "score": 0.9953792824799366,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-14.jpg",
+      "label": 1,
+      "score": 0.7660263338844823,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-15.jpg",
+      "label": 1,
+      "score": 0.9986033270299338,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-16.jpg",
+      "label": 1,
+      "score": 0.999976225755784,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-17.jpg",
+      "label": 1,
+      "score": 0.9873100783432555,
+      "decision": true
+    },
+    {
+      "file": "ai/ai-18.jpg",
+      "label": 1,
+      "score": 0.9795264880029949,
+      "decision": true
+    }
+  ]
+}

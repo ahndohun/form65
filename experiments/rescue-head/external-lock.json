@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "experiment": "E8",
+  "frozenBeforeExternalDownload": true,
+  "dataset": "TheKernel01/Tiny-GenImage",
+  "revision": "6fe130484ab982d389a3b3094be38111757ecba3",
+  "externalShard": "data/validation-00001-of-00004.parquet",
+  "externalShardBytes": 441983256,
+  "externalShardSha256": "24d0169086b7398327383a4c2075d551fc663452602f73b3410483529a1d3bbb",
+  "displayThreshold": 0.65,
+  "selectedArchitecture": "linear",
+  "headSha256": "0a51f4c634c2fb582b1202ae4c5667f5d154195a00779e84702361b16f34a2be",
+  "candidateModelSha256": "36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1",
+  "headOnlyModelSha256": "039dfae98ab6d4d79673925c8d7e189d87512abe7829115529867d11ba8bf8af",
+  "featureModelSha256": "8a18b117d5fc592cce4ac2069effa01f65234dd34d5aabc86b2425f172b111dd",
+  "fitCodeSha256": "5cd7a20f1a1d97a80d0ca7d48e590b20cefd00981036b2f706039b5826048675",
+  "extractCodeSha256": "b76559067b6974a910bdb3c31d21454547d5165d0e6a2fee9121851e86d87281",
+  "auditCodeSha256": "91dbbeb6f47e02d6722b427962311f72f540cdeacf61eed2160bf4b179c93d32",
+  "acceptance": {
+    "balancedAccuracyEveryDelivery": 0.8,
+    "realRecallEveryDelivery": 0.9,
+    "aggregateAiRecallRegressionAllowed": 0,
+    "perGeneratorAiRecallRegressionAllowed": 0
+  },
+  "rule": "No architecture, feature, fit, weight, cutoff, score mapping, or acceptance gate may change after this lock is written."
+}

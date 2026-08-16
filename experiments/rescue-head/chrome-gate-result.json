@@ -1,0 +1,77 @@
+{
+  "experiment": "E8-packaged-Chrome",
+  "chromeVersion": "151.0.7922.138",
+  "candidateSha256": "36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1",
+  "threshold": 0.65,
+  "result": "fail",
+  "gates": {
+    "candidateShaFrozen": true,
+    "all26FiniteWebgpu": true,
+    "decisionParity26Of26": false,
+    "balancedAccuracyDropAtMost0_5pp": true,
+    "scoreDeltaP95AtMost0_05": true,
+    "scoreDeltaMaxAtMost0_10": false,
+    "warmMedianAtMost80ms": true,
+    "warmP95AtMost100ms": true,
+    "offlineE2E": true,
+    "ordinaryPage": true
+  },
+  "parity": {
+    "rows": 26,
+    "decisionMatches": 25,
+    "decisionParity": 0.9615384615384616,
+    "scoreDelta": {
+      "median": 0.004429456208154603,
+      "p95": 0.04624366919058365,
+      "max": 0.10539897902595874
+    },
+    "mismatches": [
+      {
+        "file": "ai/ai-05.jpg",
+        "label": 1,
+        "pythonScore": 0.5849573780881533,
+        "chromeScore": 0.690356357114112,
+        "absoluteDelta": 0.10539897902595874,
+        "pythonDecision": false,
+        "chromeDecision": true,
+        "decisionMatch": false,
+        "ms": 52
+      }
+    ]
+  },
+  "latencyMs": {
+    "first": 441,
+    "warmCount": 25,
+    "warmMedian": 57.0,
+    "warmP95": 78.0,
+    "warmP99": 144.0,
+    "warmMax": 144.0,
+    "warmMean": 62.36
+  },
+  "metrics": {
+    "fakeRecall": 0.8333333333333334,
+    "realRecall": 0.625,
+    "balancedAccuracy": 0.7291666666666667
+  },
+  "referenceMetrics": {
+    "fakeRecall": 0.7777777777777778,
+    "realRecall": 0.625,
+    "balancedAccuracy": 0.7013888888888888,
+    "balancedAccuracyDelta": 0.0277777777777779
+  },
+  "diagnosticPriorBaselineWebgpuPair": {
+    "sourceReport": "experiments/wasm-fallback/soak-result.json",
+    "note": "Diagnostic only: prior baseline WebGPU report on the same 26 assets, not a new accuracy-selection gate.",
+    "allCandidateScoresNonDecreasing": true,
+    "exactlyUnchanged": 20,
+    "increased": 6,
+    "decisionChanges": 0,
+    "pythonChromeMismatchWasBaselineUnchanged": true
+  },
+  "artifacts": {
+    "pythonReference": "chrome-python-reference.json",
+    "chromeParity": "chrome-webgpu-parity.json",
+    "offlineE2E": "chrome-candidate-e2e.json",
+    "ordinaryPage": "chrome-candidate-ordinary.json"
+  }
+}

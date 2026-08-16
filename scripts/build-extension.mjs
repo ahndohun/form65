@@ -8,7 +8,7 @@ const output = join(root, "dist");
 const modelSource = resolve(
   process.env.FORM65_MODEL_PATH || join(root, "models", "form65-promotion.fp16.onnx"),
 );
-const expectedModelSha = "460cde260bdb5a476a2b972bbf1471bf9563866da7caabf3b2cfa72950e65aab";
+const expectedModelSha = "36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1";
 // The WebGPU EP uses ORT's WASM runtime for graph orchestration and CPU-only
 // kernels.  This is not a second inference provider or a fallback path.
 const runtimeFiles = [

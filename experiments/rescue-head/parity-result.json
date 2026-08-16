@@ -1,0 +1,824 @@
+{
+  "experiment": "E8",
+  "rows": 81,
+  "maxLogitDelta": 0.0,
+  "numpyMaxLogitDelta": 1.239776611328125e-05,
+  "decisionParity": 1.0,
+  "gate": {
+    "headOnlyMaxLogitDeltaAtMost1e-7": true,
+    "decisionParity100Percent": true
+  },
+  "passed": true,
+  "details": [
+    {
+      "file": "ai-01.jpg",
+      "delivery": "clean",
+      "formulaLogit": 3.1203391551971436,
+      "headOnlyLogit": 3.1203391551971436,
+      "embeddedLogit": 3.1203391551971436,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-02.jpg",
+      "delivery": "clean",
+      "formulaLogit": 1.7435176372528076,
+      "headOnlyLogit": 1.7435176372528076,
+      "embeddedLogit": 1.7435176372528076,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-03.jpg",
+      "delivery": "clean",
+      "formulaLogit": 6.495843410491943,
+      "headOnlyLogit": 6.495843410491943,
+      "embeddedLogit": 6.495843410491943,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-04.jpg",
+      "delivery": "clean",
+      "formulaLogit": 4.470858573913574,
+      "headOnlyLogit": 4.470854759216309,
+      "embeddedLogit": 4.470854759216309,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 3.814697265625e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-05.jpg",
+      "delivery": "clean",
+      "formulaLogit": 0.3431577682495117,
+      "headOnlyLogit": 0.3431577682495117,
+      "embeddedLogit": 0.3431577682495117,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-06.jpg",
+      "delivery": "clean",
+      "formulaLogit": 5.160682678222656,
+      "headOnlyLogit": 5.160676956176758,
+      "embeddedLogit": 5.160676956176758,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 5.7220458984375e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-07.jpg",
+      "delivery": "clean",
+      "formulaLogit": 0.4638925790786743,
+      "headOnlyLogit": 0.4638925790786743,
+      "embeddedLogit": 0.4638925790786743,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-08.jpg",
+      "delivery": "clean",
+      "formulaLogit": 4.15406608581543,
+      "headOnlyLogit": 4.15406608581543,
+      "embeddedLogit": 4.15406608581543,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-09.jpg",
+      "delivery": "clean",
+      "formulaLogit": -1.6842076778411865,
+      "headOnlyLogit": -1.6842076778411865,
+      "embeddedLogit": -1.6842076778411865,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-10.jpg",
+      "delivery": "clean",
+      "formulaLogit": 3.131572723388672,
+      "headOnlyLogit": 3.131572723388672,
+      "embeddedLogit": 3.131572723388672,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-11.jpg",
+      "delivery": "clean",
+      "formulaLogit": -0.17878484725952148,
+      "headOnlyLogit": -0.17878484725952148,
+      "embeddedLogit": -0.17878484725952148,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-12.jpg",
+      "delivery": "clean",
+      "formulaLogit": 7.0981292724609375,
+      "headOnlyLogit": 7.098133087158203,
+      "embeddedLogit": 7.098133087158203,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 3.814697265625e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-13.jpg",
+      "delivery": "clean",
+      "formulaLogit": 5.3725738525390625,
+      "headOnlyLogit": 5.3725738525390625,
+      "embeddedLogit": 5.3725738525390625,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-14.jpg",
+      "delivery": "clean",
+      "formulaLogit": 1.1860079765319824,
+      "headOnlyLogit": 1.1860079765319824,
+      "embeddedLogit": 1.1860079765319824,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-15.jpg",
+      "delivery": "clean",
+      "formulaLogit": 6.572264671325684,
+      "headOnlyLogit": 6.572264671325684,
+      "embeddedLogit": 6.572264671325684,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-16.jpg",
+      "delivery": "clean",
+      "formulaLogit": 10.646885871887207,
+      "headOnlyLogit": 10.646883964538574,
+      "embeddedLogit": 10.646883964538574,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 1.9073486328125e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-17.jpg",
+      "delivery": "clean",
+      "formulaLogit": 4.354176044464111,
+      "headOnlyLogit": 4.354176044464111,
+      "embeddedLogit": 4.354176044464111,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-18.jpg",
+      "delivery": "clean",
+      "formulaLogit": 3.8679373264312744,
+      "headOnlyLogit": 3.8679373264312744,
+      "embeddedLogit": 3.8679373264312744,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-bears.jpg",
+      "delivery": "clean",
+      "formulaLogit": -4.646939277648926,
+      "headOnlyLogit": -4.646939277648926,
+      "embeddedLogit": -4.646939277648926,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-dog.jpg",
+      "delivery": "clean",
+      "formulaLogit": -0.5116679668426514,
+      "headOnlyLogit": -0.5116679668426514,
+      "embeddedLogit": -0.5116679668426514,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-earth-converted.jpg",
+      "delivery": "clean",
+      "formulaLogit": 2.1362626552581787,
+      "headOnlyLogit": 2.1362626552581787,
+      "embeddedLogit": 2.1362626552581787,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-earth.jpg",
+      "delivery": "clean",
+      "formulaLogit": 3.6640970706939697,
+      "headOnlyLogit": 3.6640970706939697,
+      "embeddedLogit": 3.6640970706939697,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-mountainlake.jpg",
+      "delivery": "clean",
+      "formulaLogit": 1.2296442985534668,
+      "headOnlyLogit": 1.2296442985534668,
+      "embeddedLogit": 1.2296442985534668,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-mountains.jpg",
+      "delivery": "clean",
+      "formulaLogit": -0.8794431686401367,
+      "headOnlyLogit": -0.8794393539428711,
+      "embeddedLogit": -0.8794393539428711,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 3.814697265625e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-pug.jpg",
+      "delivery": "clean",
+      "formulaLogit": 0.6911892890930176,
+      "headOnlyLogit": 0.6911892890930176,
+      "embeddedLogit": 0.6911892890930176,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-river.jpg",
+      "delivery": "clean",
+      "formulaLogit": -4.040129661560059,
+      "headOnlyLogit": -4.040117263793945,
+      "embeddedLogit": -4.040117263793945,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 1.239776611328125e-05,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-waterfall.jpg",
+      "delivery": "clean",
+      "formulaLogit": 0.3867671489715576,
+      "headOnlyLogit": 0.3867671489715576,
+      "embeddedLogit": 0.3867671489715576,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-01.jpg",
+      "delivery": "web",
+      "formulaLogit": 3.01361346244812,
+      "headOnlyLogit": 3.01361346244812,
+      "embeddedLogit": 3.01361346244812,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-02.jpg",
+      "delivery": "web",
+      "formulaLogit": 4.155239105224609,
+      "headOnlyLogit": 4.155239105224609,
+      "embeddedLogit": 4.155239105224609,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-03.jpg",
+      "delivery": "web",
+      "formulaLogit": 7.412872791290283,
+      "headOnlyLogit": 7.412872791290283,
+      "embeddedLogit": 7.412872791290283,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-04.jpg",
+      "delivery": "web",
+      "formulaLogit": 2.892390251159668,
+      "headOnlyLogit": 2.892390251159668,
+      "embeddedLogit": 2.892390251159668,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-05.jpg",
+      "delivery": "web",
+      "formulaLogit": -0.7969813346862793,
+      "headOnlyLogit": -0.7969813346862793,
+      "embeddedLogit": -0.7969813346862793,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-06.jpg",
+      "delivery": "web",
+      "formulaLogit": 4.836634635925293,
+      "headOnlyLogit": 4.83663272857666,
+      "embeddedLogit": 4.83663272857666,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 1.9073486328125e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-07.jpg",
+      "delivery": "web",
+      "formulaLogit": -0.2611527442932129,
+      "headOnlyLogit": -0.2611527442932129,
+      "embeddedLogit": -0.2611527442932129,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-08.jpg",
+      "delivery": "web",
+      "formulaLogit": 4.094241142272949,
+      "headOnlyLogit": 4.094242095947266,
+      "embeddedLogit": 4.094242095947266,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 9.5367431640625e-07,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-09.jpg",
+      "delivery": "web",
+      "formulaLogit": -0.9183739423751831,
+      "headOnlyLogit": -0.9183739423751831,
+      "embeddedLogit": -0.9183739423751831,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-10.jpg",
+      "delivery": "web",
+      "formulaLogit": 2.736811399459839,
+      "headOnlyLogit": 2.736811399459839,
+      "embeddedLogit": 2.736811399459839,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-11.jpg",
+      "delivery": "web",
+      "formulaLogit": -0.3752174377441406,
+      "headOnlyLogit": -0.3752174377441406,
+      "embeddedLogit": -0.3752174377441406,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-12.jpg",
+      "delivery": "web",
+      "formulaLogit": 5.122937202453613,
+      "headOnlyLogit": 5.122937202453613,
+      "embeddedLogit": 5.122937202453613,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-13.jpg",
+      "delivery": "web",
+      "formulaLogit": 4.872673988342285,
+      "headOnlyLogit": 4.872673988342285,
+      "embeddedLogit": 4.872673988342285,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-14.jpg",
+      "delivery": "web",
+      "formulaLogit": 2.2852373123168945,
+      "headOnlyLogit": 2.2852373123168945,
+      "embeddedLogit": 2.2852373123168945,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-15.jpg",
+      "delivery": "web",
+      "formulaLogit": 5.647002220153809,
+      "headOnlyLogit": 5.647002220153809,
+      "embeddedLogit": 5.647002220153809,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-16.jpg",
+      "delivery": "web",
+      "formulaLogit": 4.59211540222168,
+      "headOnlyLogit": 4.59211540222168,
+      "embeddedLogit": 4.59211540222168,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-17.jpg",
+      "delivery": "web",
+      "formulaLogit": 3.1038084030151367,
+      "headOnlyLogit": 3.1038084030151367,
+      "embeddedLogit": 3.1038084030151367,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-18.jpg",
+      "delivery": "web",
+      "formulaLogit": 4.691740989685059,
+      "headOnlyLogit": 4.691740989685059,
+      "embeddedLogit": 4.691740989685059,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-bears.jpg",
+      "delivery": "web",
+      "formulaLogit": -2.377249002456665,
+      "headOnlyLogit": -2.377249002456665,
+      "embeddedLogit": -2.377249002456665,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-dog.jpg",
+      "delivery": "web",
+      "formulaLogit": -0.2293534278869629,
+      "headOnlyLogit": -0.2293534278869629,
+      "embeddedLogit": -0.2293534278869629,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-earth-converted.jpg",
+      "delivery": "web",
+      "formulaLogit": 2.992154121398926,
+      "headOnlyLogit": 2.992154121398926,
+      "embeddedLogit": 2.992154121398926,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-earth.jpg",
+      "delivery": "web",
+      "formulaLogit": 2.6001839637756348,
+      "headOnlyLogit": 2.6001839637756348,
+      "embeddedLogit": 2.6001839637756348,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-mountainlake.jpg",
+      "delivery": "web",
+      "formulaLogit": 0.6477839946746826,
+      "headOnlyLogit": 0.6477839946746826,
+      "embeddedLogit": 0.6477839946746826,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-mountains.jpg",
+      "delivery": "web",
+      "formulaLogit": 0.10261821746826172,
+      "headOnlyLogit": 0.1026144027709961,
+      "embeddedLogit": 0.1026144027709961,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 3.814697265625e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-pug.jpg",
+      "delivery": "web",
+      "formulaLogit": 1.2363040447235107,
+      "headOnlyLogit": 1.2363040447235107,
+      "embeddedLogit": 1.2363040447235107,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-river.jpg",
+      "delivery": "web",
+      "formulaLogit": -2.29270076751709,
+      "headOnlyLogit": -2.2927017211914062,
+      "embeddedLogit": -2.2927017211914062,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 9.5367431640625e-07,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-waterfall.jpg",
+      "delivery": "web",
+      "formulaLogit": -0.03130531311035156,
+      "headOnlyLogit": -0.03130531311035156,
+      "embeddedLogit": -0.03130531311035156,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-01.jpg",
+      "delivery": "hard",
+      "formulaLogit": 2.868267059326172,
+      "headOnlyLogit": 2.868267059326172,
+      "embeddedLogit": 2.868267059326172,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-02.jpg",
+      "delivery": "hard",
+      "formulaLogit": 2.231468677520752,
+      "headOnlyLogit": 2.231468677520752,
+      "embeddedLogit": 2.231468677520752,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-03.jpg",
+      "delivery": "hard",
+      "formulaLogit": 7.005763530731201,
+      "headOnlyLogit": 7.005763530731201,
+      "embeddedLogit": 7.005763530731201,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-04.jpg",
+      "delivery": "hard",
+      "formulaLogit": 3.0390686988830566,
+      "headOnlyLogit": 3.0390686988830566,
+      "embeddedLogit": 3.0390686988830566,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-05.jpg",
+      "delivery": "hard",
+      "formulaLogit": -2.5749194622039795,
+      "headOnlyLogit": -2.5749194622039795,
+      "embeddedLogit": -2.5749194622039795,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-06.jpg",
+      "delivery": "hard",
+      "formulaLogit": 6.765240669250488,
+      "headOnlyLogit": 6.765239715576172,
+      "embeddedLogit": 6.765239715576172,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 9.5367431640625e-07,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-07.jpg",
+      "delivery": "hard",
+      "formulaLogit": 2.1851091384887695,
+      "headOnlyLogit": 2.1851091384887695,
+      "embeddedLogit": 2.1851091384887695,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-08.jpg",
+      "delivery": "hard",
+      "formulaLogit": 3.1554670333862305,
+      "headOnlyLogit": 3.155466079711914,
+      "embeddedLogit": 3.155466079711914,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 9.5367431640625e-07,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-09.jpg",
+      "delivery": "hard",
+      "formulaLogit": 2.1379165649414062,
+      "headOnlyLogit": 2.1379165649414062,
+      "embeddedLogit": 2.1379165649414062,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-10.jpg",
+      "delivery": "hard",
+      "formulaLogit": 3.5820271968841553,
+      "headOnlyLogit": 3.5820271968841553,
+      "embeddedLogit": 3.5820271968841553,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-11.jpg",
+      "delivery": "hard",
+      "formulaLogit": 0.32254457473754883,
+      "headOnlyLogit": 0.32254457473754883,
+      "embeddedLogit": 0.32254457473754883,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-12.jpg",
+      "delivery": "hard",
+      "formulaLogit": 5.149731636047363,
+      "headOnlyLogit": 5.149731636047363,
+      "embeddedLogit": 5.149731636047363,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-13.jpg",
+      "delivery": "hard",
+      "formulaLogit": 3.817676305770874,
+      "headOnlyLogit": 3.817676305770874,
+      "embeddedLogit": 3.817676305770874,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-14.jpg",
+      "delivery": "hard",
+      "formulaLogit": 2.9246933460235596,
+      "headOnlyLogit": 2.9246933460235596,
+      "embeddedLogit": 2.9246933460235596,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-15.jpg",
+      "delivery": "hard",
+      "formulaLogit": 6.113438606262207,
+      "headOnlyLogit": 6.113438606262207,
+      "embeddedLogit": 6.113438606262207,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-16.jpg",
+      "delivery": "hard",
+      "formulaLogit": 2.4803454875946045,
+      "headOnlyLogit": 2.4803454875946045,
+      "embeddedLogit": 2.4803454875946045,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-17.jpg",
+      "delivery": "hard",
+      "formulaLogit": 4.883434295654297,
+      "headOnlyLogit": 4.883434295654297,
+      "embeddedLogit": 4.883434295654297,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "ai-18.jpg",
+      "delivery": "hard",
+      "formulaLogit": 3.9611425399780273,
+      "headOnlyLogit": 3.961134910583496,
+      "embeddedLogit": 3.961134910583496,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 7.62939453125e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-bears.jpg",
+      "delivery": "hard",
+      "formulaLogit": 4.176218032836914,
+      "headOnlyLogit": 4.176214218139648,
+      "embeddedLogit": 4.176214218139648,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 3.814697265625e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-dog.jpg",
+      "delivery": "hard",
+      "formulaLogit": 0.36282777786254883,
+      "headOnlyLogit": 0.36282777786254883,
+      "embeddedLogit": 0.36282777786254883,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-earth-converted.jpg",
+      "delivery": "hard",
+      "formulaLogit": 4.11170768737793,
+      "headOnlyLogit": 4.11170768737793,
+      "embeddedLogit": 4.11170768737793,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-earth.jpg",
+      "delivery": "hard",
+      "formulaLogit": 4.064374923706055,
+      "headOnlyLogit": 4.064374923706055,
+      "embeddedLogit": 4.064374923706055,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-mountainlake.jpg",
+      "delivery": "hard",
+      "formulaLogit": 1.1253414154052734,
+      "headOnlyLogit": 1.1253414154052734,
+      "embeddedLogit": 1.1253414154052734,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-mountains.jpg",
+      "delivery": "hard",
+      "formulaLogit": 0.30510997772216797,
+      "headOnlyLogit": 0.30510711669921875,
+      "embeddedLogit": 0.30510711669921875,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 2.86102294921875e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-pug.jpg",
+      "delivery": "hard",
+      "formulaLogit": 0.5295536518096924,
+      "headOnlyLogit": 0.5295536518096924,
+      "embeddedLogit": 0.5295536518096924,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-river.jpg",
+      "delivery": "hard",
+      "formulaLogit": 0.3421926498413086,
+      "headOnlyLogit": 0.34218788146972656,
+      "embeddedLogit": 0.34218788146972656,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 4.76837158203125e-06,
+      "decisionMatch": true
+    },
+    {
+      "file": "real-waterfall.jpg",
+      "delivery": "hard",
+      "formulaLogit": -0.26183021068573,
+      "headOnlyLogit": -0.26183021068573,
+      "embeddedLogit": -0.26183021068573,
+      "absoluteDelta": 0.0,
+      "numpyAbsoluteDelta": 0.0,
+      "decisionMatch": true
+    }
+  ]
+}

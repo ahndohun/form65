@@ -1,0 +1,520 @@
+{
+  "experiment": "E8",
+  "cache": "/private/tmp/form65-e8-dev-features.npz",
+  "cacheSha256": "6c87360f30b585c864f335bbb24c2c6d36809d99b36c0e922610194a7a0ee671",
+  "examples": 3000,
+  "uniqueRows": 1000,
+  "foldCounts": {
+    "0": 203,
+    "1": 200,
+    "2": 200,
+    "3": 200,
+    "4": 197
+  },
+  "architectures": {
+    "linear": {
+      "architecture": "linear",
+      "foldCutoffs": [
+        0.9726323784400588,
+        0.9800576008534595,
+        0.9776393557102414,
+        0.9731197805661665,
+        0.9852723455002461
+      ],
+      "baseline": {
+        "clean": {
+          "aiRecall": 0.808,
+          "realRecall": 0.968,
+          "balancedAccuracy": 0.888,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.48484848484848486
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.4492753623188406
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.971830985915493
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.9459459459459459
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9859154929577465
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.8648648648648649
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.9066666666666666
+            }
+          }
+        },
+        "web": {
+          "aiRecall": 0.48,
+          "realRecall": 0.972,
+          "balancedAccuracy": 0.726,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.07575757575757576
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.0
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.4084507042253521
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.8648648648648649
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9154929577464789
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.20270270270270271
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.8266666666666667
+            }
+          }
+        },
+        "hard": {
+          "aiRecall": 0.458,
+          "realRecall": 0.97,
+          "balancedAccuracy": 0.714,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.045454545454545456
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.014492753623188406
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.36619718309859156
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.7162162162162162
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9014084507042254
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.25675675675675674
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.84
+            }
+          }
+        }
+      },
+      "candidate": {
+        "clean": {
+          "aiRecall": 0.966,
+          "realRecall": 0.964,
+          "balancedAccuracy": 0.965,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.8787878787878788
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 1.0
+            },
+            "glide": {
+              "n": 71,
+              "recall": 1.0
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.972972972972973
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 1.0
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.972972972972973
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.9333333333333333
+            }
+          }
+        },
+        "web": {
+          "aiRecall": 0.846,
+          "realRecall": 0.954,
+          "balancedAccuracy": 0.8999999999999999,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.5454545454545454
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.9565217391304348
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.9014084507042254
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.8783783783783784
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9436619718309859
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.7702702702702703
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.9066666666666666
+            }
+          }
+        },
+        "hard": {
+          "aiRecall": 0.826,
+          "realRecall": 0.948,
+          "balancedAccuracy": 0.887,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.5757575757575758
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.9420289855072463
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.9154929577464789
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.7702702702702703
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9014084507042254
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.7702702702702703
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.8933333333333333
+            }
+          }
+        }
+      },
+      "balancedAccuracyDelta": {
+        "clean": 0.07699999999999996,
+        "web": 0.17399999999999993,
+        "hard": 0.17300000000000004
+      },
+      "pairedBootstrapDelta95": {
+        "clean": [
+          0.06099999999999994,
+          0.09399999999999997
+        ],
+        "web": [
+          0.15200000000000002,
+          0.19699999999999995
+        ],
+        "hard": [
+          0.15197499999999992,
+          0.19599999999999995
+        ]
+      },
+      "worstBalancedAccuracy": 0.887
+    },
+    "mlp16": {
+      "architecture": "mlp16",
+      "foldCutoffs": [
+        0.9948401485450269,
+        0.9970604961867966,
+        0.9975052388159649,
+        0.9972354661464564,
+        0.9977537990178181
+      ],
+      "baseline": {
+        "clean": {
+          "aiRecall": 0.808,
+          "realRecall": 0.968,
+          "balancedAccuracy": 0.888,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.48484848484848486
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.4492753623188406
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.971830985915493
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.9459459459459459
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9859154929577465
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.8648648648648649
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.9066666666666666
+            }
+          }
+        },
+        "web": {
+          "aiRecall": 0.48,
+          "realRecall": 0.972,
+          "balancedAccuracy": 0.726,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.07575757575757576
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.0
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.4084507042253521
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.8648648648648649
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9154929577464789
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.20270270270270271
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.8266666666666667
+            }
+          }
+        },
+        "hard": {
+          "aiRecall": 0.458,
+          "realRecall": 0.97,
+          "balancedAccuracy": 0.714,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.045454545454545456
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.014492753623188406
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.36619718309859156
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.7162162162162162
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9014084507042254
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.25675675675675674
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.84
+            }
+          }
+        }
+      },
+      "candidate": {
+        "clean": {
+          "aiRecall": 0.962,
+          "realRecall": 0.966,
+          "balancedAccuracy": 0.964,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.8787878787878788
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 1.0
+            },
+            "glide": {
+              "n": 71,
+              "recall": 1.0
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.9594594594594594
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 1.0
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.972972972972973
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.92
+            }
+          }
+        },
+        "web": {
+          "aiRecall": 0.834,
+          "realRecall": 0.964,
+          "balancedAccuracy": 0.899,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.5
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.9565217391304348
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.8873239436619719
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.8783783783783784
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9577464788732394
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.7432432432432432
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.8933333333333333
+            }
+          }
+        },
+        "hard": {
+          "aiRecall": 0.824,
+          "realRecall": 0.942,
+          "balancedAccuracy": 0.883,
+          "generatorRecall": {
+            "adm": {
+              "n": 66,
+              "recall": 0.5151515151515151
+            },
+            "biggan": {
+              "n": 69,
+              "recall": 0.9420289855072463
+            },
+            "glide": {
+              "n": 71,
+              "recall": 0.9295774647887324
+            },
+            "midjourney": {
+              "n": 74,
+              "recall": 0.7837837837837838
+            },
+            "sd15": {
+              "n": 71,
+              "recall": 0.9295774647887324
+            },
+            "vqdm": {
+              "n": 74,
+              "recall": 0.7432432432432432
+            },
+            "wukong": {
+              "n": 75,
+              "recall": 0.9066666666666666
+            }
+          }
+        }
+      },
+      "balancedAccuracyDelta": {
+        "clean": 0.07599999999999996,
+        "web": 0.17300000000000004,
+        "hard": 0.16900000000000004
+      },
+      "pairedBootstrapDelta95": {
+        "clean": [
+          0.06000000000000005,
+          0.09299999999999997
+        ],
+        "web": [
+          0.1519999999999999,
+          0.19499999999999995
+        ],
+        "hard": [
+          0.14700000000000002,
+          0.19199999999999995
+        ]
+      },
+      "worstBalancedAccuracy": 0.883
+    }
+  },
+  "selection": {
+    "selected": "linear",
+    "mlpWorstGainOverLinear": -0.0040000000000000036,
+    "mlpNoMaterialViewLoss": false
+  },
+  "gate": {
+    "allViewsAtLeast0.75": true,
+    "worstViewGainAtLeast0.03": true,
+    "realRecallAtLeast0.90": true,
+    "realRecallLossAtMost0.03": true,
+    "aiRecallNeverRegresses": true,
+    "generatorRecallNeverRegresses": true,
+    "webHardBootstrapLowerAboveZero": true
+  },
+  "passed": true,
+  "finalCutoff": 0.9769309385597708
+}

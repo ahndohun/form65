@@ -1,0 +1,817 @@
+{
+  "experiment": "FORM65-X-AIGD-modern-generator-audit",
+  "gateChecks": {
+    "baseline_clean_complete": true,
+    "baseline_hard_complete": true,
+    "baseline_web_complete": true,
+    "candidate_clean_complete": true,
+    "candidate_clean_latency": true,
+    "candidate_clean_macro": true,
+    "candidate_clean_promotion": true,
+    "candidate_clean_to_hard_loss": true,
+    "candidate_clean_worst": true,
+    "candidate_hard_complete": true,
+    "candidate_hard_latency": true,
+    "candidate_hard_macro": true,
+    "candidate_hard_promotion": true,
+    "candidate_hard_worst": true,
+    "candidate_web_complete": true,
+    "candidate_web_latency": true,
+    "candidate_web_macro": true,
+    "candidate_web_promotion": true,
+    "candidate_web_worst": true
+  },
+  "passed": true,
+  "preregisteredGates": {
+    "generatorMacroAiRecall": {
+      "clean": 0.9,
+      "hard": 0.75,
+      "web": 0.8
+    },
+    "maximumCleanToHardMacroLoss": 0.2,
+    "maximumDecisionRegressions": 0,
+    "maximumWarmMedianMs": 80,
+    "maximumWarmP95Ms": 100,
+    "minimumPairedScoreDelta": -1e-06,
+    "worstGeneratorAiRecall": {
+      "clean": 0.75,
+      "hard": 0.55,
+      "web": 0.6
+    }
+  },
+  "results": {
+    "clean": {
+      "baseline": {
+        "aggregateAiRecall": 0.9076923076923077,
+        "aggregateWilson95": [
+          0.8897455439141266,
+          0.9229706818004098
+        ],
+        "generatorMacroAiRecall": 0.9076923076923079,
+        "images": 1170,
+        "perGenerator": {
+          "FLUX.1_dev-iPhonePhoto-raw": {
+            "aiRecall": 0.8888888888888888,
+            "images": 90,
+            "wilson95": [
+              0.8074221497873896,
+              0.9385168081070229
+            ]
+          },
+          "FLUX.1_dev-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "HYDiT_1.2-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Infinity-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "Lumina_Next-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "PA_alpha-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_1.0-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_realism_engine-raw": {
+            "aiRecall": 0.9555555555555556,
+            "images": 90,
+            "wilson95": [
+              0.8912314496718777,
+              0.9825827581472913
+            ]
+          },
+          "SD_1.4-raw": {
+            "aiRecall": 0.8666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.7812606949930235,
+              0.9220531795931369
+            ]
+          },
+          "SD_1.5_realistic_vision-raw": {
+            "aiRecall": 0.8333333333333334,
+            "images": 90,
+            "wilson95": [
+              0.743061136966912,
+              0.8963151126568702
+            ]
+          },
+          "SD_3-raw": {
+            "aiRecall": 0.7666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.6694829435426721,
+              0.8420180561563537
+            ]
+          },
+          "SD_3.5L-iPhonePhoto-raw": {
+            "aiRecall": 0.8,
+            "images": 90,
+            "wilson95": [
+              0.7058626364885746,
+              0.8695759881728294
+            ]
+          },
+          "SD_3.5L-raw": {
+            "aiRecall": 0.7111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.6103595640200169,
+              0.7945787274083785
+            ]
+          }
+        },
+        "worstGeneratorAiRecall": 0.7111111111111111
+      },
+      "candidate": {
+        "aggregateAiRecall": 0.9316239316239316,
+        "aggregateWilson95": [
+          0.9157042004232566,
+          0.9447186381214833
+        ],
+        "generatorMacroAiRecall": 0.9316239316239319,
+        "images": 1170,
+        "perGenerator": {
+          "FLUX.1_dev-iPhonePhoto-raw": {
+            "aiRecall": 0.9,
+            "images": 90,
+            "wilson95": [
+              0.8207582512456635,
+              0.9464932483028752
+            ]
+          },
+          "FLUX.1_dev-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "HYDiT_1.2-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Infinity-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "Lumina_Next-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "PA_alpha-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_1.0-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_realism_engine-raw": {
+            "aiRecall": 0.9666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.9065271396961013,
+              0.9885996097771937
+            ]
+          },
+          "SD_1.4-raw": {
+            "aiRecall": 0.9111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.8342945337394592,
+              0.9542695074632055
+            ]
+          },
+          "SD_1.5_realistic_vision-raw": {
+            "aiRecall": 0.8555555555555555,
+            "images": 90,
+            "wilson95": [
+              0.7684012207986421,
+              0.9136001121333921
+            ]
+          },
+          "SD_3-raw": {
+            "aiRecall": 0.8222222222222222,
+            "images": 90,
+            "wilson95": [
+              0.7305610795529596,
+              0.8875026284166965
+            ]
+          },
+          "SD_3.5L-iPhonePhoto-raw": {
+            "aiRecall": 0.8666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.7812606949930235,
+              0.9220531795931369
+            ]
+          },
+          "SD_3.5L-raw": {
+            "aiRecall": 0.8111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.7181637647568584,
+              0.8785874015586717
+            ]
+          }
+        },
+        "worstGeneratorAiRecall": 0.8111111111111111
+      },
+      "candidateMinusBaseline": {
+        "aggregateAiRecall": 0.023931623931623958,
+        "decisionRegressions": 0,
+        "generatorMacroAiRecall": 0.023931623931623958,
+        "minimumScoreDelta": 0.0,
+        "uidClusterBootstrap": {
+          "clusters": 570,
+          "iterations": 20000,
+          "meanRecallDelta": 0.019973009446693654,
+          "percentile95": [
+            0.009986504723346827,
+            0.031578947368421054
+          ],
+          "seed": "0xF065",
+          "unit": "uid"
+        }
+      },
+      "candidateWarmLatencyMs": {
+        "max": 73,
+        "median": 47,
+        "p95": 56,
+        "samples": 1169
+      }
+    },
+    "hard": {
+      "baseline": {
+        "aggregateAiRecall": 0.8393162393162393,
+        "aggregateWilson95": [
+          0.8171681212952837,
+          0.8592434963329574
+        ],
+        "generatorMacroAiRecall": 0.8393162393162393,
+        "images": 1170,
+        "perGenerator": {
+          "FLUX.1_dev-iPhonePhoto-raw": {
+            "aiRecall": 0.7888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.6936520041874271,
+              0.8604740788198507
+            ]
+          },
+          "FLUX.1_dev-raw": {
+            "aiRecall": 0.9333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.8620990522567448,
+              0.9690900722541721
+            ]
+          },
+          "HYDiT_1.2-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Infinity-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Lumina_Next-raw": {
+            "aiRecall": 0.9111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.8342945337394592,
+              0.9542695074632055
+            ]
+          },
+          "PA_alpha-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "SDXL_1.0-raw": {
+            "aiRecall": 0.9666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.9065271396961013,
+              0.9885996097771937
+            ]
+          },
+          "SDXL_realism_engine-raw": {
+            "aiRecall": 0.9444444444444444,
+            "images": 90,
+            "wilson95": [
+              0.8764626377820048,
+              0.976039028383038
+            ]
+          },
+          "SD_1.4-raw": {
+            "aiRecall": 0.8888888888888888,
+            "images": 90,
+            "wilson95": [
+              0.8074221497873896,
+              0.9385168081070229
+            ]
+          },
+          "SD_1.5_realistic_vision-raw": {
+            "aiRecall": 0.7888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.6936520041874271,
+              0.8604740788198507
+            ]
+          },
+          "SD_3-raw": {
+            "aiRecall": 0.6666666666666666,
+            "images": 90,
+            "wilson95": [
+              0.5642231776063374,
+              0.7554649472055536
+            ]
+          },
+          "SD_3.5L-iPhonePhoto-raw": {
+            "aiRecall": 0.5444444444444444,
+            "images": 90,
+            "wilson95": [
+              0.44184633569208204,
+              0.6434038309244221
+            ]
+          },
+          "SD_3.5L-raw": {
+            "aiRecall": 0.5111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.409517457852855,
+              0.611795083801271
+            ]
+          }
+        },
+        "worstGeneratorAiRecall": 0.5111111111111111
+      },
+      "candidate": {
+        "aggregateAiRecall": 0.888034188034188,
+        "aggregateWilson95": [
+          0.8686811621576139,
+          0.9048474887321124
+        ],
+        "generatorMacroAiRecall": 0.888034188034188,
+        "images": 1170,
+        "perGenerator": {
+          "FLUX.1_dev-iPhonePhoto-raw": {
+            "aiRecall": 0.8111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.7181637647568584,
+              0.8785874015586717
+            ]
+          },
+          "FLUX.1_dev-raw": {
+            "aiRecall": 0.9333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.8620990522567448,
+              0.9690900722541721
+            ]
+          },
+          "HYDiT_1.2-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Infinity-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Lumina_Next-raw": {
+            "aiRecall": 0.9666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.9065271396961013,
+              0.9885996097771937
+            ]
+          },
+          "PA_alpha-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_1.0-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "SDXL_realism_engine-raw": {
+            "aiRecall": 0.9444444444444444,
+            "images": 90,
+            "wilson95": [
+              0.8764626377820048,
+              0.976039028383038
+            ]
+          },
+          "SD_1.4-raw": {
+            "aiRecall": 0.9444444444444444,
+            "images": 90,
+            "wilson95": [
+              0.8764626377820048,
+              0.976039028383038
+            ]
+          },
+          "SD_1.5_realistic_vision-raw": {
+            "aiRecall": 0.8333333333333334,
+            "images": 90,
+            "wilson95": [
+              0.743061136966912,
+              0.8963151126568702
+            ]
+          },
+          "SD_3-raw": {
+            "aiRecall": 0.7666666666666667,
+            "images": 90,
+            "wilson95": [
+              0.6694829435426721,
+              0.8420180561563537
+            ]
+          },
+          "SD_3.5L-iPhonePhoto-raw": {
+            "aiRecall": 0.7444444444444445,
+            "images": 90,
+            "wilson95": [
+              0.6456235101244654,
+              0.8232524062663082
+            ]
+          },
+          "SD_3.5L-raw": {
+            "aiRecall": 0.6333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.5302230476398118,
+              0.725527452209701
+            ]
+          }
+        },
+        "worstGeneratorAiRecall": 0.6333333333333333
+      },
+      "candidateMinusBaseline": {
+        "aggregateAiRecall": 0.048717948717948656,
+        "decisionRegressions": 0,
+        "generatorMacroAiRecall": 0.048717948717948656,
+        "minimumScoreDelta": 0.0,
+        "uidClusterBootstrap": {
+          "clusters": 570,
+          "iterations": 20000,
+          "meanRecallDelta": 0.05627530364372469,
+          "percentile95": [
+            0.03859649122807018,
+            0.07543859649122807
+          ],
+          "seed": "0xF065",
+          "unit": "uid"
+        }
+      },
+      "candidateWarmLatencyMs": {
+        "max": 76,
+        "median": 28,
+        "p95": 35,
+        "samples": 1169
+      }
+    },
+    "web": {
+      "baseline": {
+        "aggregateAiRecall": 0.8606837606837607,
+        "aggregateWilson95": [
+          0.8396591090625675,
+          0.8793476985926411
+        ],
+        "generatorMacroAiRecall": 0.8606837606837605,
+        "images": 1170,
+        "perGenerator": {
+          "FLUX.1_dev-iPhonePhoto-raw": {
+            "aiRecall": 0.8333333333333334,
+            "images": 90,
+            "wilson95": [
+              0.743061136966912,
+              0.8963151126568702
+            ]
+          },
+          "FLUX.1_dev-raw": {
+            "aiRecall": 0.9333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.8620990522567448,
+              0.9690900722541721
+            ]
+          },
+          "HYDiT_1.2-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Infinity-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "Lumina_Next-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "PA_alpha-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "SDXL_1.0-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_realism_engine-raw": {
+            "aiRecall": 0.9,
+            "images": 90,
+            "wilson95": [
+              0.8207582512456635,
+              0.9464932483028752
+            ]
+          },
+          "SD_1.4-raw": {
+            "aiRecall": 0.6888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.5871717545902345,
+              0.7751414535299087
+            ]
+          },
+          "SD_1.5_realistic_vision-raw": {
+            "aiRecall": 0.8111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.7181637647568584,
+              0.8785874015586717
+            ]
+          },
+          "SD_3-raw": {
+            "aiRecall": 0.7111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.6103595640200169,
+              0.7945787274083785
+            ]
+          },
+          "SD_3.5L-iPhonePhoto-raw": {
+            "aiRecall": 0.7222222222222222,
+            "images": 90,
+            "wilson95": [
+              0.6220477250293879,
+              0.8042031080531336
+            ]
+          },
+          "SD_3.5L-raw": {
+            "aiRecall": 0.6111111111111112,
+            "images": 90,
+            "wilson95": [
+              0.5078245886506263,
+              0.7053008278906345
+            ]
+          }
+        },
+        "worstGeneratorAiRecall": 0.6111111111111112
+      },
+      "candidate": {
+        "aggregateAiRecall": 0.8965811965811966,
+        "aggregateWilson95": [
+          0.8778154930292209,
+          0.9127512338712925
+        ],
+        "generatorMacroAiRecall": 0.8965811965811968,
+        "images": 1170,
+        "perGenerator": {
+          "FLUX.1_dev-iPhonePhoto-raw": {
+            "aiRecall": 0.8444444444444444,
+            "images": 90,
+            "wilson95": [
+              0.7556715472270163,
+              0.9050172440508919
+            ]
+          },
+          "FLUX.1_dev-raw": {
+            "aiRecall": 0.9333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.8620990522567448,
+              0.9690900722541721
+            ]
+          },
+          "HYDiT_1.2-raw": {
+            "aiRecall": 0.9888888888888889,
+            "images": 90,
+            "wilson95": [
+              0.9397159168824657,
+              0.9980359158990818
+            ]
+          },
+          "Infinity-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "Lumina_Next-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "PA_alpha-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_1.0-raw": {
+            "aiRecall": 1.0,
+            "images": 90,
+            "wilson95": [
+              0.9590643744356734,
+              1.0000000000000002
+            ]
+          },
+          "SDXL_realism_engine-raw": {
+            "aiRecall": 0.9333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.8620990522567448,
+              0.9690900722541721
+            ]
+          },
+          "SD_1.4-raw": {
+            "aiRecall": 0.7333333333333333,
+            "images": 90,
+            "wilson95": [
+              0.6338015621189832,
+              0.8137618126176642
+            ]
+          },
+          "SD_1.5_realistic_vision-raw": {
+            "aiRecall": 0.8333333333333334,
+            "images": 90,
+            "wilson95": [
+              0.743061136966912,
+              0.8963151126568702
+            ]
+          },
+          "SD_3-raw": {
+            "aiRecall": 0.8,
+            "images": 90,
+            "wilson95": [
+              0.7058626364885746,
+              0.8695759881728294
+            ]
+          },
+          "SD_3.5L-iPhonePhoto-raw": {
+            "aiRecall": 0.8111111111111111,
+            "images": 90,
+            "wilson95": [
+              0.7181637647568584,
+              0.8785874015586717
+            ]
+          },
+          "SD_3.5L-raw": {
+            "aiRecall": 0.7777777777777778,
+            "images": 90,
+            "wilson95": [
+              0.6815268960895451,
+              0.8512866452636068
+            ]
+          }
+        },
+        "worstGeneratorAiRecall": 0.7333333333333333
+      },
+      "candidateMinusBaseline": {
+        "aggregateAiRecall": 0.03589743589743588,
+        "decisionRegressions": 0,
+        "generatorMacroAiRecall": 0.035897435897436325,
+        "minimumScoreDelta": 0.0,
+        "uidClusterBootstrap": {
+          "clusters": 570,
+          "iterations": 20000,
+          "meanRecallDelta": 0.03805668016194332,
+          "percentile95": [
+            0.023751686909581647,
+            0.05411605937921727
+          ],
+          "seed": "0xF065",
+          "unit": "uid"
+        }
+      },
+      "candidateWarmLatencyMs": {
+        "max": 56,
+        "median": 33,
+        "p95": 44,
+        "samples": 1169
+      }
+    }
+  },
+  "selectionIdentitySha256": "840a82d334857a4785c1f89aa25ac613a0f197d15c42ad60699b6abcc510e4fa",
+  "threshold": 0.65
+}

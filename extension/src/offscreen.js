@@ -62,7 +62,7 @@ async function analyze(url, cacheKey) {
     premultiplyAlpha: "none",
   });
   try {
-    if (bitmap.width < 96 || bitmap.height < 96) throw new Error("too small");
+    if (!bitmap.width || !bitmap.height) throw new Error("empty image");
     const input = new ort.Tensor("float32", normalizedCHW(officialView(bitmap)), [
       1,
       3,

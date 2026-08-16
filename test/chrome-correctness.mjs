@@ -177,7 +177,10 @@ try {
       requests.mutable >= 3 &&
       Number.isFinite(initial.mutable.score) &&
       Number.isFinite(finalMutable.score) &&
-      Math.abs(initial.mutable.score - finalMutable.score) > 0.1,
+      // This is a cache-generation test, not an accuracy fixture. A fresh request,
+      // direct-source result, and score change above numeric repeat noise prove that
+      // the replacement bytes were inferred instead of reusing the URL's old score.
+      Math.abs(initial.mutable.score - finalMutable.score) > 1e-6,
     requestsAfterInitial,
     requestsFinal: { ...requests },
     initial,

@@ -18,23 +18,30 @@ slice—no score-based selection. The network is disabled before the visible inf
 
 ## Frozen evidence
 
-The model and protocol were frozen before opening a final holdout of 300 GPT-4o images and 300 Open Images photographs. All 600 files passed an exact and perceptual duplicate audit against 5,943 development images.
+E8 was selected with grouped out-of-fold development predictions, frozen, and then run once on
+an independent 1,750-image external shard through the packaged Chrome extension. Chrome was
+offline before inference and WebGPU was the only execution provider.
 
-| View | Calibrated Sieve | FORM/65 | Delta | Paired 95% interval |
-| --- | ---: | ---: | ---: | ---: |
-| Clean | 90.33% | **93.50%** | **+3.17 pp** | +1.00 to +5.33 pp |
-| Web | 78.00% | **82.67%** | **+4.67 pp** | +2.50 to +6.83 pp |
-| Hard | 71.83% | **78.17%** | **+6.33 pp** | +4.00 to +8.83 pp |
+| View | Previous graph | FORM/65 E8 | Delta |
+| --- | ---: | ---: | ---: |
+| Clean | 91.03% | **96.86%** | **+5.83 pp** |
+| Web | 74.23% | **91.26%** | **+17.03 pp** |
+| Hard | 71.71% | **88.91%** | **+17.20 pp** |
 
-The production extension then scored the same 600 files after Chrome was switched offline:
+All 10,500 baseline/candidate scores were finite WebGPU results from isolated clean profiles.
+E8 real recall stayed at 96.34%, 95.09%, and 92.23%; warm p95 latency was 62, 42, and 34 ms.
 
-- WebGPU was the only execution provider.
-- 597/600 decisions matched the Python reference: **99.5% parity**.
-- Chrome balanced accuracy was **93.33%**, versus **93.50%** in Python.
-- On the Hard delivery view, Chrome retained **78.17%** balanced accuracy with **594/600 (99.0%)** decision parity and zero accuracy drop from Python.
-- Warm mean latency was **67.9 ms/image**; median 69 ms and p95 87 ms on an Apple M5 Max with Chrome 151.
+On a separate 1,170-image X-AIGD positive-only audit spanning 13 newer generators, E8 AI recall
+was 93.16% clean, 89.66% web, and 88.80% hard. This is recall evidence, not balanced accuracy.
 
-The frozen protocol, class recalls, limitations, and machine-readable results are in [BENCHMARK.md](BENCHMARK.md). Model lineage and the promotion-only decision rule are in [MODEL_CARD.md](MODEL_CARD.md).
+Finally, E8 and the latest public Proofmark release were scored on Proofmark's exact locked
+1,749-image bytes. E8 won clean 96.91% to 94.57%, but lost web stress 89.42% to 91.42%. The
+comparison is reported because it is decision-relevant; FORM/65 does not claim to beat every
+competitor on every public slice.
+
+Protocols, class recalls, limitations, and machine-readable results are in
+[BENCHMARK.md](BENCHMARK.md). Model lineage and the promotion-only decision rule are in
+[MODEL_CARD.md](MODEL_CARD.md).
 
 ## Build
 
@@ -53,7 +60,7 @@ npm run build
 The fetch is pinned and hash-checked. The rebuilt candidate must be:
 
 ```text
-460cde260bdb5a476a2b972bbf1471bf9563866da7caabf3b2cfa72950e65aab  models/form65-promotion.fp16.onnx
+36e9799c412b8145c320401f56484154a77157f3177fccf0ffadab632d2357e1  models/form65-promotion.fp16.onnx
 ```
 
 Load `dist/` with Chrome's **Load unpacked** control. The directory is self-contained and remains offline during inference.

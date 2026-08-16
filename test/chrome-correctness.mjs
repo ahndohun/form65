@@ -1,5 +1,5 @@
 import { createServer } from "node:http";
-import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { tmpdir } from "node:os";
 import puppeteer from "puppeteer-core";
@@ -14,10 +14,39 @@ const reportPath = resolve(
 );
 await mkdir(join(root, "artifacts"), { recursive: true });
 
-const [aiBytes, realBytes] = await Promise.all([
-  readFile(join(root, "release", "demo-assets", "ai-10.jpg")),
-  readFile(join(root, "release", "demo-assets", "real-mountains.jpg")),
-]);
+function bmpFixture(kind) {
+  const width = 192;
+  const height = 192;
+  const rowBytes = width * 3;
+  const bytes = Buffer.alloc(54 + rowBytes * height);
+  bytes.write("BM", 0, 2, "ascii");
+  bytes.writeUInt32LE(bytes.length, 2);
+  bytes.writeUInt32LE(54, 10);
+  bytes.writeUInt32LE(40, 14);
+  bytes.writeInt32LE(width, 18);
+  bytes.writeInt32LE(height, 22);
+  bytes.writeUInt16LE(1, 26);
+  bytes.writeUInt16LE(24, 28);
+  bytes.writeUInt32LE(rowBytes * height, 34);
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      const offset = 54 + (height - 1 - y) * rowBytes + x * 3;
+      if (kind === "gradient") {
+        bytes[offset] = Math.round((255 * (x + y)) / (width + height - 2));
+        bytes[offset + 1] = Math.round((255 * y) / (height - 1));
+        bytes[offset + 2] = Math.round((255 * x) / (width - 1));
+      } else {
+        bytes[offset] = (x * 6 + y) & 255;
+        bytes[offset + 1] = (y * 8 + x * 2) & 255;
+        bytes[offset + 2] = ((x ^ y) * 10) & 255;
+      }
+    }
+  }
+  return bytes;
+}
+
+const aiBytes = bmpFixture("pattern");
+const realBytes = bmpFixture("gradient");
 const requests = { retry: 0, mutable: 0 };
 let mutableBytes = aiBytes;
 const html = `<!doctype html><meta charset="utf-8"><title>FORM/65 correctness QA</title>

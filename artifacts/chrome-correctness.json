@@ -11,18 +11,18 @@
   },
   "initial": {
     "retry": {
-      "score": 0.9537432954032802,
+      "score": 0.9901539052295893,
       "backend": "webgpu",
       "source": "direct"
     },
     "mutable": {
-      "score": 0.9537432954032802,
+      "score": 0.9901539052295893,
       "backend": "webgpu",
       "source": "primed"
     }
   },
   "finalMutable": {
-    "score": 0.06326244561778797,
+    "score": 0.31978378185633155,
     "backend": "webgpu",
     "source": "direct"
   },

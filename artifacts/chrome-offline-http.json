@@ -1,6 +1,6 @@
 {
   "experimentStartCommit": "ab5a73654ec32a8f3e0339920e82ebe3d15b6c89",
-  "candidateWorktree": true,
+  "candidateWorktree": false,
   "completedWithin20Seconds": true,
   "serverClosedBeforeTargetInference": true,
   "browserOfflineBeforeTargetInference": true,

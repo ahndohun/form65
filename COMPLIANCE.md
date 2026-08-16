@@ -43,7 +43,7 @@ submission obligation.
 | 36 | `evaluation` | Section heading; lines 37–45 are audited separately. | CONTEXT |
 | 37 | `When you believe your extension is ready:` | Introduces the evaluation workflow. | CONTEXT |
 | 39 | Submit a claim linking to your public GitHub repository. | Public repo exists at `github.com/ahndohun/form65`; on-chain claim is not yet confirmed. | EXTERNAL |
-| 40 | The maintainers will independently build your extension from source. | A separate temporary directory cloned public commit `16218e1…`, installed pinned dependencies, fetched/rebuilt the graph, and built `dist/` successfully. Maintainer execution remains independent. | PASS |
+| 40 | The maintainers will independently build your extension from source. | A separate temporary directory cloned public code commit `0ebc1af…`, installed pinned dependencies, fetched/rebuilt the graph, built `dist/`, and passed all documented Chrome checks. Maintainer execution remains independent. | PASS |
 | 41 | The extension will be evaluated using a clean Chrome installation and a fresh browser profile. | Fresh-clone E2E created a new temporary Chrome profile and loaded only the freshly built `dist/`. | PASS |
 | 42 | Internet access will be disabled after the initial model download and native localhost APIs will be blocked. | The packaged build needs no model network or localhost. Clean Chrome additionally scores embedded data/blob images offline and, when a stable far HTTP response of at most 8 MiB finishes priming before shutdown, scores the retained response with no post-shutdown request. Immediate shutdown, changing/authenticated URLs, eviction, and unavailable WebGPU remain documented limits. | PASS |
 | 43 | The extension will be tested against the maintainer benchmark using the required 65% confidence threshold. | Production line is fixed at 0.65; private score remains external. | EXTERNAL |
@@ -133,15 +133,15 @@ submission obligation.
 
 ## Verification run
 
-On 2026-08-16, public commit `16218e1d49fc1fd40d945c3037711854115a5824` was
+On 2026-08-16, public code commit `0ebc1afc313b4a34f2e0da7e8f7548c3bb6ebbaa` was
 cloned into a new temporary directory. With no local model copied in, the documented commands:
 
 - installed the pinned npm and Python dependency sets;
 - downloaded the public Sieve v0.1.0 base asset and matched SHA-256 `872776…6aed`;
 - rebuilt the promoted graph at 43,786,037 bytes and exact SHA-256 `460cde…5aab`;
-- built a self-contained `dist/`, passed `npm run check` and all static tests; and
-- passed clean-profile Chrome WebGPU E2E after its page server was shut down and Chrome was
-  switched offline.
+- built a self-contained `dist/` and passed `npm run check` plus all 15 unit/policy tests; and
+- passed correctness, stable cacheable/`no-store` HTTP shutdown, ordinary top/frame/data/blob,
+  and clean-profile offline Chrome WebGPU tests.
 
 The current ordinary-page harness separately proves primed HTTP discovery and inference, then
 data/blob mutation discovery and additional inference after server shutdown and the offline
